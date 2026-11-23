@@ -17,11 +17,14 @@ timeline
         1785 : Saint John harbour quarantine use of Partridge Island begins
         1788 : NB Lighthouse Act provides for a light on Partridge Island
         1791 : First light lit, Samuel Duffy keeper
-        1810 : Duffy removed for age, Lewis Huestis follows
+        1810 : Samuel Duffy leaves the light, Lewis Huestis takes over, about 1809-10
+        1828 : Keeper Lewis Huestis dies on the island after 19 years as "Superintend...
+        1835 : Keeper James Reed dies after a fall from a cliff on the island, Alexan...
     section Famine & quarantine, 1846-1900
-        1846 : Returns of deaths in the Partridge Island hospital
-        1847 : Quarantine list of 31 May 1847, Irish famine migration peaks : Dr James P. Collins dies of typhus on the island, in the keeper's hous... : Thomas O'Keleher, "Plan of Partridge Island", marks the graveyard and ...
+        1846 : Return of deaths at the island hospital - eight emigrants died 19 May-...
+        1847 : Quarantine list of 31 May 1847, Irish famine migration peaks : Health Officer reports 800 emigrants on the island, about 600 sick, 46... : Thomas O'Keleher, "Plan of Partridge Island", marks the graveyard and ... : Dr James P. Collins dies of typhus on the island, in the keeper's hous...
         1848 : John Cunningham drawings for the fever hospital, superintendent's hous...
+        1854 : Cholera ship Blanche - emigrants landed on the island, mayor reports 3...
         1859 : Fog bell kept by James W. Wilson
         1860 : First steam fog alarm, James W. Wilson engineer
         1875 : Daily Telegraph retrospective on the island
@@ -30,6 +33,7 @@ timeline
         1918 : Hazel Day raises the signal flags announcing the Armistice
         1927 : Celtic Cross unveiled by Lt.-Gov. Todd
         1932 : George McArthur, builder of the Celtic Cross, buried at its base
+        1939 : SS Beaverhill aground about 5 nmi off the island, repaired at Saint Jo...
         1940 : Eastern Contractors Ltd. $267,000 war-time contract
         1941 : WWII coast-defence battery in use
         1943 : Board of Inquiry into the HDC 15 incident, Chaplain A. R. Perkins a wi...
@@ -57,12 +61,16 @@ Confidence: ✅ documented in a contemporary source · 📋 from a compiled list
 | **1785** | Saint John harbour quarantine use of Partridge Island begins (traditional date; verify) | quarantine | ❔ to verify | <sub>Plan/website outline; PIRP</sub> |
 | **1788** | NB Lighthouse Act (28 Geo. III c.4) provides for a light on Partridge Island | light-station | ✅ documented | <sub>BNALD-NB-1788-c4</sub> |
 | **1791** | First light lit; Samuel Duffy keeper | light-station | 📋 compiled | <sub>LHF-1377</sub> |
-| **1810** | Duffy removed for age; Lewis Huestis follows (1810 or 1812) | light-station | 📋 compiled | <sub>LHF-1377</sub> |
-| **1846-05/06** | Returns of deaths in the Partridge Island hospital (G. J. Harding, Health Officer) | quarantine | ✅ documented | <sub>PANB-RS555-B1c2c</sub> |
+| **1810** | Samuel Duffy leaves the light (by 1810); Lewis Huestis takes over, about 1809-10 | light-station | ✅ documented | <sub>LHF-1377; DFJ NBRG 1811-12-23; DFJ NBC 1828-06-21</sub> |
+| **1828-06-19** | Keeper Lewis Huestis dies on the island after 19 years as "Superintendant of Light House" | light-station | ✅ documented | <sub>DFJ NBC 1828-06-21</sub> |
+| **1835-09-20** | Keeper James Reed dies after a fall from a cliff on the island; Alexander Reed probably succeeds him | light-station | ✅ documented | <sub>DFJ NBRG 1835-09-30</sub> |
+| **1846-06-24** | Return of deaths at the island hospital: eight emigrants died 19 May-16 June 1846 (G. J. Harding) | quarantine | ✅ documented | <sub>PANB-RS555-B1c2c</sub> |
 | **1847-05-31** | Quarantine list of 31 May 1847; Irish famine migration peaks | 1847 | ✅ documented | <sub>PANB-IrishPortal</sub> |
-| **1847** | Dr James P. Collins dies of typhus on the island, in the keeper's house | 1847 | ✅ documented | <sub>PANB-IrishPortal; LHF-1377</sub> |
+| **1847-08-26** | Health Officer reports 800 emigrants on the island, about 600 sick, 46 deaths in the past week | 1847 | ✅ documented | <sub>PANB-RS555-B1c2a f.0067</sub> |
 | **1847-10-06** | Thomas O'Keleher, "Plan of Partridge Island" (Crown Land Office); marks the graveyard and 1847 pits 1 and 2 | cemetery | ✅ documented | <sub>NBM original; PANB-P110-257</sub> |
+| **1847** | Dr James P. Collins dies of typhus on the island, in the keeper's house | 1847 | ✅ documented | <sub>PANB-IrishPortal; LHF-1377</sub> |
 | **1848** | John Cunningham drawings for the fever hospital, superintendent's house, office and store | buildings | ✅ documented | <sub>NBM Cunningham drawings 1848</sub> |
+| **1854-04-20** | Cholera ship Blanche: emigrants landed on the island (340 on 24 April); mayor reports 34 deaths | quarantine | ✅ documented | <sub>PANB-RS555-B1c2a f.0106-0115</sub> |
 | **1859** | Fog bell kept by James W. Wilson | fog-alarm | ✅ documented | <sub>TG-1931-07-11</sub> |
 | **1860-04-01** | First steam fog alarm; James W. Wilson engineer | fog-alarm | ✅ documented | <sub>TG-1931-07-11; LHF-1377</sub> |
 | **1875-11-03** | Daily Telegraph retrospective on the island (graves "at the western end") | history | ✅ documented | <sub>TJ-1875-11-03-p1</sub> |
@@ -70,6 +78,7 @@ Confidence: ✅ documented in a contemporary source · 📋 from a compiled list
 | **1918-11-11** | Hazel Day raises the signal flags announcing the Armistice | light-station | ✅ documented | <sub>PIRP Day Collection</sub> |
 | **1927-10-10** | Celtic Cross unveiled by Lt.-Gov. Todd (built by George McArthur) | cemetery | ✅ documented | <sub>TG-1927-10-07; TG-1927-10-11</sub> |
 | **1932** | George McArthur, builder of the Celtic Cross, buried at its base | cemetery | ✅ documented | <sub>records-contamination-and-architectural-plans.md 3.4</sub> |
+| **1939-02-20** | SS Beaverhill aground about 5 nmi off the island; repaired at Saint John | wrecks | 📋 compiled | <sub>The Times 1939-02-21</sub> |
 | **1940-04-30** | Eastern Contractors Ltd. $267,000 war-time contract (probably the island battery) | wwii | 🔹 probable | <sub>TG-1940-05-02-p9</sub> |
 | **1941** | WWII coast-defence battery in use (site plan c.1941-44; Building 23 Artificers' Workshop) | wwii | ✅ documented | <sub>MRS388-fig3 (cite only); LAC war diary T-16438/T-16439</sub> |
 | **1943-04-17** | Board of Inquiry into the HDC 15 incident; Chaplain A. R. Perkins a witness | wwii | ✅ documented | <sub>TG-1943-04-15; LAC war diary</sub> |

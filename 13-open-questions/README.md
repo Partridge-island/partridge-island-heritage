@@ -21,20 +21,40 @@
 
 | # | Question | Status | Tags |
 |---|---|---|---|
-| Q1 | Keeper gap 1827-1830 between Lewis Huestis and James Reed. (NB House o | open | `keepers` `research-question` |
-| Q2 | Huestis start date, 1810 or 1812 | open | `keepers` |
+| Q1 | Keeper gap 1827-1830 between Lewis Huestis and James Reed. (NB House o | partly-answered | `keepers` `research-question` |
+| Q2 | Huestis start date, 1810 or 1812 | answered | `keepers` |
 | Q3 | S. W. Herrington, 1927 | open | `keepers` `needs-source` |
-| Q4 | Edward Richard named lightkeeper Sept 1950 vs Thomas Furness 1950-1966 | open | `keepers` |
+| Q4 | Edward Richard named lightkeeper Sept 1950 vs Thomas Furness 1950-1966 | partly-answered | `keepers` |
 | Q5 | Find Harold Wright's full list (over two dozen keepers and assistants | open | `keepers` `archives-request` |
 | Q6 | Assistant keepers | open | `keepers` `good-first-task` |
 | Q7 | Destaffing date, 1986 or 1989 | open | `keepers` |
 | Q8 | "McGowan lightkeeper in 1902" (2025 Telegraph-Journal retelling) vs D | open | `keepers` `data-correction` |
 | Q9 | "Last keeper's family" claim (Smith family) vs Eldridge to the 1980s | open | `keepers` |
+| Q24 | Who built and paid for the first tower, 1788-1791? | open | `keepers` `research-question` |
+| Q25 | When was Alexander Reed appointed keeper (1835 or 1843)? | open | `keepers` `research-question` |
 
 <details>
 <summary>Q1 in detail</summary>
 
 Keeper gap 1827-1830 between Lewis Huestis and James Reed. (NB House of Assembly Journals)
+
+## Notes
+- **Nov 2026:** Lewis Huestis died in office on 19 June 1828 (*NB Courier* 21 Jun 1828, DFJ). So the gap runs from **June 1828**, not 1827.
+- James Reed was keeper at his death on 20 Sep 1835 (*Royal Gazette* 30 Sep 1835, DFJ).
+- Still needed: the date James Reed was appointed (1828–30). Search the NB House of Assembly Journals for 1828–1830.
+
+</details>
+
+<details>
+<summary>Q2 in detail</summary>
+
+Huestis start date, 1810 or 1812.
+
+## Notes
+- **Nov 2026:** Huestis "resided 19 years on Partridge Island, Superintendant of Light House" at his death on 19 June 1828, which puts his arrival about 1809–10.
+- His wife Sarah had "resided nearly 20 years" on the island at her death in Feb 1827.
+- Samuel Duffy was "formerly light house keeper" at his own death in Dec 1811.
+- Together these support **1810** (or late 1809), not 1812. Sources: DFJ entries for *NB Courier* 21 Jun 1828, *City Gazette* 1 Mar 1827 and *Royal Gazette* 23 Dec 1811.
 
 </details>
 
@@ -42,6 +62,18 @@ Keeper gap 1827-1830 between Lewis Huestis and James Reed. (NB House of Assembly
 <summary>Q3 in detail</summary>
 
 S. W. Herrington, 1927: on one list only.
+
+</details>
+
+<details>
+<summary>Q4 in detail</summary>
+
+Edward Richard named lightkeeper Sept 1950 vs Thomas Furness 1950-1966.
+
+## Notes
+- **Nov 2026:** TJ 13 Sep 1950 calls Edward Richard "lightkeeper." His family had spent the previous school year on the island, and he spoke of giving up the job.
+- Most likely he served briefly, about 1949–50, between Harold Lauder and Thomas Furness, and Furness followed late in 1950.
+- Still needed: a Department of Transport appointment record or a 1949–51 newspaper notice.
 
 </details>
 
@@ -60,9 +92,37 @@ Assistant keepers: work through Marine and Fisheries annual reports and Sessiona
 </details>
 
 <details>
+<summary>Q7 in detail</summary>
+
+Destaffing date, 1986 or 1989.
+
+## Notes
+- **Nov 2026:** No record from the time found yet.
+- 1986: Lighthouse Friends, whose keeper list ends with Ralph Eldridge "until 1986, the year Partridge Island Lighthouse was de-staffed."
+- 1989: FHBRO, and TJ 3 Jul 1997 / TG 2 Jul 1997 ("last lighthouse keeper left the island in 1989, after the lighthouse was automated").
+- Possible explanation: de-staffed in 1986 with a caretaker or fog-alarm keeper staying on to 1989.
+- Next step: Coast Guard Maritimes de-staffing lists, and Saint John papers for 1986 and 1989.
+
+</details>
+
+<details>
 <summary>Q8 in detail</summary>
 
 "McGowan lightkeeper in 1902" (2025 Telegraph-Journal retelling) vs D. L. Richards 1900-06.
+
+</details>
+
+<details>
+<summary>Q24 in detail</summary>
+
+The Lighthouse Act of 1788 (28 Geo. III c. 4) only funds the *support* of a light, from a tonnage duty, once the City certifies that a lighthouse is standing. Who paid for and built the 1791 tower? Search Saint John Common Council minutes and the NB House of Assembly Journals, 1788-1792.
+
+</details>
+
+<details>
+<summary>Q25 in detail</summary>
+
+His father James Reed died in office in Sept 1835, and a keeper's journal quoted in 1875 already shows Alexander rescuing a pilot in 1840. The usual list starts him in 1843. Who kept the light between 1835 and 1843, and who was the "Mr. Holmes" of 1836?
 
 </details>
 
@@ -70,14 +130,53 @@ Assistant keepers: work through Marine and Fisheries annual reports and Sessiona
 
 | # | Question | Status | Tags |
 |---|---|---|---|
-| Q16 | Transcribe RS555 B1c3, Emigrants' Hospital patients 1847-49 (35 pages | open | `quarantine` `1847` |
-| Q17 | Read RS555 B1c2c, return of deaths at the PI hospital, 1846 | open | `quarantine` |
-| Q18 | Read RS555 B1c2a correspondence (93 pp.) and B1c2b accounts (48 pp.) | open | `quarantine` |
+| Q16 | Transcribe RS555 B1c3, Emigrants' Hospital patients 1847-49 (35 pages | partly-answered | `quarantine` `1847` |
+| Q17 | Read RS555 B1c2c, return of deaths at the PI hospital, 1846 | answered | `quarantine` |
+| Q18 | Read RS555 B1c2a correspondence (93 pp.) and B1c2b accounts (48 pp.) | partly-answered | `quarantine` |
+| Q26 | The cholera ship *Blanche*, April 1854 | open | `quarantine` `research-question` |
 
 <details>
 <summary>Q16 in detail</summary>
 
 Transcribe RS555 B1c3, Emigrants' Hospital patients 1847-49 (35 pages, unread).
+
+## Notes
+- **Nov 2026:** Series read in outline.
+- Frame 0173 is the Emigrant Hospital (Saint John city) return for 8 May–30 Aug 1847: 1,148 admitted, 377 discharged, 213 died, 558 remaining (signed William Craig, Keeper).
+- Frames 0174–0206 are the 1848 register: 470 people (224 male, 246 female), 30 Apr 1848–1 Jan 1849, with name, age, place of birth, disability and deaths.
+- **The names are still to be transcribed** (about 470 rows).
+
+</details>
+
+<details>
+<summary>Q17 in detail</summary>
+
+Read RS555 B1c2c, return of deaths at the PI hospital, 1846.
+
+## Notes
+- **Nov 2026:** Transcribed in the heritage book (chapter 3, RS555 page). Eight deaths, 19 May–16 June 1846, from the *Envoy* (Londonderry), *Albion*, *Martha* and *Coxon* (Cork) and *Sir James McDonnell* (Tralee). Signed G. J. Harding, 24 June 1846.
+
+</details>
+
+<details>
+<summary>Q18 in detail</summary>
+
+Read RS555 B1c2a correspondence (93 pp.) and B1c2b accounts (48 pp.).
+
+## Notes
+- **Nov 2026:** Skimmed. Key items read so far:
+  - Harding's report of 26 Aug 1847 (800 on the island, about 600 sick, 46 deaths in a week)
+  - the 1854 cholera ship *Blanche*: daily reports 24 Apr–9 May, and the mayor's telegram of 20 Apr ("34 deaths")
+  - supply requisitions, 1846
+  - John Cunningham's survey for a landing wharf (about 1849)
+- Most letters are still unread.
+
+</details>
+
+<details>
+<summary>Q26 in detail</summary>
+
+Identify the *Blanche* and her voyage: her port of departure and line (the mayor's telegram says "Black Ball Line, 34 deaths"), the number of passengers, the names of those who died at sea and on the island, and where they were buried. Sources to try: Saint John papers for April–May 1854, Lloyd's List, and the rest of RS555 B1c2a.
 
 </details>
 
@@ -92,6 +191,17 @@ Transcribe RS555 B1c3, Emigrants' Hospital patients 1847-49 (35 pages, unread).
 <summary>Q11 in detail</summary>
 
 Where the 1940 contract works (fog-alarm building, gun emplacements) sat relative to the graves: Fort Record Book, contract drawings, D.E.O. files.
+
+</details>
+
+<details>
+<summary>Q19 in detail</summary>
+
+Check the ~52 unchecked newspaper "cemetery" hits.
+
+## Notes
+- **Nov 2026:** Not done. The hits are on Newspapers.com, which needs a subscriber's browser session. The search list was not saved with the project.
+- Next step: re-run the searches listed in the WWII cemetery report and record each hit's page ID and a one-line verdict.
 
 </details>
 

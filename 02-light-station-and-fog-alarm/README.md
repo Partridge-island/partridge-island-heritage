@@ -10,7 +10,7 @@
 
 ## The first light, 1791
 
-New Brunswick's Lighthouse Act of 1788 provided for a light on Partridge Island.[^act] It was lit in **1791**, with **Samuel Duffy** as the first keeper.[^lhf] It is often called the third light station built in British North America.[^wiki] A signal station was kept beside it, and flags hoisted there warned the harbour of ships coming up the Bay of Fundy.
+New Brunswick's Lighthouse Act of 1788 provided for a light on Partridge Island, paid for by a duty on every ship entering the harbour ([read the Act](lighthouse-act-1788.md)).[^act] It was lit in **1791**, with **Samuel Duffy** as the first keeper.[^lhf] It is often called the third light station built in British North America.[^wiki] A signal station was kept beside it, and flags hoisted there warned the harbour of ships coming up the Bay of Fundy.
 
 ## The towers
 
@@ -92,11 +92,13 @@ The electronic horn kept sounding for about a decade after the last keepers left
 
 Sixteen or so head keepers are known by name, from Samuel Duffy in 1791 to Ralph Eldridge in the 1980s. Harold E. Wright counted "over two dozen light keepers and their assistants," eight of them of Irish background.[^wright] Most assistants are still unnamed.
 
+Newspaper death notices have now filled in the early keepers. **Lewis Huestis** was "Superintendant of Light House" when he died on the island on 19 June 1828, after 19 years there. **James Reed** was "Keeper of Lighthouse" when he died on 20 September 1835 after a fall from a cliff on the island. So the often-copied list dates (Huestis 1812–1827, James Reed 1830–1842) are out by several years. The details are on the [keepers page](keepers.md#what-the-early-records-show).[^dfj]
+
 | Years | Keeper |
 |---|---|
 | 1791–1810 | Samuel Duffy |
-| 1810–1827 | Lewis Huestis (Huetis) |
-| 1830–1842 | James Reed |
+| 1809–1828 | Lewis Huestis (Huetis) |
+| 1828–1835 | James Reed |
 | 1843–1873 | Alexander Reed (Reid) |
 | 1859–1900 | James Woodburn Wilson Sr. |
 | 1900–1906 | D. L. (David L.) Richards |
@@ -123,7 +125,11 @@ Some keeper families are part of other stories in this book:
 
 ## The light today
 
-The light is an active aid to navigation under the Canadian Coast Guard: a white flash every 7.5 seconds, 35 metres above the water (List of Lights No. 100).[^records] The station was de-staffed in **1986** according to Lighthouse Friends, or **1989** according to the federal heritage report and press accounts. That conflict is [open question 7](../13-open-questions/README.md).[^lhf][^fhbro]
+The light is an active aid to navigation under the Canadian Coast Guard: a white flash every 7.5 seconds, 35 metres above the water (List of Lights No. 100).[^records] When were the last keepers withdrawn? The sources disagree:
+- **1986**: Lighthouse Friends, whose keeper list ends with Ralph Eldridge, principal keeper "until 1986, the year Partridge Island Lighthouse was de-staffed."
+- **1989**: the federal heritage report, and press histories of 1997 ("The last lighthouse keeper left the island in 1989, after the lighthouse was automated").
+
+Both may be partly right, for example if the light was de-staffed in 1986 and a caretaker or fog-alarm keeper stayed on until 1989. No record from the time has been found yet ([open question 7](../13-open-questions/README.md)).[^lhf][^fhbro][^tj97]
 
 A petition to protect the tower under the Heritage Lighthouse Protection Act did not lead to designation (2015).[^records]
 
@@ -132,6 +138,7 @@ A petition to protect the tower under the Heritage Lighthouse Protection Act did
 | Page | What it covers |
 |---|---|
 | [Keepers of the light](keepers.md) | Every known keeper and assistant, the light-station families, and people often confused with keepers |
+| [The Lighthouse Act, 1788](lighthouse-act-1788.md) | The full text of the Act that paid for the first light, with notes |
 | [The fog alarm: full research report](fog-alarm-history.md) | Foulis and Smith, each fog signal, the buildings, signal patterns, and every conflict in the sources |
 
 ## Sources
@@ -143,6 +150,8 @@ A petition to protect the tower under the Heritage Lighthouse Protection Act did
 [^tg1960]: *Evening Times-Globe*, 8 July 1960, p. 11 (cited only; in copyright).
 [^fhbro]: Federal Heritage Buildings Review Office, Heritage Character Statement 05-191. https://www.pc.gc.ca/apps/DFHD/page_fhbro_eng.aspx?id=11731
 [^fog]: [The fog alarm: full research report](fog-alarm-history.md), "Key findings" and sections 1–4, with its sources (Parks Canada DFHD id 1027; NB House of Assembly Journals 1864; *Times-Globe* 11 July 1931; *St. John Standard* 13 Dec 1913; Beavertail Lighthouse Museum).
+[^dfj]: Daniel F. Johnson's New Brunswick newspaper index (PANB): *New Brunswick Courier* 21 June 1828 ([Huestis](https://archives2.gnb.ca/Search/NewspaperVitalStats/Details.aspx?culture=en-CA&guid=bd9bacf5-7f9a-4423-9f7b-24a30119c12c)); *Royal Gazette* 30 Sept 1835 ([James Reed](https://archives2.gnb.ca/Search/NewspaperVitalStats/Details.aspx?culture=en-CA&guid=3d73ebf5-923d-4fe2-86c2-c4ee3197d5d7)).
+[^tj97]: *Telegraph-Journal*, 3 July 1997, p. A3, and *Times Globe*, 2 July 1997, p. 10 (cited only; in copyright).
 [^wright]: Harold E. Wright / Partridge Island Research Project, quoted in [Keepers of the light](keepers.md); Day Collection (PIRP).
 [^records]: Canadian Coast Guard List of Lights; *Canada Gazette*, 22 Aug 2015. See [site records](../06-buildings-and-foundations/site-records-and-plans.md), Key finding 5-6.
 

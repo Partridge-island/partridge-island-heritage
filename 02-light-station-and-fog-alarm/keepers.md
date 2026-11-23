@@ -6,7 +6,7 @@
 
 **This page lists everyone known to have kept the Partridge Island light or fog alarm, from 1791 to the 1980s.** Head keepers are fairly well known; most assistants are not. Dates often conflict between sources, so each entry carries a confidence mark.
 
-**On this page:** [The list](#the-list) · [Detailed research tables](#detailed-research-tables) · [Light-station families](#light-station-families) · [Often confused with keepers](#often-confused-with-keepers) · [Sources](#sources)
+**On this page:** [The list](#the-list) · [What the early records show](#what-the-early-records-show) · [Detailed research tables](#detailed-research-tables) · [Light-station families](#light-station-families) · [Often confused with keepers](#often-confused-with-keepers) · [Sources](#sources)
 
 > [!NOTE]
 > Harold E. Wright counted "over two dozen light keepers and their assistants" over almost two hundred years, eight of them of Irish background. Other accounts say about three dozen. The list below has about sixteen head keepers; finding the rest is [open questions 5 and 6](../13-open-questions/README.md).
@@ -17,18 +17,18 @@
 
 | Name | Role | Dates as recorded | Confidence | Notes |
 |---|---|---|---|---|
-| **Samuel Duffy** | head keeper | 1791 (lit) / list 1798-1811; removed 1810 | ❔ provisional | Start 1791 vs 1798 and end 1810 vs 1811 conflict |
-| **Lewis Huestis (Huetis)** | head keeper | 1810 (narrative) or 1812-1827 (list) | ❔ provisional | Start 1810 vs 1812; gap 1827-1830 follows |
-| **James Reed** | head keeper | list 1830-1842 | ❔ provisional | Father of Alexander Reed; a 1931 reminiscence names a "Mr. Holmes" in 1836 (unconfirmed) |
-| **Alexander Reed (Reid)** | head keeper | list 1843-1873 | 📋 compiled | Family helped the 1847 fever doctors; Dr James P. Collins died in the keeper's house |
+| **Samuel Duffy** | head keeper | 1791 (lit) / list 1798-1811; "formerly light house keeper" at his death, Dec 1811 | 📋 compiled | Had left the post before his death in Dec 1811, which supports the 1810 change; his wife Catherine died on the island in 1803, aged 79 |
+| **Lewis Huestis (Huetis)** | head keeper | "resided 19 years on Partridge Island, Superintendant of Light House" at his death, 19 Jun 1828; list 1812-1827 | ✅ documented | Died in office 19 Jun 1828 aged 78 (or 88): the list end date 1827 is a year early, and his 19 years put the start c.1809-10, not 1812. Wife Sarah died on the island Feb 1827. |
+| **James Reed** | head keeper | "Keeper of Lighthouse on Partridge Island" at his death, 20 Sep 1835; list 1830-1842 | ✅ documented | Died 20 Sep 1835 aged 50, after a fall from a cliff on the island; branch pilot and captain in the Sea Fencibles. The list dates 1830-1842 cannot be right after 1835. Start (1828-1830) not yet documented. |
+| **Alexander Reed (Reid)** | head keeper | list 1843-1873; keeper by Mar 1840 (rescue of D. McDougall) | 📋 compiled | Probably succeeded his father in 1835 (not 1843); a keeper's journal quoted in 1875 credits him with a rescue in 1840. Family helped the 1847 fever doctors; Dr James P. Collins died in the keeper's house |
 | **James Woodburn Wilson Sr.** | fog-alarm engineer, then head keeper | fog bell 1859; steam fog alarm engineer 1 Apr 1860; lightkeeper 1873-1900 | ✅ documented | Combined light and fog-alarm keeper from 1873 |
 | **D. L. (David L.) Richards** | head keeper | appointed 19 Jul 1900; list 1900-1906 | ✅ documented | Had an unnamed assistant in Aug 1903 |
 | **Hugh Andrews** | head keeper | list 1906-1913; retired c. Feb 1913 | 📋 compiled |  |
 | **Jedidiah B. Day** | head keeper | list 1913-1927 | 📋 compiled | Daughter Hazel Day raised the Armistice flags, 11 Nov 1918 |
 | **S. W. Herrington** | head keeper | 1927 (brief) | ❔ provisional | On one list only; not independently confirmed |
 | **Harold Lauder** | head keeper | appointed 1927; still there 1948; list 1927-1950 | ✅ documented |  |
-| **Edward Richard** | lightkeeper (as printed) | named Sept 1950 | ✅ documented | Conflicts with Thomas Furness 1950-1966; his father was his assistant |
-| **Thomas Furness** | head keeper | list 1950-1966; family memoir agrees | ✅ documented |  |
+| **Edward Richard** | lightkeeper (as printed) | named Sept 1950 | ✅ documented | Keeper in Sept 1950 and apparently through the 1949-50 school year; considered leaving after his boat was wrecked. Likely served briefly between Lauder and Furness (to confirm) |
+| **Thomas Furness** | head keeper | list 1950-1966; family memoir agrees | ✅ documented | Probably succeeded Edward Richard late in 1950 (to confirm) |
 | **Lawrence B. Benson** | principal keeper | list 1967-1972 | 📋 compiled | Not independently confirmed |
 | **Albert S. Smith** | principal keeper | list 1972-1975 | 📋 compiled |  |
 | **Ralph A. Eldridge** | second assistant, acting principal, principal | 2nd asst from 1971; acting 1975-76; principal 1977-1986 | 📋 compiled | Destaffing 1986 (LHF) vs 1989 (FHBRO / press) |
@@ -48,6 +48,28 @@
 
 <sub>Generated from <a href="https://github.com/Partridge-island/partridge-island-data/blob/main/data/keepers/keepers.csv">keepers.csv</a> in the data repository. Confidence: ✅ documented in a contemporary source · 📋 compiled list (Lighthouse Friends) · ❔ provisional.</sub>
 
+
+## What the early records show
+
+The keeper list that most websites copy comes from Lighthouse Friends. For the first fifty years it can now be checked against death and marriage notices in Daniel F. Johnson's index of New Brunswick newspapers.[^dfj]
+
+| Date of notice | What it says | What it changes |
+|---|---|---|
+| 5 Mar 1803 | Catherine, wife of Capt. Samuel Duffy, Partridge Island, died aged 79 | Places the Duffys on the island in 1803 |
+| 23 Dec 1811 | Capt. Samuel Duffy, "formerly light house keeper on Partridge Island," died at an advanced age | Duffy had already left the post by late 1811, which fits a change in 1810 |
+| 26 Mar 1825 | James Miller of Partridge Island married Ann Huestis, third daughter of Lewis Huestis, of the same place | The Huestis family on the island |
+| 1 Mar 1827 | Sarah, wife of Lewis Huestis, died on Partridge Island, "where she had resided nearly 20 years" | The family arrived about 1807–1810 |
+| 21 Jun 1828 | Lewis Huestis died on the 19th, aged 78 (or 88), "resided 19 years on Partridge Island, Superintendant of Light House" | **Huestis was keeper until his death in June 1828**, not 1827, and started about 1809–10, not 1812 |
+| 30 Sep 1835 | James Reed, Esq., "Keeper of Lighthouse on Partridge Island," branch pilot, died on the 20th, aged 50. He was found on the north shore, thought to have fallen from a fifty-foot cliff. He was buried with Masonic honours in Portland | **James Reed died in office in 1835**, so the list's 1830–1842 cannot be right |
+| 23 Dec 1843 | Catherine, eldest daughter of "the late James Reed, Partridge Island," married | Confirms the death |
+
+**What this means.**
+- The gap in the list between 1827 and 1830 is really **June 1828 to about 1830**. James Reed probably took over when Huestis died, but no appointment has been found.
+- Alexander Reed probably followed his father in **1835**, not 1843. A keeper's journal quoted in 1875 already shows Alexander rescuing a pilot off the island in 1840 ([chapter 9](../09-wrecks-and-rescues/README.md#rescues-from-the-island)).
+- The "Mr. Holmes" whom a 1931 reminiscence places on the island in 1836 is still unexplained.
+
+> [!NOTE]
+> **Edward Richard and Thomas Furness, 1950.** The *Telegraph-Journal* of 13 September 1950 calls Edward Richard "lightkeeper at Partridge Island." His father was his assistant, and the family had lived on the island through the previous school year. The usual list gives Harold Lauder to 1950 and then Thomas Furness from 1950. The most likely reading is that Richard held the post briefly between them, and that Furness followed late in 1950, after Richard's boat was wrecked and he spoke of giving up the job. A Department of Transport record is still needed to confirm it.
 
 ## Detailed research tables
 
@@ -173,6 +195,9 @@ Jean MacCallum also wrote that “up to a dozen students” sometimes attended t
 
 
 ## Sources
+
+[^dfj]: Daniel F. Johnson's New Brunswick Newspaper Vital Statistics, Provincial Archives of New Brunswick: [Duffy 1803](https://archives2.gnb.ca/Search/NewspaperVitalStats/Details.aspx?culture=en-CA&guid=ec2b1142-d25a-452e-a37a-aca9a66ccdab) · [Duffy 1811](https://archives2.gnb.ca/Search/NewspaperVitalStats/Details.aspx?culture=en-CA&guid=2bb5c6df-f45a-4e43-9d74-21e6a606e0fd) · [Miller–Huestis 1825](https://archives2.gnb.ca/Search/NewspaperVitalStats/Details.aspx?culture=en-CA&guid=2bc359b2-5bf3-4332-bed3-377a831e5fa1) · [Sarah Huestis 1827](https://archives2.gnb.ca/Search/NewspaperVitalStats/Details.aspx?culture=en-CA&guid=d66e1f0f-805b-4107-b48b-ac431f93ddfa) · [Lewis Huestis 1828](https://archives2.gnb.ca/Search/NewspaperVitalStats/Details.aspx?culture=en-CA&guid=bd9bacf5-7f9a-4423-9f7b-24a30119c12c) · [James Reed 1835](https://archives2.gnb.ca/Search/NewspaperVitalStats/Details.aspx?culture=en-CA&guid=3d73ebf5-923d-4fe2-86c2-c4ee3197d5d7) · [Reed daughter 1843](https://archives2.gnb.ca/Search/NewspaperVitalStats/Details.aspx?culture=en-CA&guid=c8b756ca-f00d-4587-b7c2-212d64113a8e).
+
 
 Lighthouse Friends (Kraig Anderson), keeper list and narrative, https://www.lighthousefriends.com/light.asp?ID=1377 · Department of Marine and Fisheries annual reports · *Times-Globe* 11 July 1931 (Jean MacCallum's light-station history) · *Telegraph-Journal* 16 Oct 1948, 13 Sep 1950, 22 Jul 1958 · *St. John Standard* 13 Dec 1913 · Harold E. Wright, *The Diary of Nellie McGowan* (PIRP, 1984) · Saint John Free Public Library, "Telling Our Stories" memoirs (cited, not reproduced) · Find a Grave (Wilson family). Full citations are in the tables above.
 

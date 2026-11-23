@@ -46,7 +46,7 @@ In 1933 a visitor described two small fenced graveyards with three marked graves
 | "Close upon fifteen hundred" died out of 3,000 landed in 1847 | *Daily Telegraph*, 3 Nov 1875[^bg] |
 | 595 more died in the Saint John almshouse and hospitals (mainland) | *Times-Globe*, 19 Aug 1996 (cited only)[^bg] |
 
-Cholera victims and others who died in quarantine in other years are also buried on the island.[^bg] No burial register for the island has been found. The figures are compared in [chapter 3](../03-quarantine-station-and-1847/README.md#how-many-died).
+Cholera victims and others who died in quarantine in other years are also buried on the island.[^bg] One record from the time: in May 1846 a child who died aboard the *Princess* "while that vessel was lying at quarantine" was "buried on the Island."[^c1846] Most of the deaths in the 1846 hospital return were probably buried on the island too ([chapter 3](../03-quarantine-station-and-1847/README.md#the-famine-years-18451846)). No burial register for the island has been found. The figures are compared in [chapter 3](../03-quarantine-station-and-1847/README.md#how-many-died).
 
 ## The 1847 O'Keleher plan
 
@@ -76,7 +76,7 @@ In 1926 the Saint John City Cornet Band asked the contractor **George McArthur**
 The inscription records that about 600 Irish emigrants were buried on the island, and names Dr James Patrick Collins, who died caring for them.[^cross]
 
 > [!NOTE]
-> PANB's exhibition gives the dedication date as **2 October 1927**. The Saint John papers of 7 and 11 October 1927 report the unveiling on 10 October. The newspaper date is used here.[^cross]
+> **Date settled: 10 October 1927.** PANB's exhibition text gives 2 October 1927. But the Saint John *Times-Globe* of 7 and 11 October 1927, written at the time, gives 10 October, so this book follows the newspapers. (2 October 1927 was a Sunday, and 10 October a Monday.) The PANB date may be an earlier planned date or a slip.[^cross]
 
 The Cross was the scene of yearly pilgrimages. In 1930, for example, the Ancient Order of Hibernians laid flowers there.[^cross] It was restored and rededicated in 1985.[^wiki] Today the island is a stop on the Bronze Shoes Global Famine Way.[^cross]
 
@@ -109,6 +109,7 @@ The full report is on its own page: **[WWII construction and the 19th-century ce
 
 ## Sources
 
+[^c1846]: *New Brunswick Courier*, 23 May 1846: [DFJ entry](https://archives2.gnb.ca/Search/NewspaperVitalStats/Details.aspx?culture=en-CA&guid=2ff03079-0bfa-4d9e-a28a-8d3021d5d5c4).
 [^bg]: Project notes on the burial grounds (working files: `cemetery/burial-grounds.md`) and heritage map features 33–41, citing *Daily Telegraph* 3 Nov 1875; *Telegraph-Journal* 1894, 19 Jul 1924, 1976, 1984, 1997; *Times-Globe* 1933, 1996, 2017; Heritage Resources Saint John, "Where on Partridge Island" sheets (c. 2000–11).
 [^cross]: *Times-Globe* 22 Jun, 7 Oct and 11 Oct 1927; 22 Sep 1930. LAC photograph C-35127. PANB P110-202 and P116-254 to P116-260. PANB Irish Portal item 68. Site records, section 3.4 (McArthur).
 [^ok]: PANB P110-257 and record https://archives.gnb.ca/en-ca/collections/details?level=5&key=906623 ; New Brunswick Museum; CO 188/102 as cited by J. M. Whalen, "Almost as bad as Ireland," *Archivaria* (1980; cited only).

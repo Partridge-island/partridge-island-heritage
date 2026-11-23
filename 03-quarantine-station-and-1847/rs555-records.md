@@ -4,12 +4,67 @@
 <sub><b>Return of deaths at the Partridge Island hospital, 1846 (RS555 B1c2c).</b> Provincial Archives of New Brunswick, P110-636. <a href="https://github.com/Partridge-island/partridge-island-media/blob/main/archives/panb-images/PANB_P110-636.jpg">Full resolution</a></sub></p>
 
 
-**These are page images of the Province of New Brunswick's immigration records (series RS555) that concern Partridge Island and the sick emigrants of the famine years.** Each series is shown as a gallery of small pages. Click a page to open it at full resolution in the archive repository.
+**These are the page images of the Province of New Brunswick's immigration records (series RS555) that concern Partridge Island and the sick emigrants of the famine years.** Each series is shown as a gallery of small pages. Click a page to open it at full resolution in the archive repository.
 
 > [!TIP]
-> Most of these pages have not yet been transcribed. If you can read 1840s handwriting, this is one of the most useful things a volunteer can do. See [open questions 16–18](../13-open-questions/README.md#quarantine-station-and-1847).
+> Only some of these pages have been read so far (see [What the records say](#what-the-records-say)). If you can read 1840s handwriting, this is one of the most useful things a volunteer can do. See [open questions 16–18](../13-open-questions/README.md#quarantine-station-and-1847).
 
 Credit for every image: Provincial Archives of New Brunswick, RS555 Immigration Records, with the microfilm (F) and frame number shown under each page. Finding aid: https://archives2.gnb.ca/Irish/Databases/ImmigrationRecords/FindingAid.aspx?culture=en-CA
+
+## What the records say
+
+These summaries were read by eye from the scans for this book. Spellings follow the documents. Readings marked "?" are uncertain.
+
+### The 1846 return of deaths
+
+"Return of passengers who have died in Hospital at Partridge Island, season of 1846, to date." Signed G. J. Harding, M.D., Health Officer, Partridge Island, 24 June 1846 (B1c2c, frame 0170).
+
+| Date of death | Name | Age | Ship | From | Cause of death |
+|---|---|---|---|---|---|
+| 19 May 1846 | Grace McGowan | 19 | *Envoy* | Londonderry | Fever |
+| 26 May | Dennis McCarthy | 25 | *Albion* | Cork | Fever |
+| 27 May | George Thomas | 55 | *Albion* | Cork | Fever |
+| 6 June | Rose O'Neill | 56 | *Envoy* | Londonderry | Fever |
+| 12 June | Mary Daly | 30 | *Sir James McDonnell* | Tralee | Inflammation of bowels |
+| 13 June | John Connell | 30 | *Martha* | Cork | Fever |
+| 15 June | Hannah McLaughlin | 40 | *Envoy* | Londonderry | Relapsed with inflammation of bowels after fever |
+| 16 June | Cornelius Kelly | 58 | *Coxon* | Cork | Paralysis from inflammation of the brain, in consequence of fever on board the brig |
+
+### The Emigrant Hospital, Saint John, 1847 and 1848
+
+Series B1c3 is about the **Emigrant Hospital in the city**, not the island hospital. It received sick emigrants sent up from the island and from the ships.
+
+- **8 May–30 August 1847** (frame 0173, signed William Craig, Keeper). 1,148 people were admitted: 494 men, 377 women and 277 children. Of these, 377 were discharged and **213 died** (90 men, 68 women, 55 children), leaving 558 in hospital. The patients were all "cases of Fever & Dysentery," except one broken thigh. Their doctors were:
+  - Dr William Bayard, from May to July
+  - William Craig as temporary carer, from 29 July to 12 August
+  - Dr John Paddock, after that
+- **30 April 1848–1 January 1849** (frames 0174–0206). This is a list of 470 emigrants (224 men, 246 women) "who received support and assistance in the Emigrant Hospital." It gives each person's date of admission, name, age, place of birth (Cork, Sligo, Galway, Tipperary and others) and "circumstances of disability," and has a column for deaths. Of the 224 men, 39 had come on the *Aeolus* from Sligo in 1847, 17 on the *Lady Sale*, 2 on the *Yeoman*, 103 on other vessels, and 63 were emigrants of 1848. The cost of their keep was worked out at 3s 6d a week, £693 19s 6d in all. **The names have not yet been transcribed.**
+
+### The cholera ship *Blanche*, 1854
+
+Frames 0106–0115 of B1c2a are Dr G. J. Harding's daily reports to the Chairman of the Board of Health on the emigrants landed from the *Blanche*. They run from 24 April to 9 May 1854.
+
+| Date | On the island | With cholera | Remarks (abridged) |
+|---|---|---|---|
+| 24 Apr | 340 (152 men, 73 women, 115 children) | 7 | "A man died on the 22nd inst. also his child aged 7 yrs with cholera" |
+| 25 Apr | 340 | 7 | — |
+| 26 Apr | 338 | 5 | — |
+| 27 Apr | 338 | 5 | — |
+| 29 Apr | 330 | 5 | Discharges to the city begin |
+| 9 May | 31 | 3 convalescent | "Thirty German persons were discharged up to the city yesterday … the deaths have been unusually small, viz three adults and a child" |
+
+A telegram of 20 April 1854 from the mayor, James Olive, reads: "Cholera at the Island. Black Ball Line 34 deaths 10 cases at present want one hundred pounds. Board Health" (frame 0115).
+
+### The island's accounts
+
+Series B1c2b holds:
+- Dr Harding's requisitions, from May 1846, for bread, rice, beef, sugar and tea for the sick passengers
+- accounts for repairs at the emigrant station
+- John Cunningham's account for surveying the island for a proposed landing wharf, with a plan, working plans and specifications (frame 0142, about 1849)
+
+Most of the 93 pages of correspondence in B1c2a (1846–54) have only been skimmed.
+
+## The scans
 
 ## Return of deaths at the Partridge Island hospital, 1846
 
