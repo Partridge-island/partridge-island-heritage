@@ -58,6 +58,9 @@ Auditor: Grok Bot (executor), 15 Nov 2026 (America/Moncton). Brief: independent,
 
 ## 4. Every legend entry (v1 number → v2 number)
 
+<details>
+<summary>Show the full section (116 table rows)</summary>
+
 Status codes: C confirmed, D on WWII plan, H Heritage Resources sheet, A approximate/text, L LiDAR anomaly, N not placed.
 
 | v1 # | v2 # | Entry (v1 name) | Status | Outcome | Reason | Evidence |
@@ -176,6 +179,8 @@ Status codes: C confirmed, D on WWII plan, H Heritage Resources sheet, A approxi
 | L6 | L6 | LiDAR anomaly L6: Faint NE-SW linear marks on the west side of the fen | L | **OK** | Checked against cited sources; no change needed. |  |
 | L7 | L7 | LiDAR anomaly L7: Ring/hollow ~6 m across | L | **corrected (substantive)** | Description wrong: local-relief model shows a raised mound, not a ring/hollow. Marker moved 3.8 m to the mound centre. | auditor LRM zoom (/tmp check), DTM profile |
 | L8 | L8 | LiDAR anomaly L8: Ring/hollow ~7 m across | L | **corrected (substantive)** | Description wrong: local-relief model shows a raised mound, not a ring/hollow. Marker moved 0.6 m to the mound centre. | auditor LRM zoom (/tmp check), DTM profile |
+
+</details>
 
 ## 5. Drownings and wrecks
 

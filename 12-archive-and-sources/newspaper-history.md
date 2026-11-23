@@ -176,6 +176,9 @@ The island was first used for quarantine in 1830; before that there was a pest h
 
 ## 5. Construction and Buildings Timeline
 
+<details>
+<summary>Show the full section (42 table rows)</summary>
+
 | Date | Work | Source |
 | --- | --- | --- |
 | 1788 | NB Act provides for a lighthouse, funded by dues on vessels | [Evening Times-Globe, 11 Jul 1931, p. 6; Evening Times-Globe, 8 Jul 1960, p. 11] |
@@ -221,6 +224,8 @@ The island was first used for quarantine in 1830; before that there was a pest h
 
 Island measurements over time: 1,800 x 1,200 ft [[Daily Telegraph (Saint John), 9 Jun 1894, p. 3](https://www.newspapers.com/image/1108254278/)]; 26 acres [[Telegraph-Journal, 19 Jul 1924, p. 14](https://www.newspapers.com/image/1109806881/); Times-Star (Saint John), 31 Aug 1926, p. 20]; 1,700 x 800 ft [Evening Times-Globe, 25 Aug 1933, p. 6 (same text: Telegraph-Journal, 25 Aug 1933, p. 10)]; 650 x 1,900 ft [Telegraph-Journal, 16 Oct 1948, p. 1 (also Evening Times-Globe, same date, p. 1)]. Light height: 127 ft above high tide (old tower) and 114 ft (1960 tower) [Evening Times-Globe, 8 Jul 1960, p. 11].
 
+</details>
+
 ## 6. Other Notable Occurrences
 
 ### Wrecks and groundings
@@ -265,6 +270,9 @@ Island measurements over time: 1,800 x 1,200 ft [[Daily Telegraph (Saint John), 
 - **Reunion, 1953.** Veterans of the 6th Canadian Siege Battery revisited the island [Telegraph-Journal, 27 Jul 1953, p. 14].
 
 ## 7. Master Chronological Timeline
+
+<details>
+<summary>Show the full section (56 table rows)</summary>
 
 | Date | Event | Source |
 | --- | --- | --- |
@@ -322,6 +330,8 @@ Island measurements over time: 1,800 x 1,200 ft [[Daily Telegraph (Saint John), 
 | Aug 1984 | Harold Wright's public picnic | [Telegraph-Journal, 18 Aug 1984, p. 13] |
 | 1989 | Light automated; last keeper leaves | [Telegraph-Journal, 3 Jul 1997, p. A3] |
 | 1997 | Famine 150th coverage; Partridge Island and Harbour Heritage Inc. | [Telegraph-Journal, 3 Jul 1997, p. A3; Times Globe, 2 Jul 1997, p. A10] |
+
+</details>
 
 ## 8. Source Conflicts, Open Questions and Leads
 

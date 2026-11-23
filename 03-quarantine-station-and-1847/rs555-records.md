@@ -68,7 +68,7 @@ Most of the 93 pages of correspondence in B1c2a (1846–54) have only been skimm
 
 ## Return of deaths at the Partridge Island hospital, 1846
 
-RS555 B1c2c, F16226 frame 0170. Signed by Dr George J. Harding, Health Officer. Not yet transcribed (open question 17). **1 page images.** Click a page to open it at full resolution.
+RS555 B1c2c, F16226 frame 0170. Signed by Dr George J. Harding, Health Officer. [Transcribed above](#the-1846-return-of-deaths). **1 page images.** Click a page to open it at full resolution.
 
 <table>
 <tr><td align="center"><a href="https://github.com/Partridge-island/partridge-island-media/blob/main/archives/panb-rs555/B1c2c_Return_of_Deaths_PI_Hospital_1846/RS555_F16226_0170.jpg"><img src="images/rs555/B1c2c-0170.jpg" width="120" alt="Frame 0170"></a><br><sub>F16226 0170</sub></td></tr>
@@ -97,7 +97,7 @@ RS555 B1c1, F16225 frames 1226-1275. Includes Dr Robert Bayard's letter to M. H.
 
 ## Partridge Island: correspondence, 1846-54
 
-RS555 B1c2a, F16226 frames 0027-0119 (93 pages). Not yet read (open question 18). **93 page images.** Click a page to open it at full resolution.
+RS555 B1c2a, F16226 frames 0027-0119 (93 pages). Skimmed; the 1847 and 1854 reports are [summarised above](#the-cholera-ship-blanche-1854). Most letters are still unread (open question 18). **93 page images.** Click a page to open it at full resolution.
 
 <details>
 <summary>Show all 93 pages</summary>
@@ -125,7 +125,7 @@ RS555 B1c2a, F16226 frames 0027-0119 (93 pages). Not yet read (open question 18)
 
 ## Partridge Island: accounts, 1846-54
 
-RS555 B1c2b, F16226 frames 0121-0168 (48 pages). Not yet read (open question 18). **48 page images.** Click a page to open it at full resolution.
+RS555 B1c2b, F16226 frames 0121-0168 (48 pages). Skimmed; see [the island's accounts](#the-islands-accounts) above. **48 page images.** Click a page to open it at full resolution.
 
 <details>
 <summary>Show all 48 pages</summary>
@@ -145,7 +145,7 @@ RS555 B1c2b, F16226 frames 0121-0168 (48 pages). Not yet read (open question 18)
 
 ## Emigrants' Hospital (Saint John) patients, 1847-49
 
-RS555 B1c3, F16226 frames 0173-0207 (35 pages). A mainland hospital register. Transcription is open question 16. **35 page images.** Click a page to open it at full resolution.
+RS555 B1c3, F16226 frames 0173-0207 (35 pages). A city hospital, not the island: the 1847 return and the 1848 register are [summarised above](#the-emigrant-hospital-saint-john-1847-and-1848). The names are still to be transcribed (open question 16). **35 page images.** Click a page to open it at full resolution.
 
 <details>
 <summary>Show all 35 pages</summary>

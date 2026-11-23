@@ -10,7 +10,7 @@
 
 ## In brief
 
-| | |
+| Item | Detail |
 |---|---|
 | **Title** | An Act to provide for the Support of a Light House, to be built upon Partridge-Island |
 | **Citation** | 28 George III, chapter 4 (New Brunswick, 1788) |

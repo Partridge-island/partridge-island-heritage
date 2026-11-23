@@ -287,16 +287,16 @@ Permission from Parks Canada to show MRS 388 fig. 3 (Gasparac plan) before 2029.
 
 ## Smaller questions raised in the chapters
 
-| Question | Chapter |
-|---|---|
-| When did quarantine use of the island actually begin: 1785, 1816 or another year? When did it end? | [3](../03-quarantine-station-and-1847/README.md) |
-| Which figure for the 1847 dead is best supported, and can a list of names be assembled? | [3](../03-quarantine-station-and-1847/README.md#how-many-died), [4](../04-cemeteries-and-memorials/README.md#how-many-are-buried) |
-| Was the Celtic Cross dedicated on 2 or 10 October 1927? | [4](../04-cemeteries-and-memorials/README.md#the-celtic-cross) |
-| What are the correct spelling, meaning and Nation of the island's Indigenous name? (Consult Wolastoqey knowledge-keepers.) | [1](../01-the-island/README.md#its-names) |
-| Did Champlain name the island? Find the passage in his writings. | [1](../01-the-island/README.md#its-names) |
-| When and where did the SS *Beaverhill* go aground? | [9](../09-wrecks-and-rescues/README.md) |
-| What does the undated photograph of a lighthouse under construction (PANB P116-185) show? | [2](../02-light-station-and-fog-alarm/README.md#the-towers) |
-| What happened to the wartime buildings after the military left in 1947? | [5](../05-military-defences/README.md#after-the-war) |
+| Question | Status | Chapter |
+|---|---|---|
+| When did quarantine use of the island actually begin: 1785, 1816 or another year? When did it end? | open | [3](../03-quarantine-station-and-1847/README.md) |
+| Which figure for the 1847 dead is best supported, and can a list of names be assembled? | partly: 1846 return and 1847 Emigrant Hospital totals found | [3](../03-quarantine-station-and-1847/README.md#how-many-died), [4](../04-cemeteries-and-memorials/README.md#how-many-are-buried) |
+| Was the Celtic Cross dedicated on 2 or 10 October 1927? | ✅ answered: 10 Oct (newspapers of the time) | [4](../04-cemeteries-and-memorials/README.md#the-celtic-cross) |
+| What are the correct spelling, meaning and Nation of the island's Indigenous name? (Consult Wolastoqey knowledge-keepers.) | open | [1](../01-the-island/README.md#its-names) |
+| Did Champlain name the island? Find the passage in his writings. | open | [1](../01-the-island/README.md#its-names) |
+| When and where did the SS *Beaverhill* go aground? | ✅ answered: off the island Feb 1939; Hillyard's Reef Nov 1944 | [9](../09-wrecks-and-rescues/README.md#wrecks-and-groundings) |
+| What does the undated photograph of a lighthouse under construction (PANB P116-185) show? | open | [2](../02-light-station-and-fog-alarm/README.md#the-towers) |
+| What happened to the wartime buildings after the military left in 1947? | open | [5](../05-military-defences/README.md#after-the-war) |
 
 
 ---

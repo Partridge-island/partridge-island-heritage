@@ -106,6 +106,8 @@ Each entry gives the reference, title, dates, what it is, whether it is digitize
 
 #### Quarantine & Irish 1847
 
+<details>
+<summary>Show the full section</summary>
 
 - **RG3 RS555 (series)** — *Provincial Secretary: Immigration Administration Records* (1811-1901) [Known (deepened)] — **Top-15 #4**
   - What it is: 1 m textual, 9 microfilm reels (F16224-F16227 etc.). Finding aid online with linked page images. Sub-series B1 (Saint John) includes B1c 'Sick Immigrants': B1c1 General correspondence 1846-48, 1851-53; B1c2 'Partridge Island' (a) Correspondence 1846-54, (b) Accounts 1846-54, (c) Return of Deaths at Partridge Island Hospital 1846; B1c3 List of patients at Emigrants Hospital, Saint John 1847-49 (name, age, county of birth, date of death or discharge, ship, port of sailing, arrival). Also B1b2a ship arrival reports, B1b3 lists of passenger vessels (incl. the 31 May 1847 quarantine list), B1b4 Passengers Act violations, B1b5 'Aeolus', B1d1 catalogues of immigrants relieved, 1842 (includes 'names of deceased indigent immigrants, and place of interment'), A 'Money and effects of deceased immigrants' 1847-55, B1g reports on immigrant accommodations 1847.
@@ -197,8 +199,12 @@ Each entry gives the reference, title, dates, what it is, whether it is digitize
   - Digitized: N — https://archives.gnb.ca/en-ca/collections/details?level=0&key=9495
   - Why it matters: Portraits of the 1847 health officers' family.
 
+</details>
+
 #### Cemeteries & burials
 
+<details>
+<summary>Show the full section</summary>
 
 - **P110\257 (photo of NBM original)** — *Plan of Partridge Island and the Site of the Works Thereon, Thomas O'Keleher (Kelleher), 1848 [same plan Whalen 1980 dates Crown Land Office, Fredericton, 6 Oct 1847]* (1847-48 (photo n.d.)) [NEW] — **Top-15 #1**
   - What it is: PANB copy photograph of the NBM manuscript plan. Shows the lighthouse in its fortified enclosure, signal flag, fog bell, doctor's residence and garden, barn, old artillery barracks, landing steps, 'sick houses' along the south shore and, at the WEST END, a yellow-shaded 'Grave yard' with an oval enclosure plus two red-shaded 'Pit No. 1' and 'Pit No. 2'. Marginal P.S. (read from the scan): 'The grave yard shown above shaded yellow is where the deceased emigrants of late years are buried. Is rocky in general with very light soil. Pitts No. 1 & 2, shown above and shaded red, are those in which the bodies of the deceased emigrants of 1847 were hurled together. An awful circumstance!' Area given as 27 a. 3 r. 13 p., 'owned by Government and in charge of the Ordnance Department'. Bearings and chainages are written along the shore traverse.
@@ -241,6 +247,8 @@ Each entry gives the reference, title, dates, what it is, whether it is digitize
   - What it is: Online name-searchable databases. The Cemeteries database was not queryable here (ASP.NET postback).
   - Digitized: Y (indexes) — https://archives2.gnb.ca/Search/RS315A/Default.aspx?culture=en-CA
   - Why it matters: Burial permits 1889-1919 should record quarantine-station deaths and give a place of burial (island or city), covering the 1890-1914 Eastern European wave and the Jewish section.
+
+</details>
 
 #### Lighthouse & fog alarm
 
