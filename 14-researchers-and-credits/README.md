@@ -6,7 +6,9 @@
 
 **Partridge Island's history has been gathered by many hands over more than a century: keepers' families, teachers, journalists, archivists, historians and volunteers.** This chapter honours them. Above all, it acknowledges Harold E. Wright and the Partridge Island Research Project, without whom much of this story would be lost.
 
-**On this page:** [Harold E. Wright and the Partridge Island Research Project](#harold-e-wright-and-the-partridge-island-research-project) · [Earlier writers](#earlier-writers-and-keepers-of-memory) · [Historians and researchers](#historians-and-researchers) · [The Irish diaspora](#the-irish-diaspora-and-famine-researchers) · [Archives and institutions](#archives-and-institutions) · [This edition](#this-edition)
+A fuller list of past researchers, with their works and what each contributed to the island and to Saint John's Irish history, is on the **[Past Researchers](past-researchers.md)** page.
+
+**On this page:** [Past Researchers](past-researchers.md) · [Harold E. Wright and the Partridge Island Research Project](#harold-e-wright-and-the-partridge-island-research-project) · [Earlier writers](#earlier-writers-and-keepers-of-memory) · [Historians and researchers](#historians-and-researchers) · [The Irish diaspora](#the-irish-diaspora-and-famine-researchers) · [Archives and institutions](#archives-and-institutions) · [This edition](#this-edition)
 
 ## Harold E. Wright and the Partridge Island Research Project
 
@@ -24,6 +26,8 @@ In the 1980s, the Project, the Saint John Jewish community, the Loyal Orange Lod
 
 ## Earlier writers and keepers of memory
 
+A short list. For a fuller account, see [Past Researchers](past-researchers.md).
+
 | Person | Contribution |
 |---|---|
 | **Jean A. MacCallum** (later Sweet) | Island teacher for eight years to 1930; wrote the 1931 history of the light station from **Mary Wilson's** memories |
@@ -37,9 +41,11 @@ In the 1980s, the Project, the Saint John Jewish community, the Loyal Orange Lod
 
 ## Historians and researchers
 
+A short list. For a fuller account, including Peter D. Murphy, Daniel F. Johnson, James M. Whalen and the Parks Canada reports, see [Past Researchers](past-researchers.md).
+
 | Researcher | Work |
 |---|---|
-| **C. J. McDonald** | *The History of the Saint John Fire Command, 1939–45*, Parks Canada MRS 388 (1978), with the WWII site plan drawn by **John Gasparac** |
+| **R. H. McDonald** | *The Saint John Fire Command During World War Two*, Parks Canada MRS 388 (1978), with the WWII site plan drawn by **John Gasparac** |
 | **Roger Sarty** (with Doug Knight) | *Saint John Fortifications 1630–1956* (2003) and studies of the coast defences |
 | **J. M. Whalen** | "Almost as bad as Ireland," *Archivaria* (1980), on Saint John and the Irish immigration of 1847 |
 | **Kraig Anderson** | Lighthouse Friends, the Partridge Island light and its keepers |

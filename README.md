@@ -52,6 +52,7 @@ The Partridge Island Heritage Collection gathers what is known about the island,
 | Browse every archive photograph | [The photograph collection](12-archive-and-sources/photograph-collection.md) |
 | Find a light keeper | [Keepers of the light](02-light-station-and-fog-alarm/keepers.md) |
 | See what is still unknown | [13. Open Questions](13-open-questions/README.md) |
+| See who has researched the island | [Past Researchers](14-researchers-and-credits/past-researchers.md) |
 
 ---
 
