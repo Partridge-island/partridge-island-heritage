@@ -1,0 +1,159 @@
+# 3. Quarantine Station & 1847
+
+<p align="center"><a href="images/p60-141.2.jpg"><img src="images/p60-141.2.jpg" width="100%" alt="Partridge Island quarantine buildings, 1915"></a><br>
+<sub><b>Partridge Island quarantine buildings, 1915.</b> Provincial Archives of New Brunswick, P60-141.2. <a href="https://github.com/Partridge-island/partridge-island-media/blob/main/archives/panb-images/PANB_P60-141.2.jpg">Full resolution</a></sub></p>
+
+
+**For more than 150 years, ships bound for Saint John stopped at Partridge Island so a doctor could examine their passengers.** The sick were kept on the island until they recovered or died. In 1847, the worst year, ships carrying Irish families fleeing the Great Famine brought typhus, and the station was overwhelmed.
+
+**On this page:** [Why a quarantine island](#why-a-quarantine-island) · [Cholera and smallpox, 1830s](#cholera-and-smallpox-the-1830s) · [The famine years](#the-famine-years-18451846) · [1847](#1847) · [The doctors](#the-doctors) · [After 1847](#after-1847-rebuilding-plans) · [The later station](#the-later-station-18501941) · [Documents and records](#documents-and-records) · [Sources](#sources)
+
+> [!NOTE]
+> This chapter speaks of illness and death on a large scale. The people who suffered here are named, where the records name them, with respect.
+
+## Why a quarantine island
+
+When Saint John was incorporated in 1785, its charter set aside Partridge Island as a place of quarantine. An island outside the town, at the harbour mouth, could keep disease from reaching the city.[^dp05] The first recorded use as a quarantine station may be later than 1785; one account gives 1816, and a hospital was built in 1830.[^wiki] The exact start date is still to be verified.
+
+In the early years, arriving passengers waited in **tents on the south-western tip** of the island while health and customs officers examined the ships and their captains. Once judged healthy, passengers went back aboard and on to the city.[^dp05]
+
+<table>
+<tr>
+<td align="center" valign="top" width="33%"><a href="images/p110-315.jpg"><img src="images/p110-315.jpg" width="250" alt="Vessels at Partridge Island, engraving"></a><br><sub>Vessels at Partridge Island, engraving<br><i>Provincial Archives of New Brunswick, P110-315</i></sub></td>
+<td align="center" valign="top" width="33%"><a href="images/p110-292.jpg"><img src="images/p110-292.jpg" width="250" alt="Notice of the distressing state of passengers arrived at Partridge Island aboard the brig &quot;Herber&quot; from Belfast"></a><br><sub>Notice of the distressing state of passengers arrived at Partridge Island aboard the brig &quot;Herber&quot; from Belfast<br><i>Provincial Archives of New Brunswick, P110-292</i></sub></td>
+<td align="center" valign="top" width="33%"><a href="images/p110-295.jpg"><img src="images/p110-295.jpg" width="250" alt="Public announcement on the discharge of emigrants from Partridge Island after quarantine"></a><br><sub>Public announcement on the discharge of emigrants from Partridge Island after quarantine<br><i>Provincial Archives of New Brunswick, P110-295</i></sub></td>
+</tr>
+</table>
+
+
+## Cholera and smallpox, the 1830s
+
+In the early 1830s a wave of poor Irish emigrants arrived, many carrying smallpox and cholera. The island's facilities proved "desperately inadequate," and people released too soon spread sickness into the city. Dr **John Boyd**, the examining physician, was joined by doctors appointed in haste by the Common Council.[^dp05]
+
+The response changed the station. Permanent buildings were put up, and from then on a doctor lived on the island through the immigration season. The post went to Edinburgh-trained Dr **George J. Harding**, who came to be identified more than anyone with the Irish on the island.[^dp05]
+
+## The famine years, 1845–1846
+
+The potato famine began in Ireland in 1845. Many emigrants came from overflowing poorhouses, or were sent out by landlords, on ships "poorly suited and provisioned." Moses H. Perley, the government emigration agent from 1843, fought captains and brokers who broke the Passenger Act, sometimes paying for food out of his own pocket.[^dp05]
+
+In 1846 typhus, dysentery, measles and smallpox reached the island. The tents overflowed, and emigrants made shelters from ships' sails.[^dp05] A return of deaths at the island hospital for May and June 1846 survives, signed by Dr Harding.[^rs555]
+
+## 1847
+
+<p align="center"><a href="images/p110-836.jpg"><img src="images/p110-836.jpg" width="640" alt="List of passenger vessels at quarantine, Partridge Island, 31 May 1847 (RS555 B1b3)"></a><br>
+<sub><b>List of passenger vessels at quarantine, Partridge Island, 31 May 1847 (RS555 B1b3).</b> Provincial Archives of New Brunswick, P110-836. <a href="https://github.com/Partridge-island/partridge-island-media/blob/main/archives/panb-images/PANB_P110-836.jpg">Full resolution</a></sub></p>
+
+
+Ships began arriving from Ireland in the spring of 1847, many carrying typhus. On 31 May 1847 a single list recorded the passenger vessels then held at quarantine.[^ip06]
+
+- The few hospital buildings were soon full, and **hundreds of military tents** were put up. They gave little shelter from wind, rain and the cold, damp ground.[^dp05]
+- Wells near the overflowing burial grounds were contaminated. Deaths reached **nineteen in a day**.[^dp05]
+- Labourers building new sheds left the work for fear of infection.[^dp05]
+- Lieutenant-Governor Colebrooke visited the island and ordered blankets, clothing, beds, tents and medicine.[^dp05]
+- Passengers complained in the newspapers of extortion on the island. Patrick Magullen, landed from the brig *Thorney Close* out of Donegal, wrote that he was held for nine days.[^ip13]
+- The last ships were among the worst. When the *Aeolus* arrived in October, Perley found its passengers "in the most abject state of poverty and destitution."[^dp05]
+
+<table>
+<tr>
+<td align="center" valign="top" width="33%"><a href="images/ip-07.jpg"><img src="images/ip-07.jpg" width="250" alt="Quarantine hospital, 1847"></a><br><sub>Quarantine hospital, 1847<br><i>Provincial Archives of New Brunswick, &quot;In the Wake of Dark Passage&quot; (Irish Portal), item 07</i></sub></td>
+<td align="center" valign="top" width="33%"><a href="images/p110-317.jpg"><img src="images/p110-317.jpg" width="250" alt="The quarantine hospital, drawing (Partridge Island Research Project exhibition copy)"></a><br><sub>The quarantine hospital, drawing (Partridge Island Research Project exhibition copy)<br><i>Provincial Archives of New Brunswick, P110-317</i></sub></td>
+<td align="center" valign="top" width="33%"><a href="images/p110-462.jpg"><img src="images/p110-462.jpg" width="250" alt="Number of patients admitted to the Emigrants&#x27; Hospital at Saint John, 1847 (RS555)"></a><br><sub>Number of patients admitted to the Emigrants&#x27; Hospital at Saint John, 1847 (RS555)<br><i>Provincial Archives of New Brunswick, P110-462</i></sub></td>
+</tr>
+</table>
+
+
+### How many died?
+
+| Figure | Source |
+|---|---|
+| About **600** buried on the island in 1847 | Celtic Cross inscription; *Telegraph-Journal* 1894 ("over 600"), 1924; *Times-Globe* 1933[^burials] |
+| A further **595** died in the Saint John almshouse and hospitals | *Times-Globe*, 19 Aug 1996 (cited only)[^burials] |
+| **1,196** died on the island and in the city in the 1847 epidemic | McCord Museum, as cited by Wikipedia[^wiki] |
+| "Close upon fifteen hundred" died out of 3,000 landed | *Daily Telegraph*, 3 Nov 1875[^burials] |
+| "More than 2000 persons dead on the island" | PANB "In the Wake of Dark Passage" introductory text[^dp05] |
+
+> [!NOTE]
+> The numbers do not agree. The figure of about 600 burials on the island is the most often repeated and is on the Celtic Cross. The others may count different places, years or groups. No complete list of the dead has been found; the records that might help are listed under [Documents and records](#documents-and-records).
+
+## The doctors
+
+<table>
+<tr>
+<td align="center" valign="top" width="33%"><a href="images/ip-39.jpg"><img src="images/ip-39.jpg" width="250" alt="Dr James Patrick Collins (about 1824-1847), painting"></a><br><sub>Dr James Patrick Collins (about 1824-1847), painting<br><i>Provincial Archives of New Brunswick, P110-225 (Irish Portal item 39)</i></sub></td>
+<td align="center" valign="top" width="33%"><a href="images/ip-18.jpg"><img src="images/ip-18.jpg" width="250" alt="Dr William Stenning Harding, who survived typhus in 1847 and served the island for decades"></a><br><sub>Dr William Stenning Harding, who survived typhus in 1847 and served the island for decades<br><i>Provincial Archives of New Brunswick, Irish Portal, item 18 (family photographs, PANB P774)</i></sub></td>
+<td align="center" valign="top" width="33%"><a href="images/ip-38.jpg"><img src="images/ip-38.jpg" width="250" alt="The light keeper&#x27;s home, where Dr Collins died in July 1847"></a><br><sub>The light keeper&#x27;s home, where Dr Collins died in July 1847<br><i>Provincial Archives of New Brunswick, Irish Portal item 38 (HW205)</i></sub></td>
+</tr>
+</table>
+
+
+- **Dr George J. Harding**, Health Officer, signed the 1846 return of deaths. In 1847 he caught the fever and, "under great protest," was taken off the island.[^dp05][^staff]
+- **Dr William Stenning Harding**, his brother, became gravely ill with typhus in 1847, recovered, and took over. He served the station into the 1890s.[^staff]
+- **Dr James Patrick Collins**, born in County Cork about 1824, volunteered in June 1847. He caught typhus and died on **2 July 1847**, aged 23, in the light keeper's house. Nearly 4,000 people attended his funeral in Saint John. He is named on the Celtic Cross.[^dp05][^dcb]
+- **Dr Robert Bayard** wrote to Perley on 7 July 1847 that the list of sick emigrants in the almshouse and hospital was "hourly increasing."[^ip10]
+
+## After 1847: rebuilding plans
+
+<p align="center"><a href="images/ip-62.jpg"><img src="images/ip-62.jpg" width="640" alt="John Cunningham, plan no. 1 for a new quarantine station, 26 January 1848"></a><br>
+<sub><b>John Cunningham, plan no. 1 for a new quarantine station, 26 January 1848.</b> Provincial Archives of New Brunswick, MC90 John Cunningham fonds (Irish Portal item 62). <a href="https://github.com/Partridge-island/partridge-island-media/blob/main/archives/panb-irish-portal/62_Item-07-1-MC90-New-Quarantine-Stn.-SJ-Plan-No.-1.-1848.01.26.jpg">Full resolution</a></sub></p>
+
+
+Perley and Harding pressed for a proper station. The Saint John architect **John Cunningham**, a native of Londonderry, drew plans in January 1848 for a fever hospital, a superintendent's house, an office, stores and quarters.[^dp05][^nbm]
+
+The plans were never carried out in full. Far fewer emigrants came in 1848, only "a couple of thousand," and by 1850 Irish immigration to New Brunswick had slowed to a trickle.[^dp05]
+
+## The later station, 1850–1941
+
+The station stayed in use for almost a century more. In the 1890s, more than 78,000 immigrants a year were examined or treated at the island, according to one account.[^wiki] A new hospital was built in 1899.[^plans] In 1924 the port physician, Dr Rutherford, described the station as having an isolation hospital, a disinfecting plant and other hospitals.[^tj1924]
+
+<table>
+<tr>
+<td align="center" valign="top" width="33%"><a href="images/p60-141.1.jpg"><img src="images/p60-141.1.jpg" width="250" alt="Partridge Island quarantine buildings, 1915"></a><br><sub>Partridge Island quarantine buildings, 1915<br><i>Provincial Archives of New Brunswick, P60-141.1</i></sub></td>
+<td align="center" valign="top" width="33%"><a href="images/p60-141.3.jpg"><img src="images/p60-141.3.jpg" width="250" alt="Partridge Island quarantine buildings, 1915"></a><br><sub>Partridge Island quarantine buildings, 1915<br><i>Provincial Archives of New Brunswick, P60-141.3</i></sub></td>
+<td align="center" valign="top" width="33%"><a href="images/p116-187.jpg"><img src="images/p116-187.jpg" width="250" alt="Part of the hospital buildings on Partridge Island"></a><br><sub>Part of the hospital buildings on Partridge Island<br><i>Provincial Archives of New Brunswick, P116-187</i></sub></td>
+</tr>
+</table>
+
+
+By 1939 the station's buildings belonged to the federal Department of National Health. When war came in 1939, troops moved into the quarantine buildings ([chapter 5](../05-military-defences/README.md)). The station's closing date is usually given as **1941**; this still needs a firm source.[^dnd]
+
+<table>
+<tr>
+<td align="center" valign="top" width="33%"><a href="images/p116-11.jpg"><img src="images/p116-11.jpg" width="250" alt="The wharf at Partridge Island, 14 August 1930"></a><br><sub>The wharf at Partridge Island, 14 August 1930<br><i>Provincial Archives of New Brunswick, P116-11</i></sub></td>
+<td align="center" valign="top" width="33%"><a href="images/p116-2.jpg"><img src="images/p116-2.jpg" width="250" alt="Partridge Island and the breakwater, 14 August 1930"></a><br><sub>Partridge Island and the breakwater, 14 August 1930<br><i>Provincial Archives of New Brunswick, P116-2</i></sub></td>
+<td align="center" valign="top" width="33%"><a href="images/p225-4771.jpg"><img src="images/p225-4771.jpg" width="250" alt="Quarantine station building, colour slide, 1980s"></a><br><sub>Quarantine station building, colour slide, 1980s<br><i>Provincial Archives of New Brunswick, P225-4771</i></sub></td>
+</tr>
+</table>
+
+
+## Documents and records
+
+Two gallery pages let you read the 1847 records on screen.
+
+| Page | What it holds |
+|---|---|
+| [**The 1847 document gallery**](document-gallery-1847.md) | 68 items from the PANB exhibition "In the Wake of Dark Passage": letters, quarantine lists, newspaper reports, the Board of Physicians report, the 1848 plans, with transcripts |
+| [**RS555 immigration record scans**](rs555-records.md) | 244 page images of provincial immigration records, 1846–55: the island's correspondence and accounts, the 1846 return of deaths, the Emigrants' Hospital register |
+
+Still to be read or transcribed: the 1847–49 hospital patient lists, the 1846 return of deaths, and the island's correspondence and accounts ([open questions 16–18](../13-open-questions/README.md#quarantine-station-and-1847)).
+
+## Sources
+
+[^dp05]: PANB, "In the Wake of Dark Passage," Quarantine: Partridge Island, introductory text (item 05). Read it in the [document gallery](document-gallery-1847.md#05-partridge-island).
+[^wiki]: "Partridge Island (Saint John County)," Wikipedia (citing the McCord Museum, 1967.25A-C). General statements; to verify.
+[^rs555]: PANB, RS555 B1c2c, F16226 frame 0170. See [RS555 records](rs555-records.md).
+[^ip06]: PANB, RS555 B1b3, "List of Passenger Vessels at Quarantine," 31 May 1847 (also PANB P110-836). [Gallery item 06](document-gallery-1847.md#06-list-of-passenger-vessels-at-quarantine-in-the-port-saint-john).
+[^ip13]: Patrick Magullen, letter, *True Liberator*, 10 July 1847. [Gallery items 13-15](document-gallery-1847.md#13-true-liberator-letter-about-extortion-on-partridge-island).
+[^ip10]: Dr Robert Bayard to M. H. Perley, 7 July 1847, PANB RS555 B1c1. [Gallery items 10-11](document-gallery-1847.md#10-dr-robert-bayard-to-moses-perley).
+[^burials]: See [chapter 4, How many are buried](../04-cemeteries-and-memorials/README.md#how-many-are-buried) for the newspaper references.
+[^staff]: Project table of quarantine staff, doctors and chaplains (working files: `people/quarantine-staff-doctors-and-chaplains.md`), from PANB RS555 and the Irish Portal.
+[^dcb]: "Collins, James Patrick," *Dictionary of Canadian Biography*, vol. 7.
+[^nbm]: John Cunningham drawings, 1848, New Brunswick Museum; PANB MC90. See [site records](../06-buildings-and-foundations/site-records-and-plans.md), section 3.2.
+[^plans]: [Site records and plans](../06-buildings-and-foundations/site-records-and-plans.md), section 3.3 (R. C. John Dunn and the 1899 hospital).
+[^tj1924]: *Telegraph-Journal*, 19 July 1924, p. 14.
+[^dnd]: LAC war diary, 3rd (NB) Coast Brigade, Sept 1939 (T-16438, image 660). See [the war diary](../05-military-defences/war-diary-1939-1941.md).
+
+
+---
+
+<p align="center"><a href="../02-light-station-and-fog-alarm/README.md">← 2. Light Station &amp; Fog Alarm</a> &nbsp;·&nbsp; <a href="../README.md#contents">Contents</a> &nbsp;·&nbsp; <a href="../04-cemeteries-and-memorials/README.md">4. Cemeteries &amp; Memorials →</a></p>
+

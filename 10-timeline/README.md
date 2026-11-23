@@ -1,0 +1,102 @@
+# 10. Timeline
+
+<p align="center"><a href="images/p46-841.jpg"><img src="images/p46-841.jpg" width="100%" alt="Partridge Island, St. John, N.B., postcard, 1909"></a><br>
+<sub><b>Partridge Island, St. John, N.B., postcard, 1909.</b> Provincial Archives of New Brunswick, P46-841. <a href="https://github.com/Partridge-island/partridge-island-media/blob/main/archives/panb-images/PANB_P46-841.jpg">Full resolution</a></sub></p>
+
+
+**The island's history on one page.** The diagram gives the shape of the story; the table below gives every dated event with its confidence and source.
+
+**On this page:** [At a glance](#at-a-glance) · [Every dated event](#every-dated-event) · [Adding to the timeline](#adding-to-the-timeline)
+
+## At a glance
+
+```mermaid
+timeline
+    title Partridge Island at a glance
+    section Light & signals, 1785-1850
+        1785 : Saint John harbour quarantine use of Partridge Island begins
+        1788 : NB Lighthouse Act provides for a light on Partridge Island
+        1791 : First light lit, Samuel Duffy keeper
+        1810 : Duffy removed for age, Lewis Huestis follows
+    section Famine & quarantine, 1846-1900
+        1846 : Returns of deaths in the Partridge Island hospital
+        1847 : Quarantine list of 31 May 1847, Irish famine migration peaks : Dr James P. Collins dies of typhus on the island, in the keeper's hous... : Thomas O'Keleher, "Plan of Partridge Island", marks the graveyard and ...
+        1848 : John Cunningham drawings for the fever hospital, superintendent's hous...
+        1859 : Fog bell kept by James W. Wilson
+        1860 : First steam fog alarm, James W. Wilson engineer
+        1875 : Daily Telegraph retrospective on the island
+    section Twentieth century, 1900-1947
+        1913 : New diaphone fog signal described by keeper J. B. Day
+        1918 : Hazel Day raises the signal flags announcing the Armistice
+        1927 : Celtic Cross unveiled by Lt.-Gov. Todd
+        1932 : George McArthur, builder of the Celtic Cross, buried at its base
+        1940 : Eastern Contractors Ltd. $267,000 war-time contract
+        1941 : WWII coast-defence battery in use
+        1943 : Board of Inquiry into the HDC 15 incident, Chaplain A. R. Perkins a wi...
+    section After the garrison, 1948-today
+        1954 : Fog-alarm building burns, new diesel diaphone installed
+        1957 : Saint John pilot boat lost off the island after collision with Fort Av...
+        1960 : Present concrete light tower lit
+        1974 : Partridge Island Quarantine Station designated a National Historic Sit...
+        1986 : Light station destaffed - conflicts with 1989
+        1988 : Province designates the island a historic place
+        1989 : Automation / last keeper leaves - conflicts with 1986
+        1995 : Transport Canada land declared surplus, MP Elsie Wayne asks for transf...
+        2006 : Light tower becomes a Recognized Federal Heritage Building
+        2015 : Heritage Lighthouse Protection Act petition - tower not designated
+        2016 : CBC reports 2004 contamination study
+```
+
+
+## Every dated event
+
+Confidence: ✅ documented in a contemporary source · 📋 from a compiled list · 🔹 probable · ⚠️ sources conflict · ❔ still to verify.
+
+| Date | Event | Theme | Confidence | Sources |
+|---|---|---|---|---|
+| **1785** | Saint John harbour quarantine use of Partridge Island begins (traditional date; verify) | quarantine | ❔ to verify | <sub>Plan/website outline; PIRP</sub> |
+| **1788** | NB Lighthouse Act (28 Geo. III c.4) provides for a light on Partridge Island | light-station | ✅ documented | <sub>BNALD-NB-1788-c4</sub> |
+| **1791** | First light lit; Samuel Duffy keeper | light-station | 📋 compiled | <sub>LHF-1377</sub> |
+| **1810** | Duffy removed for age; Lewis Huestis follows (1810 or 1812) | light-station | 📋 compiled | <sub>LHF-1377</sub> |
+| **1846-05/06** | Returns of deaths in the Partridge Island hospital (G. J. Harding, Health Officer) | quarantine | ✅ documented | <sub>PANB-RS555-B1c2c</sub> |
+| **1847-05-31** | Quarantine list of 31 May 1847; Irish famine migration peaks | 1847 | ✅ documented | <sub>PANB-IrishPortal</sub> |
+| **1847** | Dr James P. Collins dies of typhus on the island, in the keeper's house | 1847 | ✅ documented | <sub>PANB-IrishPortal; LHF-1377</sub> |
+| **1847-10-06** | Thomas O'Keleher, "Plan of Partridge Island" (Crown Land Office); marks the graveyard and 1847 pits 1 and 2 | cemetery | ✅ documented | <sub>NBM original; PANB-P110-257</sub> |
+| **1848** | John Cunningham drawings for the fever hospital, superintendent's house, office and store | buildings | ✅ documented | <sub>NBM Cunningham drawings 1848</sub> |
+| **1859** | Fog bell kept by James W. Wilson | fog-alarm | ✅ documented | <sub>TG-1931-07-11</sub> |
+| **1860-04-01** | First steam fog alarm; James W. Wilson engineer | fog-alarm | ✅ documented | <sub>TG-1931-07-11; LHF-1377</sub> |
+| **1875-11-03** | Daily Telegraph retrospective on the island (graves "at the western end") | history | ✅ documented | <sub>TJ-1875-11-03-p1</sub> |
+| **1913** | New diaphone fog signal described by keeper J. B. Day | fog-alarm | ✅ documented | <sub>SJS-1913-12-13</sub> |
+| **1918-11-11** | Hazel Day raises the signal flags announcing the Armistice | light-station | ✅ documented | <sub>PIRP Day Collection</sub> |
+| **1927-10-10** | Celtic Cross unveiled by Lt.-Gov. Todd (built by George McArthur) | cemetery | ✅ documented | <sub>TG-1927-10-07; TG-1927-10-11</sub> |
+| **1932** | George McArthur, builder of the Celtic Cross, buried at its base | cemetery | ✅ documented | <sub>records-contamination-and-architectural-plans.md 3.4</sub> |
+| **1940-04-30** | Eastern Contractors Ltd. $267,000 war-time contract (probably the island battery) | wwii | 🔹 probable | <sub>TG-1940-05-02-p9</sub> |
+| **1941** | WWII coast-defence battery in use (site plan c.1941-44; Building 23 Artificers' Workshop) | wwii | ✅ documented | <sub>MRS388-fig3 (cite only); LAC war diary T-16438/T-16439</sub> |
+| **1943-04-17** | Board of Inquiry into the HDC 15 incident; Chaplain A. R. Perkins a witness | wwii | ✅ documented | <sub>TG-1943-04-15; LAC war diary</sub> |
+| **1954-02** | Fog-alarm building burns; new diesel diaphone installed | fog-alarm | ✅ documented | <sub>TJ-1954-05-27-p16 (cite only)</sub> |
+| **1957-01-14** | Saint John pilot boat lost off the island after collision with Fort Avalon; 7 lost | drownings | ✅ documented | <sub>TG-1957-01-15-p1 (cite only)</sub> |
+| **1960-07-07** | Present concrete light tower lit | light-station | ✅ documented | <sub>TG-1960-07-08-p11 (cite only)</sub> |
+| **1974-05-18** | Partridge Island Quarantine Station designated a National Historic Site | designation | ✅ documented | <sub>Parks Canada DFHD</sub> |
+| **1986** | Light station destaffed (LHF) - conflicts with 1989 | light-station | ⚠️ conflict | <sub>LHF-1377</sub> |
+| **1988-07-19** | Province designates the island a historic place | designation | ✅ documented | <sub>NB Register of Historic Places</sub> |
+| **1989** | Automation / last keeper leaves (FHBRO, press) - conflicts with 1986 | light-station | ⚠️ conflict | <sub>FHBRO-05-191; TJ-1997-07-03</sub> |
+| **1995-04-05** | Transport Canada land declared surplus; MP Elsie Wayne asks for transfer to Canadian Heritage | designation | ✅ documented | <sub>Hansard 1995-04-05</sub> |
+| **2006-12-14** | Light tower becomes a Recognized Federal Heritage Building (FHBRO 05-191) | designation | ✅ documented | <sub>FHBRO-05-191</sub> |
+| **2015-08-22** | Heritage Lighthouse Protection Act petition: tower not designated | designation | ✅ documented | <sub>Canada Gazette 2015-08-22</sub> |
+| **2016-03-21** | CBC reports 2004 contamination study | environment | ✅ documented | <sub>CBC 2016-03-21</sub> |
+
+<sub>Generated from <a href="https://github.com/Partridge-island/partridge-island-data/blob/main/data/timeline/timeline.csv">timeline.csv</a>.</sub>
+
+
+> [!NOTE]
+> Several early dates are traditional and still need a primary source, notably the 1785 start of quarantine use, and the 1986 or 1989 de-staffing of the light station. See [open questions](../13-open-questions/README.md).
+
+## Adding to the timeline
+
+The table is built from `timeline.csv` in the [data repository](https://github.com/Partridge-island/partridge-island-data/blob/main/data/timeline/timeline.csv). Add a row there with its source key and rebuild, and the event appears here and in the diagram.
+
+
+---
+
+<p align="center"><a href="../09-wrecks-and-rescues/README.md">← 9. Wrecks &amp; Rescues</a> &nbsp;·&nbsp; <a href="../README.md#contents">Contents</a> &nbsp;·&nbsp; <a href="../11-maps-and-aerials/README.md">11. Maps &amp; Aerials →</a></p>
+

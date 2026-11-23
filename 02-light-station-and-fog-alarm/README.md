@@ -1,0 +1,153 @@
+# 2. Light Station & Fog Alarm
+
+<p align="center"><a href="images/p210-1745.jpg"><img src="images/p210-1745.jpg" width="420" alt="The old wooden lighthouse, about 1900-1915"></a><br>
+<sub><b>The old wooden lighthouse, about 1900-1915.</b> Provincial Archives of New Brunswick, P210-1745. <a href="https://github.com/Partridge-island/partridge-island-media/blob/main/archives/panb-images/PANB_P210-1745.jpg">Full resolution</a></sub></p>
+
+
+**A light has shown from Partridge Island since 1791, making it one of the oldest light stations in what is now Canada.** In 1859–60 a steam fog alarm was added, the first in British North America. For almost two hundred years keepers and their families lived beside the light, until the station was de-staffed in the late 1980s.
+
+**On this page:** [The first light](#the-first-light-1791) · [The towers](#the-towers) · [The steam fog alarm](#the-steam-fog-alarm) · [Diaphones, fire and silence](#diaphones-fire-and-silence) · [The keepers](#the-keepers) · [The light today](#the-light-today) · [Further reading](#further-reading) · [Sources](#sources)
+
+## The first light, 1791
+
+New Brunswick's Lighthouse Act of 1788 provided for a light on Partridge Island.[^act] It was lit in **1791**, with **Samuel Duffy** as the first keeper.[^lhf] It is often called the third light station built in British North America.[^wiki] A signal station was kept beside it, and flags hoisted there warned the harbour of ships coming up the Bay of Fundy.
+
+## The towers
+
+The island has had several towers on its summit. They are listed here as far as the records show; exact dates for the early towers are still to be researched.
+
+| Tower | What we know |
+|---|---|
+| Early wooden towers | Shown in photographs from about 1895 to 1937. The tower stood within an earthwork battery ring on the summit.[^map] |
+| The present concrete tower | Lit on **7 July 1960**, when the old tower was put out and pulled down. Recognized Federal Heritage Building, 2006.[^tg1960][^fhbro] |
+
+<table>
+<tr>
+<td align="center" valign="top" width="33%"><a href="images/p193-34.jpg"><img src="images/p193-34.jpg" width="250" alt="Partridge Island from the breakwater, about 1895-1898, with the lighthouse at the summit"></a><br><sub>Partridge Island from the breakwater, about 1895-1898, with the lighthouse at the summit<br><i>Provincial Archives of New Brunswick, P193-34</i></sub></td>
+<td align="center" valign="top" width="33%"><a href="images/p210-3147.jpg"><img src="images/p210-3147.jpg" width="250" alt="Lighthouse and station buildings on the rocks, about 1900-1915"></a><br><sub>Lighthouse and station buildings on the rocks, about 1900-1915<br><i>Provincial Archives of New Brunswick, P210-3147</i></sub></td>
+<td align="center" valign="top" width="33%"><a href="images/p116-75.jpg"><img src="images/p116-75.jpg" width="250" alt="The lighthouse on its hill, August 1937"></a><br><sub>The lighthouse on its hill, August 1937<br><i>Provincial Archives of New Brunswick, P116-75</i></sub></td>
+</tr>
+</table>
+
+
+<table>
+<tr>
+<td align="center" valign="top" width="33%"><a href="images/p116-185.jpg"><img src="images/p116-185.jpg" width="250" alt="A lighthouse under construction on Partridge Island (date not recorded)"></a><br><sub>A lighthouse under construction on Partridge Island (date not recorded)<br><i>Provincial Archives of New Brunswick, P116-185</i></sub></td>
+<td align="center" valign="top" width="33%"><a href="images/p116-250.jpg"><img src="images/p116-250.jpg" width="250" alt="Partridge Island lighthouse, 1963 (the concrete tower lit in 1960)"></a><br><sub>Partridge Island lighthouse, 1963 (the concrete tower lit in 1960)<br><i>Provincial Archives of New Brunswick, P116-250</i></sub></td>
+<td align="center" valign="top" width="33%"><a href="images/p225-5370.jpg"><img src="images/p225-5370.jpg" width="250" alt="The lighthouse and keeper&#x27;s house, colour slide, 1985"></a><br><sub>The lighthouse and keeper&#x27;s house, colour slide, 1985<br><i>Provincial Archives of New Brunswick, P225-5370</i></sub></td>
+</tr>
+</table>
+
+
+> [!NOTE]
+> The photograph of a lighthouse under construction (PANB P116-185) is undated. It may show the 1960 tower being built or an earlier tower; this has not been checked.
+
+## The steam fog alarm
+
+Fog is the great danger at the mouth of Saint John Harbour. Before 1859 a clockwork fog bell was rung on the island, tended at times by artillerymen of the battery.[^fog]
+
+The story of the steam fog alarm is more tangled than the plaque suggests.[^fog]
+
+1. In April 1859 the engineer **T. T. Vernon Smith** submitted a drawing for a steam whistle. It was built by Fleming & Humbert under his supervision.
+2. It was tested on **14 November 1859** and heard 6 to 10 miles away.
+3. It went into regular service the next spring, with **James Wilson** as its first engineer from **1 April 1860**.
+4. In 1864 a committee of the New Brunswick House of Assembly found that **Robert Foulis**, a Saint John civil engineer, was "the true inventor" of the steam fog alarm. Foulis received recognition but no money, and died poor in 1866.
+
+<table>
+<tr>
+<td align="center" valign="top" width="33%"><a href="images/p116-241.jpg"><img src="images/p116-241.jpg" width="250" alt="The Partridge Island fog alarm, sketch attributed to J. C. Miles, about 1865"></a><br><sub>The Partridge Island fog alarm, sketch attributed to J. C. Miles, about 1865<br><i>Provincial Archives of New Brunswick, P116-241</i></sub></td>
+<td align="center" valign="top" width="33%"><a href="images/p4-3-48.jpg"><img src="images/p4-3-48.jpg" width="250" alt="&quot;Original fog horn, Partridge Island - St. John Harbor,&quot; 1878-1896"></a><br><sub>&quot;Original fog horn, Partridge Island - St. John Harbor,&quot; 1878-1896<br><i>Provincial Archives of New Brunswick, P4-3-48</i></sub></td>
+<td align="center" valign="top" width="33%"><a href="images/foghorn1898.jpg"><img src="images/foghorn1898.jpg" width="250" alt="&quot;Fog horn, Partridge Island,&quot; photograph dated 14 August 1898"></a><br><sub>&quot;Fog horn, Partridge Island,&quot; photograph dated 14 August 1898<br><i>New Brunswick Museum, PR2004-001.42.3-177, via Wikimedia Commons</i></sub></td>
+</tr>
+</table>
+
+
+The Historic Sites and Monuments Board of Canada plaque, designated in 1925, calls the 1859 alarm "the first steam fog horn ever constructed or operated in the world."[^fog]
+
+<p align="center"><a href="images/p93-sj-190.jpg"><img src="images/p93-sj-190.jpg" width="340" alt="Historic Sites and Monuments Board of Canada plaque: &quot;First Steam Fog Horn&quot;"></a><br>
+<sub><b>Historic Sites and Monuments Board of Canada plaque: &quot;First Steam Fog Horn&quot;.</b> Provincial Archives of New Brunswick, P93-SJ-190. <a href="https://github.com/Partridge-island/partridge-island-media/blob/main/archives/panb-images/PANB_P93-SJ-190.jpg">Full resolution</a></sub></p>
+
+
+> [!NOTE]
+> **"First in the world" is disputed.** A ship's steam whistle was used as a fog signal at Beavertail, Rhode Island, in 1857. It is fair to say Partridge Island had the first steam fog alarm in British North America, and the first in regular coded service. Whether it was the first anywhere depends on how a "fog alarm" is defined.[^fog]
+
+## Diaphones, fire and silence
+
+| Years | Fog signal |
+|---|---|
+| 1859/60–1906 | Steam whistle; new buildings 1878, a second whistle 1883, a brick engine house 1905 |
+| 1906–1954 | Compressed-air diaphone; a 5-inch diaphone replaced the 4-inch by December 1913 |
+| 1933 | An experimental two-tone diaphone. The "talking fog horn" announced that year never spoke |
+| 1940–42 | A new concrete fog-alarm building, part of the wartime works |
+| February 1954 | The fog-alarm building and diaphone burned. A diesel-driven diaphone replaced them in May 1954 |
+| by August 1972 | An electronic, automatic horn |
+
+The electronic horn kept sounding for about a decade after the last keepers left.[^fog]
+
+<p align="center"><a href="images/p110-834.jpg"><img src="images/p110-834.jpg" width="640" alt="Partridge Island and the fog alarm (date not recorded)"></a><br>
+<sub><b>Partridge Island and the fog alarm (date not recorded).</b> Provincial Archives of New Brunswick, P110-834. <a href="https://github.com/Partridge-island/partridge-island-media/blob/main/archives/panb-images/PANB_P110-834.jpg">Full resolution</a></sub></p>
+
+
+## The keepers
+
+Sixteen or so head keepers are known by name, from Samuel Duffy in 1791 to Ralph Eldridge in the 1980s. Harold E. Wright counted "over two dozen light keepers and their assistants," eight of them of Irish background.[^wright] Most assistants are still unnamed.
+
+| Years | Keeper |
+|---|---|
+| 1791–1810 | Samuel Duffy |
+| 1810–1827 | Lewis Huestis (Huetis) |
+| 1830–1842 | James Reed |
+| 1843–1873 | Alexander Reed (Reid) |
+| 1859–1900 | James Woodburn Wilson Sr. |
+| 1900–1906 | D. L. (David L.) Richards |
+| 1906–1913 | Hugh Andrews |
+| 1913–1927 | Jedidiah B. Day |
+| 1927 | S. W. Herrington |
+| 1927–1950 | Harold Lauder |
+| 1950 | Edward Richard |
+| 1950–1966 | Thomas Furness |
+| 1967–1972 | Lawrence B. Benson |
+| 1972–1975 | Albert S. Smith |
+| 1971–1986 | Ralph A. Eldridge |
+| 1976–1977 | Albert S. "Stan" Green |
+| 1948 | Eric Hazelwood |
+
+
+The full list, with confidence notes, families and the people who are often mistaken for keepers, is on its own page: **[Keepers of the light →](keepers.md)**
+
+Some keeper families are part of other stories in this book:
+
+- **Alexander Reed's** family helped the fever doctors in 1847, and **Dr James Patrick Collins** died in the keeper's house ([chapter 3](../03-quarantine-station-and-1847/README.md#the-doctors)).
+- **Hazel Day**, daughter of keeper J. B. Day, raised the signal flags announcing the Armistice on 11 November 1918.[^wright]
+- **James Wilson Jr.**, the keeper's son, drowned while bathing in 1876, and **James Richard Latimer**, son of an assistant keeper, drowned at the wharf in 1958 ([chapter 8](../08-drownings/README.md)).
+
+## The light today
+
+The light is an active aid to navigation under the Canadian Coast Guard: a white flash every 7.5 seconds, 35 metres above the water (List of Lights No. 100).[^records] The station was de-staffed in **1986** according to Lighthouse Friends, or **1989** according to the federal heritage report and press accounts. That conflict is [open question 7](../13-open-questions/README.md).[^lhf][^fhbro]
+
+A petition to protect the tower under the Heritage Lighthouse Protection Act did not lead to designation (2015).[^records]
+
+## Further reading
+
+| Page | What it covers |
+|---|---|
+| [Keepers of the light](keepers.md) | Every known keeper and assistant, the light-station families, and people often confused with keepers |
+| [The fog alarm: full research report](fog-alarm-history.md) | Foulis and Smith, each fog signal, the buildings, signal patterns, and every conflict in the sources |
+
+## Sources
+
+[^act]: New Brunswick, Acts 1788, 28 Geo. III c. 4 (Lighthouse Act). British North America Legislative Database (UNB).
+[^lhf]: Kraig Anderson, "Partridge Island Lighthouse," Lighthouse Friends. https://www.lighthousefriends.com/light.asp?ID=1377
+[^wiki]: "Partridge Island (Saint John County)," Wikipedia (general statement; to verify).
+[^map]: Heritage map features 1, 2 and 5; see the [gazetteer](../06-buildings-and-foundations/gazetteer.md).
+[^tg1960]: *Evening Times-Globe*, 8 July 1960, p. 11 (cited only; in copyright).
+[^fhbro]: Federal Heritage Buildings Review Office, Heritage Character Statement 05-191. https://www.pc.gc.ca/apps/DFHD/page_fhbro_eng.aspx?id=11731
+[^fog]: [The fog alarm: full research report](fog-alarm-history.md), "Key findings" and sections 1–4, with its sources (Parks Canada DFHD id 1027; NB House of Assembly Journals 1864; *Times-Globe* 11 July 1931; *St. John Standard* 13 Dec 1913; Beavertail Lighthouse Museum).
+[^wright]: Harold E. Wright / Partridge Island Research Project, quoted in [Keepers of the light](keepers.md); Day Collection (PIRP).
+[^records]: Canadian Coast Guard List of Lights; *Canada Gazette*, 22 Aug 2015. See [site records](../06-buildings-and-foundations/site-records-and-plans.md), Key finding 5-6.
+
+
+---
+
+<p align="center"><a href="../01-the-island/README.md">← 1. The Island</a> &nbsp;·&nbsp; <a href="../README.md#contents">Contents</a> &nbsp;·&nbsp; <a href="../03-quarantine-station-and-1847/README.md">3. Quarantine Station &amp; 1847 →</a></p>
+
