@@ -11,6 +11,9 @@
 > [!NOTE]
 > These are real people, many with families still in Saint John. Names are given as the newspapers printed them. Shipwrecks and rescues are on their own page, [chapter 9](../09-wrecks-and-rescues/README.md).
 
+> [!TIP]
+> **Looking for a person?** Every person named on this page, in one A–Z table: [Names index](../15-names/drownings.md) · [every surname](../15-names/every-surname.md).
+
 ## How to read the lists
 
 | Mark | Meaning |

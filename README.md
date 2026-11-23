@@ -40,6 +40,7 @@ The Partridge Island Heritage Collection gathers what is known about the island,
 <tr>
 <td align="center" valign="top" width="33%"><a href="13-open-questions/README.md"><img src="images/cards/13.jpg" width="240" alt="Open Questions"></a><br><a href="13-open-questions/README.md"><b>13. Open Questions</b></a><br><sub>What we do not know yet</sub></td>
 <td align="center" valign="top" width="33%"><a href="14-researchers-and-credits/README.md"><img src="images/cards/14.jpg" width="240" alt="Researchers &amp; Credits"></a><br><a href="14-researchers-and-credits/README.md"><b>14. Researchers &amp; Credits</b></a><br><sub>Harold Wright, the Research Project, and all who helped</sub></td>
+<td align="center" valign="top" width="33%"><a href="15-names/README.md"><img src="images/cards/15.jpg" width="240" alt="Names"></a><br><a href="15-names/README.md"><b>15. Names</b></a><br><sub>Master name indexes: keepers, staff, soldiers, patients, the dead, drownings, wrecks</sub></td>
 </tr>
 </table>
 
@@ -50,6 +51,7 @@ The Partridge Island Heritage Collection gathers what is known about the island,
 | See the island on an interactive map | [11. Maps & Aerials](11-maps-and-aerials/README.md#the-interactive-heritage-map) |
 | Read the 1847 documents | [The 1847 document gallery](03-quarantine-station-and-1847/document-gallery-1847.md) |
 | Browse every archive photograph | [The photograph collection](12-archive-and-sources/photograph-collection.md) |
+| Find a person by name | [15. Names](15-names/README.md) · [Every surname](15-names/every-surname.md) |
 | Find a light keeper | [Keepers of the light](02-light-station-and-fog-alarm/keepers.md) |
 | See what is still unknown | [13. Open Questions](13-open-questions/README.md) |
 | See who has researched the island | [Past Researchers](14-researchers-and-credits/past-researchers.md) |

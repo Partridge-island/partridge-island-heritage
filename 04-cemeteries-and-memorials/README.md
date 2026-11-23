@@ -17,6 +17,9 @@
 > - **Consultation.** Before anything about human remains is published, the Irish-Canadian community, the Wolastoqey Nation and New Brunswick's Archaeology and Heritage Branch should be consulted.
 > - **Concerns or takedown requests:** Partridgeislandheritage@gmail.com.
 
+> [!TIP]
+> **Looking for a person?** Everyone known to have died or been buried on the island: [Names index](../15-names/burials-and-memorials.md) · [every surname](../15-names/every-surname.md).
+
 ## The burial grounds
 
 The dead were buried in several places over 150 years, and the sources disagree about where the 1847 graves lie.[^bg] A heritage-resources sheet from about 2000–2011 marks **six graveyards** along the south shore.[^bg] An 1875 account speaks of "a little graveyard at the western end," a belief recorded in 1924 places the Irish graves at the south-east corner, and an 1894 account mentions a trench of 1847 "just west of the quarantine hospital."[^bg]

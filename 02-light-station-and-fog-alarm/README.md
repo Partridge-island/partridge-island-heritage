@@ -42,6 +42,9 @@ The island has had several towers on its summit. They are listed here as far as 
 > [!NOTE]
 > The photograph of a lighthouse under construction (PANB P116-185) is undated. It may show the 1960 tower being built or an earlier tower; this has not been checked.
 
+> [!TIP]
+> **Looking for a person?** Every keeper, assistant and household member named in the sources: [Names index](../15-names/keepers.md) · [every surname](../15-names/every-surname.md).
+
 ## The steam fog alarm
 
 Fog is the great danger at the mouth of Saint John Harbour. Before 1859 a clockwork fog bell was rung on the island, tended at times by artillerymen of the battery.[^fog]

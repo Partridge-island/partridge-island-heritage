@@ -11,6 +11,9 @@
 > [!NOTE]
 > This chapter speaks of illness and death on a large scale. The people who suffered here are named, where the records name them, with respect.
 
+> [!TIP]
+> **Looking for a person?** Every named patient and emigrant (1,146 entries, including the 1847 death lists): [Names index](../15-names/patients-and-immigrants.md) · [every surname](../15-names/every-surname.md).
+
 ## Why a quarantine island
 
 When Saint John was incorporated in 1785, its charter set aside Partridge Island as a place of quarantine. An island outside the town, at the harbour mouth, could keep disease from reaching the city.[^dp05] The first recorded use as a quarantine station may be later than 1785; one account gives 1816, and a hospital was built in 1830.[^wiki] The exact start date is still to be verified.

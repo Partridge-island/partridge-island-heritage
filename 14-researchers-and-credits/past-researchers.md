@@ -158,5 +158,5 @@ Additions and corrections are welcome, and will be added here as they are confir
 
 ---
 
-<p align="center"><a href="README.md">↑ Researchers &amp; Credits</a> &nbsp;·&nbsp; <a href="../13-open-questions/README.md">← 13. Open Questions</a> &nbsp;·&nbsp; <a href="../README.md#contents">Contents</a></p>
+<p align="center"><a href="README.md">↑ Researchers &amp; Credits</a> &nbsp;·&nbsp; <a href="../13-open-questions/README.md">← 13. Open Questions</a> &nbsp;·&nbsp; <a href="../README.md#contents">Contents</a> &nbsp;·&nbsp; <a href="../15-names/README.md">15. Names →</a></p>
 

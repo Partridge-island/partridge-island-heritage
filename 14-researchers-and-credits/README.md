@@ -79,5 +79,5 @@ This private working edition was assembled in November 2026 by the Partridge Isl
 
 ---
 
-<p align="center"><a href="../13-open-questions/README.md">← 13. Open Questions</a> &nbsp;·&nbsp; <a href="../README.md#contents">Contents</a></p>
+<p align="center"><a href="../13-open-questions/README.md">← 13. Open Questions</a> &nbsp;·&nbsp; <a href="../README.md#contents">Contents</a> &nbsp;·&nbsp; <a href="../15-names/README.md">15. Names →</a></p>
 

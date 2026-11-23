@@ -12,6 +12,9 @@
 
 Harold Wright, speaking about "Living on Partridge Island," said hundreds of people lived on the island over the years, and that there were parties, dances and sports.[^wright] In 1948 there were three families on the island: the keeper Harold Lauder's, the assistant keeper Eric Hazelwood's, and the radio-beacon operator John Reid's.[^keepers]
 
+> [!TIP]
+> **Looking for a particular person?** Every name in the Collection's sources is in the [master name indexes](../15-names/README.md): keepers, staff, soldiers, patients and immigrants, the dead, drownings, wrecks and residents.
+
 > [!NOTE]
 > This chapter names people found in published records. It does not include contact details of living people or private family research.
 

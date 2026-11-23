@@ -11,6 +11,9 @@
 > [!NOTE]
 > People who drowned are listed by name in [chapter 8, Drownings](../08-drownings/README.md). This page is about the vessels and the rescues.
 
+> [!TIP]
+> **Looking for a person?** Every vessel, master, crew member and rescuer, in one A–Z table: [Names index](../15-names/wrecks.md) · [every surname](../15-names/every-surname.md).
+
 ## Wrecks and groundings
 
 | Date | Vessel | What happened | Lives | Where | Source |

@@ -128,7 +128,8 @@ His father James Reed died in office in Sept 1835, and a keeper's journal quoted
 ## Notes
 - **Nov 2026:** **Answered: 1835.** The *New-Brunswick Almanack* for 1835 names James Reed as keeper; the almanacs for 1836, 1837 and 1840 name "Alexander Reed, Keeper of the Partridge Island Light House" (Canadiana oocihm.38419 p.52; 38420 p.50; 38421 p.13; 32341 p.43). The *NB Courier* of 7 Mar 1840 also calls him keeper (DFJ guid 4ccbc52c-ebba-4000-a282-cd99ea727612). There was no 1835–43 gap.
 - **"Mr. Holmes":** not the head keeper in 1836. Edward G. Holmes, 85, died "at residence of Alexander REED, Partridge Island" (*Morning Telegraph*, 2 Nov 1867; DFJ guid c981a659-2f31-4877-b075-3dd3f7d620a3). He is probably the Holmes remembered in 1931, as a member of the household or an assistant; still unconfirmed.
-- Not yet checked: the almanacs for 1838, 1839 and 1841–43 (online at Canadiana: oocihm.38422, 38423, 39607, 38425, 39608), and Alexander Reed's 1848 petition in the Assembly Journal.
+- **Almanacs 1838–43, checked Nov 2026:** the NB Almanack for 1838 (oocihm.38422 p.6), 1839 (38423 p.22), 1841 (39607 p.26), 1842 (38425 p.24) and 1843 (39608 p.23) all name "Alexander Reed, Keeper of the Partridge Island Light House". The run 1836–43 is now unbroken.
+- Not yet checked: Alexander Reed's 1848 petition in the Assembly Journal.
 
 </details>
 
