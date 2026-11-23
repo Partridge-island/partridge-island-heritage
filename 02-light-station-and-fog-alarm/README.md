@@ -117,7 +117,7 @@ Newspaper death notices have now filled in the early keepers. **Lewis Huestis** 
 
 The full list, with confidence notes, families and the people who are often mistaken for keepers, is on its own page: **[Keepers of the light →](keepers.md)**
 
-Some keeper families are part of other stories in this book:
+Some keeper families are part of other stories in this Collection:
 
 - **Alexander Reed's** family helped the fever doctors in 1847, and **Dr James Patrick Collins** died in the keeper's house ([chapter 3](../03-quarantine-station-and-1847/README.md#the-doctors)).
 - **Hazel Day**, daughter of keeper J. B. Day, raised the signal flags announcing the Armistice on 11 November 1918.[^wright]

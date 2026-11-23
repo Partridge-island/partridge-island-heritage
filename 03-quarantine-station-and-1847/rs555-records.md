@@ -13,7 +13,7 @@ Credit for every image: Provincial Archives of New Brunswick, RS555 Immigration 
 
 ## What the records say
 
-These summaries were read by eye from the scans for this book. Spellings follow the documents. Readings marked "?" are uncertain.
+These summaries were read by eye from the scans for this Collection. Spellings follow the documents. Readings marked "?" are uncertain.
 
 ### The 1846 return of deaths
 

@@ -163,9 +163,9 @@ The [RS555 page](rs555-records.md#what-the-records-say) has transcriptions and s
 [^wiki]: "Partridge Island (Saint John County)," Wikipedia (citing the McCord Museum, 1967.25A-C). General statements; to verify.
 [^rs555]: PANB, RS555 B1c2c, F16226 frame 0170. See [RS555 records](rs555-records.md).
 [^c1846]: *New Brunswick Courier*, 23 May 1846, via the Daniel F. Johnson newspaper index: [DFJ entry](https://archives2.gnb.ca/Search/NewspaperVitalStats/Details.aspx?culture=en-CA&guid=2ff03079-0bfa-4d9e-a28a-8d3021d5d5c4).
-[^aug47]: W. S. Harding, Health Officer, to Dr R. Bayard, Partridge Island, 26 August 1847. PANB RS555 B1c2a, F16226 frame 0067. Read by eye for this book.
+[^aug47]: W. S. Harding, Health Officer, to Dr R. Bayard, Partridge Island, 26 August 1847. PANB RS555 B1c2a, F16226 frame 0067. Read by eye for this Collection.
 [^hosp47]: "Number of Patients admitted into the Emigrant Hospital between May the 8th and August the 30th 1847," signed William Craig, Keeper. PANB RS555 B1c3, F16226 frame 0173. See [RS555 records](rs555-records.md#the-emigrant-hospital-saint-john-1847-and-1848).
-[^chol54]: PANB RS555 B1c2a: telegram, Mayor James Olive to Hon. John R. Partelow, 20 April 1854 (frame 0115); G. J. Harding, daily reports to the Chairman of the Board of Health, 24 April–9 May 1854 (frames 0106–0113). Read by eye for this book.
+[^chol54]: PANB RS555 B1c2a: telegram, Mayor James Olive to Hon. John R. Partelow, 20 April 1854 (frame 0115); G. J. Harding, daily reports to the Chairman of the Board of Health, 24 April–9 May 1854 (frames 0106–0113). Read by eye for this Collection.
 [^ip06]: PANB, RS555 B1b3, "List of Passenger Vessels at Quarantine," 31 May 1847 (also PANB P110-836). [Gallery item 06](document-gallery-1847.md#06-list-of-passenger-vessels-at-quarantine-in-the-port-saint-john).
 [^ip13]: Patrick Magullen, letter, *True Liberator*, 10 July 1847. [Gallery items 13-15](document-gallery-1847.md#13-true-liberator-letter-about-extortion-on-partridge-island).
 [^ip10]: Dr Robert Bayard to M. H. Perley, 7 July 1847, PANB RS555 B1c1. [Gallery items 10-11](document-gallery-1847.md#10-dr-robert-bayard-to-moses-perley).

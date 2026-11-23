@@ -76,7 +76,7 @@ In 1926 the Saint John City Cornet Band asked the contractor **George McArthur**
 The inscription records that about 600 Irish emigrants were buried on the island, and names Dr James Patrick Collins, who died caring for them.[^cross]
 
 > [!NOTE]
-> **Date settled: 10 October 1927.** PANB's exhibition text gives 2 October 1927. But the Saint John *Times-Globe* of 7 and 11 October 1927, written at the time, gives 10 October, so this book follows the newspapers. (2 October 1927 was a Sunday, and 10 October a Monday.) The PANB date may be an earlier planned date or a slip.[^cross]
+> **Date settled: 10 October 1927.** PANB's exhibition text gives 2 October 1927. But the Saint John *Times-Globe* of 7 and 11 October 1927, written at the time, gives 10 October, so this Collection follows the newspapers. (2 October 1927 was a Sunday, and 10 October a Monday.) The PANB date may be an earlier planned date or a slip.[^cross]
 
 The Cross was the scene of yearly pilgrimages. In 1930, for example, the Ancient Order of Hibernians laid flowers there.[^cross] It was restored and rededicated in 1985.[^wiki] Today the island is a stop on the Bronze Shoes Global Famine Way.[^cross]
 

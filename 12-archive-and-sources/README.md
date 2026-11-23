@@ -4,7 +4,7 @@
 <sub><b>List of passenger vessels at quarantine, Partridge Island, 31 May 1847 (RS555 B1b3).</b> Provincial Archives of New Brunswick, P110-836. <a href="https://github.com/Partridge-island/partridge-island-media/blob/main/archives/panb-images/PANB_P110-836.jpg">Full resolution</a></sub></p>
 
 
-**Everything in this book rests on sources: archive documents, photographs, newspapers, maps and published research.** This chapter is the guide to them. It lists every source key used in the book, and links to the photograph collection, the archive catalogue and the newspaper history.
+**Everything in this Collection rests on sources: archive documents, photographs, newspapers, maps and published research.** This chapter is the guide to them. It lists every source key used in the Collection, and links to the photograph collection, the archive catalogue and the newspaper history.
 
 **On this page:** [Browse the archive](#browse-the-archive) · [How sources are cited](#how-sources-are-cited) · [Master source list](#master-source-list) · [Where the originals are](#where-the-originals-are)
 
@@ -27,7 +27,7 @@ Each chapter ends with numbered footnotes. Click a number in the text to jump to
 ## Master source list
 
 
-Every fact in this book should point to a key below. Rights categories: **a** our own work; **b** public domain / expired Crown copyright; **c** archive scan with reproduction terms; **d** in copyright, cite and link only; **e** personal information.
+Every fact in this Collection should point to a key below. Rights categories: **a** our own work; **b** public domain / expired Crown copyright; **c** archive scan with reproduction terms; **d** in copyright, cite and link only; **e** personal information.
 
 ### Principal source keys
 | Key | Source | Repository / link | Rights |

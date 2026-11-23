@@ -1,6 +1,6 @@
 <p align="center"><img src="images/banner.jpg" width="100%" alt="Partridge Island from the harbour, postcard about 1910"></p>
 
-<h1 align="center">Partridge Island</h1>
+<h1 align="center">Partridge Island Heritage Collection</h1>
 <p align="center"><b>A heritage record of the island at the mouth of Saint John Harbour, New Brunswick</b><br>
 <sub>Light station since 1791 · Quarantine station 1785–1941 · The famine year of 1847 · Harbour defences 1800–1947 · National Historic Site 1974</sub></p>
 
@@ -10,9 +10,9 @@ Partridge Island is a small, rocky island of about 25 hectares at the mouth of S
 
 In 1847, ships carrying Irish families fleeing the Great Famine brought typhus to the quarantine station. Hundreds of people are buried on the island, most in unmarked graves. A Celtic Cross raised in 1927 stands over them.
 
-This book gathers what is known about the island, chapter by chapter, with the archive photographs and documents shown right on the page. Every fact points to its source, and anything uncertain is marked as uncertain.
+The Partridge Island Heritage Collection gathers what is known about the island, topic by topic, with the archive photographs and documents shown right on the page. Every fact points to its source, and anything uncertain is marked as uncertain.
 
-> **Start here →** [**1. The Island**](01-the-island/README.md), then follow the *Next chapter* links at the foot of each page.
+> **Start here →** [**1. The Island**](01-the-island/README.md), then follow the links at the foot of each page.
 
 ## Contents
 

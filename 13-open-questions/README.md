@@ -154,7 +154,7 @@ Transcribe RS555 B1c3, Emigrants' Hospital patients 1847-49 (35 pages, unread).
 Read RS555 B1c2c, return of deaths at the PI hospital, 1846.
 
 ## Notes
-- **Nov 2026:** Transcribed in the heritage book (chapter 3, RS555 page). Eight deaths, 19 May–16 June 1846, from the *Envoy* (Londonderry), *Albion*, *Martha* and *Coxon* (Cork) and *Sir James McDonnell* (Tralee). Signed G. J. Harding, 24 June 1846.
+- **Nov 2026:** Transcribed in the Collection (chapter 3, RS555 page). Eight deaths, 19 May–16 June 1846, from the *Envoy* (Londonderry), *Albion*, *Martha* and *Coxon* (Cork) and *Sir James McDonnell* (Tralee). Signed G. J. Harding, 24 June 1846.
 
 </details>
 
