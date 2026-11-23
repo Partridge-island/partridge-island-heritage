@@ -31,7 +31,7 @@
 | Q8 | "McGowan lightkeeper in 1902" (2025 Telegraph-Journal retelling) vs D | open | `keepers` `data-correction` |
 | Q9 | "Last keeper's family" claim (Smith family) vs Eldridge to the 1980s | open | `keepers` |
 | Q24 | Who built and paid for the first tower, 1788-1791? | open | `keepers` `research-question` |
-| Q25 | When was Alexander Reed appointed keeper (1835 or 1843)? | open | `keepers` `research-question` |
+| Q25 | When was Alexander Reed appointed keeper (1835 or 1843)? | answered | `keepers` `research-question` |
 
 <details>
 <summary>Q1 in detail</summary>
@@ -41,7 +41,8 @@ Keeper gap 1827-1830 between Lewis Huestis and James Reed. (NB House of Assembly
 ## Notes
 - **Nov 2026:** Lewis Huestis died in office on 19 June 1828 (*NB Courier* 21 Jun 1828, DFJ). So the gap runs from **June 1828**, not 1827.
 - James Reed was keeper at his death on 20 Sep 1835 (*Royal Gazette* 30 Sep 1835, DFJ).
-- Still needed: the date James Reed was appointed (1828–30). Search the NB House of Assembly Journals for 1828–1830.
+- **Nov 2026 (later):** *The Saint John Almanack* for 1831 lists "Keeper of Light on Partridge Island — James Reed" (Canadiana oocihm.8_02229_1, p. 38 of the scan), and so does the *NB Almanack* for 1832 (oocihm.38416, p. 79). So James Reed was keeper by late 1830, and the gap is June 1828 to late 1830.
+- Still needed: the appointment itself, or an almanac for 1829 or 1830 (none found on Canadiana), or the NB House of Assembly Journals for 1828–30.
 
 </details>
 
@@ -124,16 +125,21 @@ The Lighthouse Act of 1788 (28 Geo. III c. 4) only funds the *support* of a ligh
 
 His father James Reed died in office in Sept 1835, and a keeper's journal quoted in 1875 already shows Alexander rescuing a pilot in 1840. The usual list starts him in 1843. Who kept the light between 1835 and 1843, and who was the "Mr. Holmes" of 1836?
 
+## Notes
+- **Nov 2026:** **Answered: 1835.** The *New-Brunswick Almanack* for 1835 names James Reed as keeper; the almanacs for 1836, 1837 and 1840 name "Alexander Reed, Keeper of the Partridge Island Light House" (Canadiana oocihm.38419 p.52; 38420 p.50; 38421 p.13; 32341 p.43). The *NB Courier* of 7 Mar 1840 also calls him keeper (DFJ guid 4ccbc52c-ebba-4000-a282-cd99ea727612). There was no 1835–43 gap.
+- **"Mr. Holmes":** not the head keeper in 1836. Edward G. Holmes, 85, died "at residence of Alexander REED, Partridge Island" (*Morning Telegraph*, 2 Nov 1867; DFJ guid c981a659-2f31-4877-b075-3dd3f7d620a3). He is probably the Holmes remembered in 1931, as a member of the household or an assistant; still unconfirmed.
+- Not yet checked: the almanacs for 1838, 1839 and 1841–43 (online at Canadiana: oocihm.38422, 38423, 39607, 38425, 39608), and Alexander Reed's 1848 petition in the Assembly Journal.
+
 </details>
 
 ### Quarantine station and 1847
 
 | # | Question | Status | Tags |
 |---|---|---|---|
-| Q16 | Transcribe RS555 B1c3, Emigrants' Hospital patients 1847-49 (35 pages | partly-answered | `quarantine` `1847` |
+| Q16 | Transcribe RS555 B1c3, Emigrants' Hospital patients 1847-49 (35 pages | answered | `quarantine` `1847` |
 | Q17 | Read RS555 B1c2c, return of deaths at the PI hospital, 1846 | answered | `quarantine` |
 | Q18 | Read RS555 B1c2a correspondence (93 pp.) and B1c2b accounts (48 pp.) | partly-answered | `quarantine` |
-| Q26 | The cholera ship *Blanche*, April 1854 | open | `quarantine` `research-question` |
+| Q26 | The cholera ship *Blanche*, April 1854 | partly-answered | `quarantine` `research-question` |
 
 <details>
 <summary>Q16 in detail</summary>
@@ -144,7 +150,10 @@ Transcribe RS555 B1c3, Emigrants' Hospital patients 1847-49 (35 pages, unread).
 - **Nov 2026:** Series read in outline.
 - Frame 0173 is the Emigrant Hospital (Saint John city) return for 8 May–30 Aug 1847: 1,148 admitted, 377 discharged, 213 died, 558 remaining (signed William Craig, Keeper).
 - Frames 0174–0206 are the 1848 register: 470 people (224 male, 246 female), 30 Apr 1848–1 Jan 1849, with name, age, place of birth, disability and deaths.
-- **The names are still to be transcribed** (about 470 rows).
+- **Nov 2026 (later):** All 470 rows transcribed, reading each two-page spread together, into `partridge-island-data/data/hospital/emigrant_hospital_1848.csv` (data dictionary: `emigrant_hospital_1848.schema.md`). The ship totals match the clerk's summary exactly (*Aeolus* 120, *Lady Sale* 31, *Yeoman* 9). Day totals match on 8 of 16 folios; the rest differ by small amounts or by exactly 100, probably the clerk's addition.
+- This register is the **city** Emigrant Hospital in Saint John, not the island hospital.
+- Summary and full name list: the Collection, chapter 3, RS555 records page, "The Emigrant Hospital register, 1848".
+- Left open: uncertain readings are marked "(?)" in the CSV. The male/female split comes from the page headings (folios 1–8 male, 9–16 female); the clerk's own split was 224/246.
 
 </details>
 
@@ -169,7 +178,14 @@ Read RS555 B1c2a correspondence (93 pp.) and B1c2b accounts (48 pp.).
   - the 1854 cholera ship *Blanche*: daily reports 24 Apr–9 May, and the mayor's telegram of 20 Apr ("34 deaths")
   - supply requisitions, 1846
   - John Cunningham's survey for a landing wharf (about 1849)
-- Most letters are still unread.
+- **Nov 2026 (later):** All 93 frames of B1c2a (0027–0119) were gone through, and the key letters were read and summarised by date. The table is on the RS555 records page, "Letters, 1846–1854". Highlights:
+  - *Pons Aelii* (June 1846): the island's wells were emptied washing the passengers
+  - new building handed over 8 June 1847; more than 500 sick on 26 June 1847; emigrants burnt Mr Reed's fences for fuel
+  - weekly return 13–20 July 1847; *British Merchant* (33 dead at sea)
+  - Royal Engineers' fortification plans constrain the rebuilding (Dec 1847)
+  - the 1853 Superintendent of Partridge Island, Thos. McAvity; landing and boat requests
+  - Harding's first report on the *Blanche* (35 cholera deaths at sea)
+- Still to do: a line-by-line reading of the B1c2b accounts (frames 0121–0168), and full transcripts of the longer letters.
 
 </details>
 
@@ -177,6 +193,11 @@ Read RS555 B1c2a correspondence (93 pp.) and B1c2b accounts (48 pp.).
 <summary>Q26 in detail</summary>
 
 Identify the *Blanche* and her voyage: her port of departure and line (the mayor's telegram says "Black Ball Line, 34 deaths"), the number of passengers, the names of those who died at sea and on the island, and where they were buried. Sources to try: Saint John papers for April–May 1854, Lloyd's List, and the rest of RS555 B1c2a.
+
+## Notes
+- **Nov 2026:** Harding's letter of about 21 April 1854 (RS555 B1c2a frame 0103) says that he inspected the *Blanche* **from Liverpool** on the 20th. "Asiatic Cholera" and choleric diarrhoea had carried off **35 passengers during the passage**, so the telegram's "34 deaths" were at sea. Seven adults and a child were on the sick list at landing.
+- On 28 April 1854 the Board of Health for Saint John and Portland had Harding's recommendation to release the ship from quarantine (frame 0118).
+- Still open: the line (Black Ball?), the passenger total, and the names of the dead.
 
 </details>
 

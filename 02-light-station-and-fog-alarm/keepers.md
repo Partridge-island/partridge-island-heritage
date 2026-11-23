@@ -19,8 +19,8 @@
 |---|---|---|---|---|
 | **Samuel Duffy** | head keeper | 1791 (lit) / list 1798-1811; "formerly light house keeper" at his death, Dec 1811 | 📋 compiled | Had left the post before his death in Dec 1811, which supports the 1810 change; his wife Catherine died on the island in 1803, aged 79 |
 | **Lewis Huestis (Huetis)** | head keeper | "resided 19 years on Partridge Island, Superintendant of Light House" at his death, 19 Jun 1828; list 1812-1827 | ✅ documented | Died in office 19 Jun 1828 aged 78 (or 88): the list end date 1827 is a year early, and his 19 years put the start c.1809-10, not 1812. Wife Sarah died on the island Feb 1827. |
-| **James Reed** | head keeper | "Keeper of Lighthouse on Partridge Island" at his death, 20 Sep 1835; list 1830-1842 | ✅ documented | Died 20 Sep 1835 aged 50, after a fall from a cliff on the island; branch pilot and captain in the Sea Fencibles. The list dates 1830-1842 cannot be right after 1835. Start (1828-1830) not yet documented. |
-| **Alexander Reed (Reid)** | head keeper | list 1843-1873; keeper by Mar 1840 (rescue of D. McDougall) | 📋 compiled | Probably succeeded his father in 1835 (not 1843); a keeper's journal quoted in 1875 credits him with a rescue in 1840. Family helped the 1847 fever doctors; Dr James P. Collins died in the keeper's house |
+| **James Reed** | head keeper | "Keeper of Light on Partridge Island" in the Saint John Almanack for 1831 and the NB Almanack for 1832 and 1835; "Keeper of Lighthouse on Partridge Island" at his death, 20 Sep 1835; list 1830-1842 | ✅ documented | Died 20 Sep 1835 aged 50, after a fall from a cliff on the island; branch pilot and captain in the Sea Fencibles. Keeper by late 1830 (almanac for 1831). Start between Jun 1828 and 1830 not yet documented. The list dates 1830-1842 cannot be right after 1835. |
+| **Alexander Reed (Reid)** | head keeper | "Keeper of the Partridge Island Light House" in the NB Almanack for 1836, 1837 and 1840; keeper at the McDougall rescue, Mar 1840; list 1843-1873 | ✅ documented | Succeeded his father after Sep 1835 (named keeper in the almanac for 1836), not in 1843. Emigrants burnt his field fences for fuel in June 1847 (RS555 B1c2a f.0053); he petitioned in 1848 for losses caused by the emigrants (LHF). Dr James P. Collins died in the keeper's house in 1847. Edward G. Holmes, 85, died at his residence on the island, Oct 1867. |
 | **James Woodburn Wilson Sr.** | fog-alarm engineer, then head keeper | fog bell 1859; steam fog alarm engineer 1 Apr 1860; lightkeeper 1873-1900 | ✅ documented | Combined light and fog-alarm keeper from 1873 |
 | **D. L. (David L.) Richards** | head keeper | appointed 19 Jul 1900; list 1900-1906 | ✅ documented | Had an unnamed assistant in Aug 1903 |
 | **Hugh Andrews** | head keeper | list 1906-1913; retired c. Feb 1913 | 📋 compiled |  |
@@ -61,12 +61,27 @@ The keeper list that most websites copy comes from Lighthouse Friends. For the f
 | 1 Mar 1827 | Sarah, wife of Lewis Huestis, died on Partridge Island, "where she had resided nearly 20 years" | The family arrived about 1807–1810 |
 | 21 Jun 1828 | Lewis Huestis died on the 19th, aged 78 (or 88), "resided 19 years on Partridge Island, Superintendant of Light House" | **Huestis was keeper until his death in June 1828**, not 1827, and started about 1809–10, not 1812 |
 | 30 Sep 1835 | James Reed, Esq., "Keeper of Lighthouse on Partridge Island," branch pilot, died on the 20th, aged 50. He was found on the north shore, thought to have fallen from a fifty-foot cliff. He was buried with Masonic honours in Portland | **James Reed died in office in 1835**, so the list's 1830–1842 cannot be right |
+| 7 Mar 1840 | Alexander Reed, "Keeper of the Partridge Island Light House," took the pilot Daniel McDougall off an upturned boat; James Lane, 18, son of Edward F. Lane, drowned. Mrs Reed nursed McDougall | A newspaper of the time names Alexander as keeper in 1840 |
 | 23 Dec 1843 | Catherine, eldest daughter of "the late James Reed, Partridge Island," married | Confirms the death |
 
+### The yearly almanacs
+
+The New Brunswick almanacs printed each year's list of Saint John officials, including the keeper of the Partridge Island light. Each was compiled late in the year before its date. The surviving copies on Canadiana settle the 1830s.[^alm]
+
+| Almanac for | Keeper named |
+|---|---|
+| 1831 (*Saint John Almanack*) | "Keeper of Light on Partridge Island — James Reed" |
+| 1832 | "James Reed, Esquire, Keeper of Partridge Island Light House" |
+| 1835 | "James Reed, Keeper of the Partridge Island Light House" |
+| 1836 | "Alexander Reed, Keeper of the Partridge Island Light House" |
+| 1837 | Alexander Reed |
+| 1840 | Alexander Reed |
+
 **What this means.**
-- The gap in the list between 1827 and 1830 is really **June 1828 to about 1830**. James Reed probably took over when Huestis died, but no appointment has been found.
-- Alexander Reed probably followed his father in **1835**, not 1843. A keeper's journal quoted in 1875 already shows Alexander rescuing a pilot off the island in 1840 ([chapter 9](../09-wrecks-and-rescues/README.md#rescues-from-the-island)).
-- The "Mr. Holmes" whom a 1931 reminiscence places on the island in 1836 is still unexplained.
+- **Huestis to James Reed.** The gap in the list between 1827 and 1830 is really **June 1828 to late 1830**. James Reed was keeper by the time the 1831 almanac was compiled, and probably took over when Huestis died. No appointment has been found.
+- **James Reed to Alexander Reed.** Alexander followed his father straight after his death in **September 1835**. He is named keeper in the almanac for 1836, not first in 1843 as the usual list has it. There was no gap from 1835 to 1843.
+- **"Mr. Holmes."** A 1931 reminiscence calls a "Mr. Holmes" the first keeper known, living on the island in 1836. The almanacs show that the keeper in 1836 was Alexander Reed, so Holmes was not the head keeper. But a Holmes did live with the Reeds: **Edward G. Holmes** died "at residence of Alexander Reed, Partridge Island" on a Thursday, probably 31 October 1867, aged 85.[^holmes] He may be the Mr. Holmes remembered, perhaps as an assistant or a member of the household. His link to the Reeds is not known.
+- **The 1847 emigrants.** In June 1847 emigrants short of firewood burnt the fences around Mr Reed's grass fields ([chapter 3](../03-quarantine-station-and-1847/README.md#1847)). Alexander Reed petitioned the Assembly in 1848 for his losses.[^lhf48]
 
 > [!NOTE]
 > **Edward Richard and Thomas Furness, 1950.** The *Telegraph-Journal* of 13 September 1950 calls Edward Richard "lightkeeper at Partridge Island." His father was his assistant, and the family had lived on the island through the previous school year. The usual list gives Harold Lauder to 1950 and then Thomas Furness from 1950. The most likely reading is that Richard held the post briefly between them, and that Furness followed late in 1950, after Richard's boat was wrecked and he spoke of giving up the job. A Department of Transport record is still needed to confirm it.
@@ -214,6 +229,9 @@ Jean MacCallum also wrote that “up to a dozen students” sometimes attended t
 
 Lighthouse Friends (Kraig Anderson), keeper list and narrative, https://www.lighthousefriends.com/light.asp?ID=1377 · Department of Marine and Fisheries annual reports · *Times-Globe* 11 July 1931 (Jean MacCallum's light-station history) · *Telegraph-Journal* 16 Oct 1948, 13 Sep 1950, 22 Jul 1958 · *St. John Standard* 13 Dec 1913 · Harold E. Wright, *The Diary of Nellie McGowan* (PIRP, 1984) · Saint John Free Public Library, "Telling Our Stories" memoirs (cited, not reproduced) · Find a Grave (Wilson family). Full citations are in the tables above.
 
+[^alm]: Canadiana (CIHM microfiche): *The Saint John Almanack … for 1831*, [p. 38 of the scan](https://www.canadiana.ca/view/oocihm.8_02229_1/38); *The New-Brunswick Almanack* for [1832](https://www.canadiana.ca/view/oocihm.38416/79), [1835](https://www.canadiana.ca/view/oocihm.38419/52), [1836](https://www.canadiana.ca/view/oocihm.38420/50), [1837](https://www.canadiana.ca/view/oocihm.38421/13) and [1840](https://www.canadiana.ca/view/oocihm.32341/43). The rescue of 1840: *New Brunswick Courier*, 7 Mar 1840, [DFJ entry](https://archives2.gnb.ca/Search/NewspaperVitalStats/Details.aspx?culture=en-CA&guid=4ccbc52c-ebba-4000-a282-cd99ea727612).
+[^holmes]: *Morning Telegraph*, 2 Nov 1867 ("d. Thursday … Edward G. HOLMES, age 85. Funeral from Reed's Point Wharf"), [DFJ entry](https://archives2.gnb.ca/Search/NewspaperVitalStats/Details.aspx?culture=en-CA&guid=c981a659-2f31-4877-b075-3dd3f7d620a3). The 1931 reminiscence: *Times-Globe*, 11 July 1931.
+[^lhf48]: Lighthouse Friends, citing the *Journal of the House of Assembly of New Brunswick*, 1848. The Journal entry itself still needs to be found.
 [^benson-obit]: "Laurence Benson Obituary," *Telegraph-Journal* / Remembering.ca, published 16 March 2021, https://telegraph-journal.remembering.ca/obituary/laurence-benson-1081807942 · Gannet Rock keeper list, Lighthouse Friends, https://www.lighthousefriends.com/light.asp?ID=1384 · "Mina Geraldine Benson," InMemoriam.ca (Ells Funeral Home), 2015, http://www.inmemoriam.ca/view-announcement-507447-mina-geraldine-benson.html.
 [^psae]: "Ralph Allen Eldridge," 2024 Public Service Award of Excellence, Government of Canada, https://www.canada.ca/en/government/publicservice/workforce/awards-recognition-special-events/public-service-award-excellence/public-service-award-excellence-2024.html · Green's Point keeper list, Lighthouse Friends, https://www.lighthousefriends.com/light.asp?ID=1024 · Machias Seal Island keeper list, Lighthouse Friends, https://www.lighthousefriends.com/light.asp?ID=1371.
 [^furness-son]: "Obituary for Thomas William Furness," Fundy Funeral Home, Saint John, 23 February 2007, https://www.fundyfuneralhome.com/obituary/Thomas-Furness. Used only for the parents' names and the fact that both were already deceased; surviving relatives are not listed here.

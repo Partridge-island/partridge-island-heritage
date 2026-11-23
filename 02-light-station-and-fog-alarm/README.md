@@ -92,14 +92,14 @@ The electronic horn kept sounding for about a decade after the last keepers left
 
 Sixteen or so head keepers are known by name, from Samuel Duffy in 1791 to Ralph Allen Eldridge in the 1980s. **Laurence Baker Benson**, principal keeper in the compiled list for 1967–1972, is confirmed as a Partridge Island keeper by his 2021 obituary. Harold E. Wright counted "over two dozen light keepers and their assistants," eight of them of Irish background.[^wright] Most assistants are still unnamed.
 
-Newspaper death notices have now filled in the early keepers. **Lewis Huestis** was "Superintendant of Light House" when he died on the island on 19 June 1828, after 19 years there. **James Reed** was "Keeper of Lighthouse" when he died on 20 September 1835 after a fall from a cliff on the island. So the often-copied list dates (Huestis 1812–1827, James Reed 1830–1842) are out by several years. The details are on the [keepers page](keepers.md#what-the-early-records-show).[^dfj]
+Newspaper death notices have now filled in the early keepers. **Lewis Huestis** was "Superintendant of Light House" when he died on the island on 19 June 1828, after 19 years there. **James Reed** was "Keeper of Lighthouse" when he died on 20 September 1835 after a fall from a cliff on the island. So the often-copied list dates (Huestis 1812–1827, James Reed 1830–1842) are out by several years. The yearly almanacs name James Reed as keeper from the 1831 edition and **Alexander Reed** from the 1836 edition, so the son took over in 1835, with no gap before 1843. The details are on the [keepers page](keepers.md#what-the-early-records-show).[^dfj]
 
 | Years | Keeper |
 |---|---|
 | 1791–1810 | Samuel Duffy |
 | 1809–1828 | Lewis Huestis (Huetis) |
 | 1828–1835 | James Reed |
-| 1843–1873 | Alexander Reed (Reid) |
+| 1835–1873 | Alexander Reed (Reid) |
 | 1859–1900 | James Woodburn Wilson Sr. |
 | 1900–1906 | D. L. (David L.) Richards |
 | 1906–1913 | Hugh Andrews |

@@ -36,7 +36,7 @@ The response changed the station. Permanent buildings were put up, and from then
 
 The potato famine began in Ireland in 1845. Many emigrants came from overflowing poorhouses, or were sent out by landlords, on ships "poorly suited and provisioned." Moses H. Perley, the government emigration agent from 1843, fought captains and brokers who broke the Passenger Act, sometimes paying for food out of his own pocket.[^dp05]
 
-In 1846 typhus, dysentery, measles and smallpox reached the island. The tents overflowed, and emigrants made shelters from ships' sails.[^dp05] A return of deaths at the island hospital survives for the 1846 season to 24 June, signed by Dr Harding. It names **eight people**, aged 19 to 58, who died between 19 May and 16 June. They came on the *Envoy* from Londonderry, the *Albion*, *Martha* and *Coxon* from Cork, and the *Sir James McDonnell* from Tralee. Most died of fever.[^rs555] The first of them, Grace McGowan, 19, was also reported in the *New Brunswick Courier*, which said that 52 sick passengers had been landed, 42 of them from the *Envoy*.[^c1846]
+In 1846 typhus, dysentery, measles and smallpox reached the island. The tents overflowed, and emigrants made shelters from ships' sails.[^dp05] A return of deaths at the island hospital survives for the 1846 season to 24 June, signed by Dr Harding. It names **eight people**, aged 19 to 58, who died between 19 May and 16 June. They came on the *Envoy* from Londonderry, the *Albion*, *Martha* and *Coxon* from Cork, and the *Sir James McDonnell* from Tralee. Most died of fever.[^rs555] On 3 June 1846 all the passengers of the *Pons Aelii* from Berehaven were landed. Dr Harding found "a dreadful scene of misery, men, women and children, all helpless." Washing them "took all the water on the Island … the wells completely emptied." By October all the sick had been discharged in good health.[^cor46] The first of them, Grace McGowan, 19, was also reported in the *New Brunswick Courier*, which said that 52 sick passengers had been landed, 42 of them from the *Envoy*.[^c1846]
 
 <p align="center"><a href="images/p110-636.jpg"><img src="images/p110-636.jpg" width="640" alt="The 1846 return of deaths at the island hospital, signed by Dr G. J. Harding. A transcription is on the [RS555 records](rs555-records.md#the-1846-return-of-deaths) page"></a><br>
 <sub><b>The 1846 return of deaths at the island hospital, signed by Dr G. J. Harding. A transcription is on the [RS555 records](rs555-records.md#the-1846-return-of-deaths) page.</b> Provincial Archives of New Brunswick, P110-636. <a href="https://github.com/Partridge-island/partridge-island-media/blob/main/archives/panb-images/PANB_P110-636.jpg">Full resolution</a></sub></p>
@@ -51,10 +51,13 @@ In 1846 typhus, dysentery, measles and smallpox reached the island. The tents ov
 Ships began arriving from Ireland in the spring of 1847, many carrying typhus. On 31 May 1847 a single list recorded the passenger vessels then held at quarantine.[^ip06]
 
 - The few hospital buildings were soon full, and **hundreds of military tents** were put up. They gave little shelter from wind, rain and the cold, damp ground.[^dp05]
+- The **new building** for the sick was handed over by the carpenters on **8 June 1847** and filled at once. Fifty sick still lay in tents, which "would only contain the sick."[^cor47]
+- On 26 June Dr Harding counted "upwards of five hundred souls" on the island, nearly all sick. Ships' crews put up tents made of sails. Short of firewood, the emigrants burnt the fences around **Mr Reed's** grass fields, which fed his cows over the winter. He was probably the light keeper, Alexander Reed.[^cor47]
 - Wells near the overflowing burial grounds were contaminated. Deaths reached **nineteen in a day**.[^dp05]
 - Labourers building new sheds left the work for fear of infection.[^dp05]
 - Lieutenant-Governor Colebrooke visited the island and ordered blankets, clothing, beds, tents and medicine.[^dp05]
 - Passengers complained in the newspapers of extortion on the island. Patrick Magullen, landed from the brig *Thorney Close* out of Donegal, wrote that he was held for nine days.[^ip13]
+- Perley's return for **13–20 July** counted 223 sick, 375 healthy people held for observation, 26 deaths and 181 discharges. The *British Merchant* arrived from Cork on 5 August; 33 of her 338 passengers had died at sea.[^cor47]
 - On **26 August 1847** the Health Officer reported **800 emigrants on the island, about 600 of them sick**. 716 had been discharged since 1 August, and 46 had died in the past week.[^aug47]
 - The last ships were among the worst. When the *Aeolus* arrived in October, Perley found its passengers "in the most abject state of poverty and destitution."[^dp05]
 
@@ -94,7 +97,8 @@ Ships began arriving from Ireland in the spring of 1847, many carrying typhus. O
 
 - **Dr George J. Harding**, Health Officer, signed the 1846 return of deaths. In 1847 he caught the fever and, "under great protest," was taken off the island.[^dp05][^staff]
 - **Dr William Stenning Harding**, his brother, became gravely ill with typhus in 1847, recovered, and took over. He served the station into the 1890s.[^staff]
-- **Dr James Patrick Collins**, born in County Cork about 1824, volunteered in June 1847. He caught typhus and died on **2 July 1847**, aged 23, in the light keeper's house. Nearly 4,000 people attended his funeral in Saint John. He is named on the Celtic Cross.[^dp05][^dcb]
+- **Dr James Patrick Collins**, born in County Cork about 1824, volunteered in June 1847. He caught typhus and died on **2 July 1847**, aged 23, in the light keeper's house. Nearly 4,000 people attended his funeral in Saint John. He is named on the Celtic Cross.[^dp05][^dcb] On 28 June the acting emigration agent wrote that both doctors sent to help Harding were ill with fever: "Doctor W. Harding was improving, but … Doctor Collins … would not survive his attack."[^cor47]
+- **Dr Mitchell** assisted Harding for some weeks in 1847 and had "a violent attack of the fever with delirium."[^cor47]
 - **Dr Robert Bayard** wrote to Perley on 7 July 1847 that the list of sick emigrants in the almshouse and hospital was "hourly increasing."[^ip10]
 
 ## After 1847: rebuilding plans
@@ -105,9 +109,11 @@ Ships began arriving from Ireland in the spring of 1847, many carrying typhus. O
 
 Perley and Harding pressed for a proper station. The Saint John architect **John Cunningham**, a native of Londonderry, drew plans in January 1848 for a fever hospital, a superintendent's house, an office, stores and quarters.[^dp05][^nbm]
 
-The plans were never carried out in full. Far fewer emigrants came in 1848, only "a couple of thousand," and by 1850 Irish immigration to New Brunswick had slowed to a trickle.[^dp05]
+In December 1847 the Royal Engineers had charge of the island and planned barracks and fortifications, so the emigrant buildings had to be sited clear of the planned defences.[^cor47] The plans were never carried out in full. Far fewer emigrants came in 1848, only "a couple of thousand," and by 1850 Irish immigration to New Brunswick had slowed to a trickle.[^dp05]
 
 ## The later station, 1850–1941
+
+In the early 1850s the station was run by a **Superintendent of Partridge Island and the Quarantine Station**, Thomas McAvity in 1853, with Dr Harding as resident physician. Their letters ask for a safer landing on the rough south-east shore, a boat and repairs to the two emigrant buildings at the north-west point.[^cor53]
 
 The station stayed in use for almost a century more. In the 1890s, more than 78,000 immigrants a year were examined or treated at the island, according to one account.[^wiki] A new hospital was built in 1899.[^plans] In 1924 the port physician, Dr Rutherford, described the station as having an isolation hospital, a disinfecting plant and other hospitals.[^tj1924]
 
@@ -137,7 +143,7 @@ By 1939 the station's buildings belonged to the federal Department of National H
 <sub><b>Dr Harding&#x27;s daily report on the emigrants landed from the cholera ship Blanche, Partridge Island, 24 April 1854.</b> Provincial Archives of New Brunswick, RS555 B1c2a, F16226 frame 0106. <a href="https://github.com/Partridge-island/partridge-island-media/blob/main/archives/panb-rs555/B1c2a_Partridge_Island_Correspondence_1846-54/RS555_F16226_0106.jpg">Full resolution</a></sub></p>
 
 
-In April 1854 the emigrant ship *Blanche* reached Saint John with cholera aboard. On 20 April the mayor, James Olive, telegraphed the provincial secretary: "Cholera at the Island. Black Ball Line 34 deaths 10 cases at present want one hundred pounds."[^chol54] The telegram does not name the ship. The "34 deaths" are probably those of the voyage, and the "Black Ball Line" is probably the *Blanche*'s line, but both still need checking.
+In April 1854 the emigrant ship *Blanche* reached Saint John with cholera aboard. On 20 April the mayor, James Olive, telegraphed the provincial secretary: "Cholera at the Island. Black Ball Line 34 deaths 10 cases at present want one hundred pounds."[^chol54] The telegram does not name the ship. Dr Harding's own letter says he inspected the *Blanche*, from Liverpool, on 20 April and found that "Asiatic Cholera" and choleric diarrhoea had killed 35 passengers on the voyage, so the telegram's "34 deaths" were at sea.[^chol54] That the *Blanche* sailed for the Black Ball Line still needs checking.
 
 The emigrants were landed on the island. Dr Harding sent the Board of Health a daily report:
 
@@ -155,7 +161,7 @@ Two gallery pages let you read the 1847 records on screen.
 | [**The 1847 document gallery**](document-gallery-1847.md) | 68 items from the PANB exhibition "In the Wake of Dark Passage": letters, quarantine lists, newspaper reports, the Board of Physicians report, the 1848 plans, with transcripts |
 | [**RS555 immigration record scans**](rs555-records.md) | 244 page images of provincial immigration records, 1846–55: the island's correspondence and accounts, the 1846 return of deaths, the Emigrants' Hospital register |
 
-The [RS555 page](rs555-records.md#what-the-records-say) has transcriptions and summaries of the 1846 return of deaths, the 1847–48 Emigrant Hospital returns, the 1854 cholera reports and the island's accounts. The full name lists still need transcribing: about 470 names in the 1848 hospital register, plus most of the correspondence ([open questions 16–18](../13-open-questions/README.md#quarantine-station-and-1847)).
+The [RS555 page](rs555-records.md#what-the-records-say) has transcriptions and summaries of the 1846 return of deaths, the 1847–48 Emigrant Hospital returns, the 1854 cholera reports and the island's accounts. The 470 names in the 1848 city hospital register are now transcribed, and the key letters of 1846–54 are summarised by date. The accounts still need a full reading ([open questions 16–18](../13-open-questions/README.md#quarantine-station-and-1847)).
 
 ## Sources
 
@@ -165,7 +171,10 @@ The [RS555 page](rs555-records.md#what-the-records-say) has transcriptions and s
 [^c1846]: *New Brunswick Courier*, 23 May 1846, via the Daniel F. Johnson newspaper index: [DFJ entry](https://archives2.gnb.ca/Search/NewspaperVitalStats/Details.aspx?culture=en-CA&guid=2ff03079-0bfa-4d9e-a28a-8d3021d5d5c4).
 [^aug47]: W. S. Harding, Health Officer, to Dr R. Bayard, Partridge Island, 26 August 1847. PANB RS555 B1c2a, F16226 frame 0067. Read by eye for this Collection.
 [^hosp47]: "Number of Patients admitted into the Emigrant Hospital between May the 8th and August the 30th 1847," signed William Craig, Keeper. PANB RS555 B1c3, F16226 frame 0173. See [RS555 records](rs555-records.md#the-emigrant-hospital-saint-john-1847-and-1848).
-[^chol54]: PANB RS555 B1c2a: telegram, Mayor James Olive to Hon. John R. Partelow, 20 April 1854 (frame 0115); G. J. Harding, daily reports to the Chairman of the Board of Health, 24 April–9 May 1854 (frames 0106–0113). Read by eye for this Collection.
+[^cor46]: M. H. Perley to J. S. Saunders, 4 June and 7 October 1846; G. J. Harding to Perley, 19 June 1846. PANB RS555 B1c2a, F16226 frames 0027, 0033, 0036. Summarised in [Letters, 1846–1854](rs555-records.md#letters-18461854).
+[^cor47]: PANB RS555 B1c2a, F16226: Harding to L. Woodward, about 9 June 1847 (frame 0049); Woodward to Mayor J. R. Partelow, 28 June 1847 (0053); Perley to Colebrooke, 22 July 1847 (0061); Perley to Saunders, 6 August 1847 (0064); Perley to Colebrooke, 17 December 1847 (0071). See [Letters, 1846–1854](rs555-records.md#letters-18461854).
+[^cor53]: PANB RS555 B1c2a, F16226 frames 0089–0099 (January–October 1853). See [Letters, 1846–1854](rs555-records.md#letters-18461854).
+[^chol54]: PANB RS555 B1c2a: Harding's letter on the *Blanche*, about 21 April 1854 (frame 0103); telegram, Mayor James Olive to Hon. John R. Partelow, 20 April 1854 (frame 0115); G. J. Harding, daily reports to the Chairman of the Board of Health, 24 April–9 May 1854 (frames 0106–0113). Read by eye for this Collection.
 [^ip06]: PANB, RS555 B1b3, "List of Passenger Vessels at Quarantine," 31 May 1847 (also PANB P110-836). [Gallery item 06](document-gallery-1847.md#06-list-of-passenger-vessels-at-quarantine-in-the-port-saint-john).
 [^ip13]: Patrick Magullen, letter, *True Liberator*, 10 July 1847. [Gallery items 13-15](document-gallery-1847.md#13-true-liberator-letter-about-extortion-on-partridge-island).
 [^ip10]: Dr Robert Bayard to M. H. Perley, 7 July 1847, PANB RS555 B1c1. [Gallery items 10-11](document-gallery-1847.md#10-dr-robert-bayard-to-moses-perley).

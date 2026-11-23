@@ -19,12 +19,14 @@ timeline
         1791 : First light lit, Samuel Duffy keeper
         1810 : Samuel Duffy leaves the light, Lewis Huestis takes over, about 1809-10
         1828 : Keeper Lewis Huestis dies on the island after 19 years as "Superintend...
-        1835 : Keeper James Reed dies after a fall from a cliff on the island, Alexan...
+        1830 : James Reed named keeper of the light in the Saint John Almanack for 18...
+        1835 : Keeper James Reed dies after a fall from a cliff on the island, Alexan... : Alexander Reed succeeds his father James Reed as keeper
     section Famine & quarantine, 1846-1900
-        1846 : Return of deaths at the island hospital - eight emigrants died 19 May-...
-        1847 : Quarantine list of 31 May 1847, Irish famine migration peaks : Health Officer reports 800 emigrants on the island, about 600 sick, 46... : Thomas O'Keleher, "Plan of Partridge Island", marks the graveyard and ... : Dr James P. Collins dies of typhus on the island, in the keeper's hous...
-        1848 : John Cunningham drawings for the fever hospital, superintendent's hous...
-        1854 : Cholera ship Blanche - emigrants landed on the island, mayor reports 3...
+        1846 : Pons Aelii passengers from Berehaven landed on the island, washing the... : Return of deaths at the island hospital - eight emigrants died 19 May-...
+        1847 : Quarantine list of 31 May 1847, Irish famine migration peaks : New building for the sick handed over by the carpenters and filled at ... : "Upwards of five hundred" on the island, nearly all sick, emigrants bu... : Perley's weekly return - 223 sick, 375 under observation, 26 deaths 13... : Health Officer reports 800 emigrants on the island, about 600 sick, 46... : Thomas O'Keleher, "Plan of Partridge Island", marks the graveyard and ... : Royal Engineers have charge of the island and plan barracks and fortif... : Dr James P. Collins dies of typhus on the island, in the keeper's hous...
+        1848 : City Emigrant Hospital register opens - 470 patients to 1 Jan 1849 : John Cunningham drawings for the fever hospital, superintendent's hous...
+        1853 : Thos. McAvity, Superintendent of Partridge Island and the Quarantine S...
+        1854 : Cholera ship Blanche from Liverpool - emigrants landed on the island
         1859 : Fog bell kept by James W. Wilson
         1860 : First steam fog alarm, James W. Wilson engineer
         1875 : Daily Telegraph retrospective on the island
@@ -63,14 +65,23 @@ Confidence: ✅ documented in a contemporary source · 📋 from a compiled list
 | **1791** | First light lit; Samuel Duffy keeper | light-station | 📋 compiled | <sub>LHF-1377</sub> |
 | **1810** | Samuel Duffy leaves the light (by 1810); Lewis Huestis takes over, about 1809-10 | light-station | ✅ documented | <sub>LHF-1377; DFJ NBRG 1811-12-23; DFJ NBC 1828-06-21</sub> |
 | **1828-06-19** | Keeper Lewis Huestis dies on the island after 19 years as "Superintendant of Light House" | light-station | ✅ documented | <sub>DFJ NBC 1828-06-21</sub> |
+| **1830** | James Reed named keeper of the light in the Saint John Almanack for 1831 | light-station | ✅ documented | <sub>Canadiana oocihm.8_02229_1</sub> |
 | **1835-09-20** | Keeper James Reed dies after a fall from a cliff on the island; Alexander Reed probably succeeds him | light-station | ✅ documented | <sub>DFJ NBRG 1835-09-30</sub> |
+| **1835** | Alexander Reed succeeds his father James Reed as keeper (named in the NB Almanack for 1836) | light-station | ✅ documented | <sub>NB Almanack 1835, 1836 (Canadiana oocihm.38419, 38420)</sub> |
+| **1846-06-03** | Pons Aelii passengers from Berehaven landed on the island; washing them empties the wells (Harding) | quarantine | ✅ documented | <sub>PANB-RS555-B1c2a f.0027, 0033</sub> |
 | **1846-06-24** | Return of deaths at the island hospital: eight emigrants died 19 May-16 June 1846 (G. J. Harding) | quarantine | ✅ documented | <sub>PANB-RS555-B1c2c</sub> |
 | **1847-05-31** | Quarantine list of 31 May 1847; Irish famine migration peaks | 1847 | ✅ documented | <sub>PANB-IrishPortal</sub> |
+| **1847-06-08** | New building for the sick handed over by the carpenters and filled at once; 50 sick still in tents | 1847 | ✅ documented | <sub>PANB-RS555-B1c2a f.0049</sub> |
+| **1847-06-26** | "Upwards of five hundred" on the island, nearly all sick; emigrants burn Mr Reed's fences for fuel | 1847 | ✅ documented | <sub>PANB-RS555-B1c2a f.0053</sub> |
+| **1847-07-22** | Perley's weekly return: 223 sick, 375 under observation, 26 deaths 13-20 July; Ward Chipman arrives with 482 | 1847 | ✅ documented | <sub>PANB-RS555-B1c2a f.0061</sub> |
 | **1847-08-26** | Health Officer reports 800 emigrants on the island, about 600 sick, 46 deaths in the past week | 1847 | ✅ documented | <sub>PANB-RS555-B1c2a f.0067</sub> |
 | **1847-10-06** | Thomas O'Keleher, "Plan of Partridge Island" (Crown Land Office); marks the graveyard and 1847 pits 1 and 2 | cemetery | ✅ documented | <sub>NBM original; PANB-P110-257</sub> |
+| **1847-12-17** | Royal Engineers have charge of the island and plan barracks and fortifications; emigrant buildings to be sited clear of them | buildings | ✅ documented | <sub>PANB-RS555-B1c2a f.0071</sub> |
 | **1847** | Dr James P. Collins dies of typhus on the island, in the keeper's house | 1847 | ✅ documented | <sub>PANB-IrishPortal; LHF-1377</sub> |
+| **1848-04-30** | City Emigrant Hospital register (Saint John, not the island) opens: 470 patients to 1 Jan 1849 | 1847 | ✅ documented | <sub>PANB-RS555-B1c3 f.0174-0207; data/hospital/emigrant_hospital_1848.csv</sub> |
 | **1848** | John Cunningham drawings for the fever hospital, superintendent's house, office and store | buildings | ✅ documented | <sub>NBM Cunningham drawings 1848</sub> |
-| **1854-04-20** | Cholera ship Blanche: emigrants landed on the island (340 on 24 April); mayor reports 34 deaths | quarantine | ✅ documented | <sub>PANB-RS555-B1c2a f.0106-0115</sub> |
+| **1853-10-07** | Thos. McAvity, Superintendent of Partridge Island and the Quarantine Station, reports gale damage to the two emigrant buildings at the north-west point | buildings | ✅ documented | <sub>PANB-RS555-B1c2a f.0094</sub> |
+| **1854-04-20** | Cholera ship Blanche from Liverpool (35 deaths at sea): emigrants landed on the island (340 on 24 April) | quarantine | ✅ documented | <sub>PANB-RS555-B1c2a f.0103, 0106-0115</sub> |
 | **1859** | Fog bell kept by James W. Wilson | fog-alarm | ✅ documented | <sub>TG-1931-07-11</sub> |
 | **1860-04-01** | First steam fog alarm; James W. Wilson engineer | fog-alarm | ✅ documented | <sub>TG-1931-07-11; LHF-1377</sub> |
 | **1875-11-03** | Daily Telegraph retrospective on the island (graves "at the western end") | history | ✅ documented | <sub>TJ-1875-11-03-p1</sub> |
