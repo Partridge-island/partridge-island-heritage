@@ -90,7 +90,7 @@ The electronic horn kept sounding for about a decade after the last keepers left
 
 ## The keepers
 
-Sixteen or so head keepers are known by name, from Samuel Duffy in 1791 to Ralph Eldridge in the 1980s. Harold E. Wright counted "over two dozen light keepers and their assistants," eight of them of Irish background.[^wright] Most assistants are still unnamed.
+Sixteen or so head keepers are known by name, from Samuel Duffy in 1791 to Ralph Allen Eldridge in the 1980s. **Laurence Baker Benson**, principal keeper in the compiled list for 1967–1972, is confirmed as a Partridge Island keeper by his 2021 obituary. Harold E. Wright counted "over two dozen light keepers and their assistants," eight of them of Irish background.[^wright] Most assistants are still unnamed.
 
 Newspaper death notices have now filled in the early keepers. **Lewis Huestis** was "Superintendant of Light House" when he died on the island on 19 June 1828, after 19 years there. **James Reed** was "Keeper of Lighthouse" when he died on 20 September 1835 after a fall from a cliff on the island. So the often-copied list dates (Huestis 1812–1827, James Reed 1830–1842) are out by several years. The details are on the [keepers page](keepers.md#what-the-early-records-show).[^dfj]
 
@@ -107,10 +107,10 @@ Newspaper death notices have now filled in the early keepers. **Lewis Huestis** 
 | 1927 | S. W. Herrington |
 | 1927–1950 | Harold Lauder |
 | 1950 | Edward Richard |
-| 1950–1966 | Thomas Furness |
-| 1967–1972 | Lawrence B. Benson |
+| 1950–1966 | Thomas Furness (Thomas Gerald) |
+| 1967–1972 | Laurence Baker Benson |
 | 1972–1975 | Albert S. Smith |
-| 1971–1986 | Ralph A. Eldridge |
+| 1971–1988 | Ralph Allen Eldridge |
 | 1976–1977 | Albert S. "Stan" Green |
 | 1948 | Eric Hazelwood |
 
@@ -125,11 +125,13 @@ Some keeper families are part of other stories in this book:
 
 ## The light today
 
-The light is an active aid to navigation under the Canadian Coast Guard: a white flash every 7.5 seconds, 35 metres above the water (List of Lights No. 100).[^records] When were the last keepers withdrawn? The sources disagree:
-- **1986**: Lighthouse Friends, whose keeper list ends with Ralph Eldridge, principal keeper "until 1986, the year Partridge Island Lighthouse was de-staffed."
-- **1989**: the federal heritage report, and press histories of 1997 ("The last lighthouse keeper left the island in 1989, after the lighthouse was automated").
+The light is an active aid to navigation under the Canadian Coast Guard: a white flash every 7.5 seconds, 35 metres above the water (List of Lights No. 100).[^records] When were the last keepers withdrawn? The older sources disagree, and a 2024 official citation now gives a third, tighter figure:
 
-Both may be partly right, for example if the light was de-staffed in 1986 and a caretaker or fog-alarm keeper stayed on until 1989. No record from the time has been found yet ([open question 7](../13-open-questions/README.md)).[^lhf][^fhbro][^tj97]
+- **1986**: Lighthouse Friends, whose keeper list ends with Ralph Eldridge as principal keeper "until 1986, the year Partridge Island Lighthouse was de-staffed." The same site lists him next at Green's Point, Letete, **1986–1996**.
+- **About 1988**: a 2024 Public Service Award of Excellence citation for **Ralph Allen Eldridge** says he began his career in **1971**, spent **17 years on Partridge Island**, then **8 years at Green's Point**, and has been Principal Lightkeeper at Machias Seal Island **since 1996**. Counting 17 years from 1971, or 8 years back from 1996, both point to his leaving the island around **1988**. He was still in the Coast Guard service as of that award; there is no obituary.[^psae]
+- **1989**: press histories of 1997 ("The last lighthouse keeper left the island in 1989, after the lighthouse was automated"), and later accounts that repeat that date, including a 2017 CBC report.[^tj97][^cbc17]
+
+The official service summary is the strongest evidence yet for when Eldridge left the island, but it is not a destaffing order and does not use the years 1986 or 1989. Lighthouse Friends' 1986–1996 term at Green's Point (ten years) also does not match the citation's eight years. It is still possible that the light was automated in one year and a caretaker stayed into another. A record from the time is still needed ([open question 7](../13-open-questions/README.md)).[^lhf][^fhbro]
 
 A petition to protect the tower under the Heritage Lighthouse Protection Act did not lead to designation (2015).[^records]
 
@@ -154,6 +156,8 @@ A petition to protect the tower under the Heritage Lighthouse Protection Act did
 [^tj97]: *Telegraph-Journal*, 3 July 1997, p. A3, and *Times Globe*, 2 July 1997, p. 10 (cited only; in copyright).
 [^wright]: Harold E. Wright / Partridge Island Research Project, quoted in [Keepers of the light](keepers.md); Day Collection (PIRP).
 [^records]: Canadian Coast Guard List of Lights; *Canada Gazette*, 22 Aug 2015. See [site records](../06-buildings-and-foundations/site-records-and-plans.md), Key finding 5-6.
+[^psae]: "Ralph Allen Eldridge," 2024 Public Service Award of Excellence, Government of Canada, https://www.canada.ca/en/government/publicservice/workforce/awards-recognition-special-events/public-service-award-excellence/public-service-award-excellence-2024.html. Green's Point and Machias Seal Island keeper lists: https://www.lighthousefriends.com/light.asp?ID=1024 and https://www.lighthousefriends.com/light.asp?ID=1371.
+[^cbc17]: "Get a tour of Saint John's abandoned, historic Partridge Island," CBC News, 28 July 2017, https://www.cbc.ca/news/canada/new-brunswick/get-a-tour-of-saint-john-s-abandoned-historic-partridge-island-1.4223873.
 
 
 ---

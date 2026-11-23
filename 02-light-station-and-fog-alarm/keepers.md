@@ -6,7 +6,7 @@
 
 **This page lists everyone known to have kept the Partridge Island light or fog alarm, from 1791 to the 1980s.** Head keepers are fairly well known; most assistants are not. Dates often conflict between sources, so each entry carries a confidence mark.
 
-**On this page:** [The list](#the-list) · [What the early records show](#what-the-early-records-show) · [Detailed research tables](#detailed-research-tables) · [Light-station families](#light-station-families) · [Often confused with keepers](#often-confused-with-keepers) · [Sources](#sources)
+**On this page:** [The list](#the-list) · [What the early records show](#what-the-early-records-show) · [Obituaries and later career records](#obituaries-and-later-career-records) · [Detailed research tables](#detailed-research-tables) · [Light-station families](#light-station-families) · [Often confused with keepers](#often-confused-with-keepers) · [Sources](#sources)
 
 > [!NOTE]
 > Harold E. Wright counted "over two dozen light keepers and their assistants" over almost two hundred years, eight of them of Irish background. Other accounts say about three dozen. The list below has about sixteen head keepers; finding the rest is [open questions 5 and 6](../13-open-questions/README.md).
@@ -28,11 +28,11 @@
 | **S. W. Herrington** | head keeper | 1927 (brief) | ❔ provisional | On one list only; not independently confirmed |
 | **Harold Lauder** | head keeper | appointed 1927; still there 1948; list 1927-1950 | ✅ documented |  |
 | **Edward Richard** | lightkeeper (as printed) | named Sept 1950 | ✅ documented | Keeper in Sept 1950 and apparently through the 1949-50 school year; considered leaving after his boat was wrecked. Likely served briefly between Lauder and Furness (to confirm) |
-| **Thomas Furness** | head keeper | list 1950-1966; family memoir agrees | ✅ documented | Probably succeeded Edward Richard late in 1950 (to confirm) |
-| **Lawrence B. Benson** | principal keeper | list 1967-1972 | 📋 compiled | Not independently confirmed |
-| **Albert S. Smith** | principal keeper | list 1972-1975 | 📋 compiled |  |
-| **Ralph A. Eldridge** | second assistant, acting principal, principal | 2nd asst from 1971; acting 1975-76; principal 1977-1986 | 📋 compiled | Destaffing 1986 (LHF) vs 1989 (FHBRO / press) |
-| **Albert S. "Stan" Green** | principal keeper | list 1976-1977 | 📋 compiled | Brief term; not independently confirmed |
+| **Thomas Furness (Thomas Gerald)** | head keeper | list 1950-1966; family memoir agrees; full name from a 2007 family death notice | ✅ documented | Probably succeeded Edward Richard late in 1950 (to confirm). Full name Thomas Gerald; wife Pearl Olive (Northrop). Both already deceased by 23 Feb 2007, per their son's death notice, which does not give the keeper's own death date. |
+| **Laurence Baker Benson** | principal keeper | list 1967-1972; confirmed as a Partridge Island keeper in his 2021 obituary | ✅ documented | Died 15 Mar 2021, aged 96, at Seal Cove, Grand Manan. The obituary also names Gannet Rock (listed 1963-1966), Seal Island, Duck Island and Southern Head Light; later a Department of Transport electrician in Saint John. Lists often print the name Lawrence B. Married Mina Geraldine (Miller) Benson (d. 2015). |
+| **Albert S. Smith** | principal keeper | list 1972-1975 | 📋 compiled | Wife Gertrude (Ethel). Family memoir: White Head Island from 1964, then Partridge Island in 1972, "where my father retired." Earlier listed at Cape Sable (1945-1952) and as chief keeper at Cape Forchu (1952-1963). No obituary found. |
+| **Ralph Allen Eldridge** | second assistant, acting principal, principal | 2nd asst from 1971; acting 1975-76; principal from 1977; official citation: 17 years on Partridge Island (to about 1988) | ✅ documented | 2024 Public Service Award of Excellence: career began 1971; 17 years on Partridge Island; 8 years at Green's Point; Principal Lightkeeper at Machias Seal Island since 1996; still serving as of 2024 (no obituary). LHF still says destaffed 1986 and Green's Point 1986-1996; press histories say the last keeper left in 1989. |
+| **Albert S. "Stan" Green** | principal keeper | list 1976-1977 | 📋 compiled | Brief term between Eldridge's acting year and his return as principal. Also listed as a Machias Seal Island keeper in the 1970s. No obituary found. |
 
 ### Assistants, engineers and stewards
 
@@ -70,6 +70,19 @@ The keeper list that most websites copy comes from Lighthouse Friends. For the f
 
 > [!NOTE]
 > **Edward Richard and Thomas Furness, 1950.** The *Telegraph-Journal* of 13 September 1950 calls Edward Richard "lightkeeper at Partridge Island." His father was his assistant, and the family had lived on the island through the previous school year. The usual list gives Harold Lauder to 1950 and then Thomas Furness from 1950. The most likely reading is that Richard held the post briefly between them, and that Furness followed late in 1950, after Richard's boat was wrecked and he spoke of giving up the job. A Department of Transport record is still needed to confirm it.
+
+
+## Obituaries and later career records
+
+A search of public funeral-home sites, newspaper obituary pages, Find a Grave, official notices and lighthouse-keeper lists, from the 1990s to today, was made to firm up the post-1950 keepers and the date the station was de-staffed. Living relatives are not named here. What the notices settle is as follows.
+
+**Laurence Baker Benson** (lists often print the name Lawrence B.) died on **15 March 2021**, aged 96, at Seal Cove, Grand Manan. His obituary confirms that he "spent many years as a lighthouse keeper, on Gannet Rock, Seal Island, Duck Island, **Partridge Island** and Southern Head Light," and that he later lived in Saint John and worked as an electrician for the Department of Transport. That independently confirms the compiled Partridge Island term **1967–1972**. Lighthouse Friends lists him as head keeper at Gannet Rock **1963–1966**. He was married for 65 years to **Mina Geraldine (Miller) Benson**, who died in 2015; her notice describes her as "the supporting wife of a light keeper," without naming the stations or years.[^benson-obit]
+
+**Ralph Allen Eldridge** does not have an obituary, because he was still serving as of **2024**. A Public Service Award of Excellence citation that year names his full name and summarizes his Coast Guard career: it began in **1971**, included **17 years on Partridge Island** and **8 years at Green's Point**, and he has been Principal Lightkeeper at Machias Seal Island **since 1996**. Counting 17 years from 1971, or 8 years back from 1996, both point to his leaving the island around **1988**. That is discussed with the other destaffing dates in [chapter 2](README.md#the-light-today).[^psae]
+
+**Thomas Furness**, head keeper **1950–1966**. A 2007 death notice for a son, Thomas William Furness, gives the keeper's full name as **Thomas Gerald Furness** and his wife's as **Pearl Olive (Northrop)**. Both parents were already deceased by **23 February 2007**. The notice does not give the keeper's own death date or his years at the light, so his obituary has not yet been found.[^furness-son]
+
+**Not found.** No confirmed obituaries were found for **Albert S. Smith**, **Albert S. "Stan" Green**, **Harold Lauder**, **Edward Richard**, **Louis Latimer**, or the 1948 assistant **Eric Hazelwood**. Smith's earlier career can still be sketched from station lists and his son Alfie's 2017 memoir: listed at Cape Sable **1945–1952** and as chief keeper at Cape Forchu **1952–1963**, then, in the memoir, at White Head Island from **1964** and on Partridge Island in **1972**, "where my father retired." Green is also listed as a Machias Seal Island keeper in the 1970s. Those points still need an official record or an obituary to confirm.
 
 ## Detailed research tables
 
@@ -200,6 +213,10 @@ Jean MacCallum also wrote that “up to a dozen students” sometimes attended t
 
 
 Lighthouse Friends (Kraig Anderson), keeper list and narrative, https://www.lighthousefriends.com/light.asp?ID=1377 · Department of Marine and Fisheries annual reports · *Times-Globe* 11 July 1931 (Jean MacCallum's light-station history) · *Telegraph-Journal* 16 Oct 1948, 13 Sep 1950, 22 Jul 1958 · *St. John Standard* 13 Dec 1913 · Harold E. Wright, *The Diary of Nellie McGowan* (PIRP, 1984) · Saint John Free Public Library, "Telling Our Stories" memoirs (cited, not reproduced) · Find a Grave (Wilson family). Full citations are in the tables above.
+
+[^benson-obit]: "Laurence Benson Obituary," *Telegraph-Journal* / Remembering.ca, published 16 March 2021, https://telegraph-journal.remembering.ca/obituary/laurence-benson-1081807942 · Gannet Rock keeper list, Lighthouse Friends, https://www.lighthousefriends.com/light.asp?ID=1384 · "Mina Geraldine Benson," InMemoriam.ca (Ells Funeral Home), 2015, http://www.inmemoriam.ca/view-announcement-507447-mina-geraldine-benson.html.
+[^psae]: "Ralph Allen Eldridge," 2024 Public Service Award of Excellence, Government of Canada, https://www.canada.ca/en/government/publicservice/workforce/awards-recognition-special-events/public-service-award-excellence/public-service-award-excellence-2024.html · Green's Point keeper list, Lighthouse Friends, https://www.lighthousefriends.com/light.asp?ID=1024 · Machias Seal Island keeper list, Lighthouse Friends, https://www.lighthousefriends.com/light.asp?ID=1371.
+[^furness-son]: "Obituary for Thomas William Furness," Fundy Funeral Home, Saint John, 23 February 2007, https://www.fundyfuneralhome.com/obituary/Thomas-Furness. Used only for the parents' names and the fact that both were already deceased; surviving relatives are not listed here.
 
 
 ---
