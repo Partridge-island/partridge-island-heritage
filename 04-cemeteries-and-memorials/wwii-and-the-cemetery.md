@@ -276,7 +276,7 @@ Peter D. Murphy (b. 1963) is a historian and genealogist from Saint John. In 199
 
 - Ruby Cusack's columns on *Together in Exile* ([issue 10](https://www.rubycusack.com/issue10.html)) and *Poor Ignorant Children* ([issue 70](https://www.rubycusack.com/issue70.html); the site has a bot check). The publisher's blurb says *Books Ireland* judged *Poor Ignorant Children* "worthy of a gold medal."
 - CBC on *As the Cedars Grow* (link above). No obituary was found, and nothing suggests he has died. No CBC piece on his Famine work was found.
-- His thesis and the summary research give a public email, peterdouglasmurphy@gmail.com. Asking him directly is the fastest way to find out whether his later books say anything about the cemeteries or the WWII works.
+- His thesis and the summary research give a public e-mail address (kept in the private working notes, not repeated here). Asking him directly is the fastest way to find out whether his later books say anything about the cemeteries or the WWII works.
 
 ## How to Request Records
 
@@ -289,7 +289,7 @@ Peter D. Murphy (b. 1963) is a historian and genealogist from Saint John. In 199
 7. **New Brunswick Museum Archives** (277 Douglas Ave., Saint John). Contact through [nbm-mnb.ca/contact-us](https://www.nbm-mnb.ca/en/contact-us/) to ask about Partridge Island photographs (e.g., X13631) and any Wright papers. This needs an in-person visit.
 8. **Libraries.** Borrow Wright (1995) and Wright & O'Leary (1985) through interlibrary loan via Saint John Free Public Library. Ask the library for a copy of the Bruce *Equinox* article (Sept 1992).
 9. **Needs in-person visits:** DHH reading room (Ottawa); LAC (Ottawa) for undigitized RG 24 files and plans; Parks Canada Documentation Centre (Gatineau); NBM Archives (Saint John); PANB (Fredericton) for anything not digitized.
-10. **Peter D. Murphy material.** Download his 1997 thesis free from [SMU](https://library2.smu.ca/handle/01/22486). Ask PANB (archivesnb@gnb.ca) for the description and finding aid of the "Peter Murphy collection" P408. Borrow *Poor Ignorant Children* on Internet Archive or through interlibrary loan. Email Murphy (peterdouglasmurphy@gmail.com) to ask whether his books or notes cover the cemeteries or the WWII works.
+10. **Peter D. Murphy material.** Download his 1997 thesis free from [SMU](https://library2.smu.ca/handle/01/22486). Ask PANB (archivesnb@gnb.ca) for the description and finding aid of the "Peter Murphy collection" P408. Borrow *Poor Ignorant Children* on Internet Archive or through interlibrary loan. Email Murphy (address given in his thesis; kept in the private working notes) to ask whether his books or notes cover the cemeteries or the WWII works.
 
 ## Leads Still to Check
 

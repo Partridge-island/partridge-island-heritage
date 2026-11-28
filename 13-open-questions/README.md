@@ -186,7 +186,22 @@ Read RS555 B1c2a correspondence (93 pp.) and B1c2b accounts (48 pp.).
   - Royal Engineers' fortification plans constrain the rebuilding (Dec 1847)
   - the 1853 Superintendent of Partridge Island, Thos. McAvity; landing and boat requests
   - Harding's first report on the *Blanche* (35 cholera deaths at sea)
-- Still to do: a line-by-line reading of the B1c2b accounts (frames 0121–0168), and full transcripts of the longer letters.
+- **28 Nov 2026:** B1c2b accounts (F16226 frames 0121–0168) read frame by frame: [sources/panb-rs555/series-a-and-b1c2b-reading.md](https://github.com/Partridge-island/partridge-island-research/blob/main/sources/panb-rs555/series-a-and-b1c2b-reading.md). Findings:
+  - **1846:** *Pons Aelii* passengers fed on Dr G. J. Harding's requisitions by John McSweeney (Sweeney).
+  - **1847:** Alms House accounts for the sick on the island, May–June 1847, £423.19.11 (William O. Smith). Mayor Partelow's letter of 22 Nov 1847 gives the doctors' story: Dr Collins died; Dr W. S. Harding caught the fever; Dr G. J. Harding fell ill about the first week of August and was moved to Carleton; Dr Wetmore was sworn in, then declined; Dr W. S. Harding did the duties for three months at £75 a month. Claims from "Mr Waters" (£50, assistant to the Health Officer) and "Doct Murphy".
+  - **1847–48:** Robert Robertson repaired 25 tents.
+  - **1849:** John Cunningham's wharf survey; 258 emigrants boated to the city; James McGowan, nurse and steward, 1 May–15 Oct.
+  - **1851–53:** repairs to the emigrant buildings. Workmen and suppliers are named; the items add to the stated £85.7.4½.
+  - **1852:** 367 emigrants boated to the city, 6 May–12 Aug; James Bell painted the doctor's house.
+  - **1854:** suppliers (Patrick Cuff, beef; estate of John McLardy, bread; Robert Armstrong, groceries; W. O. Smith, small stores; Mark N. Powers, coffins). There are no patient names.
+  - **Not available:** frame 0145 is a "404" placeholder on PANB's server, and 0144 shows only part of a page. Both need a PANB request.
+  - All names were added to the names CSVs (partridge-island-data a8cb627), with frame citations.
+- **28 Nov 2026, series A (F16224 0278–0283, the whole series):** read in the same file. It holds Perley's covering letter (15 Nov 1847), the manuscript of the 1847 return of money and effects (the same seven names as the printed Courier list), and a Treasury letter of 9 Jan 1855 about the effects of one deceased emigrant, Ellen White. The letter does not say where she died. The manuscript differs from the printed text in two places:
+  - Michael Foley's money is £4.1.0, not £4.4.0.
+  - The chest of carpenter's tools is a separate "Also" item for an unnamed emigrant in Nova Scotia; it is not William Pine's.
+
+  The archives catalogue's note "names of people who died (many on the island)" overstates this series.
+- Still to do: full transcripts of the longer B1c2a letters; frames 0144–0145 from PANB.
 
 </details>
 

@@ -21,6 +21,16 @@ The island has had several towers on its summit. They are listed here as far as 
 | Early wooden towers | Shown in photographs from about 1895 to 1937. The tower stood within an earthwork battery ring on the summit.[^map] |
 | The present concrete tower | Lit on **7 July 1960**, when the old tower was put out and pulled down. Recognized Federal Heritage Building, 2006.[^tg1960][^fhbro] |
 
+The earliest pictures of the light are a chart and an engraving. The coastal view on the 1848 Admiralty chart marks the "Fog Bell", the "Lighthouse" and the "Flagstaff". The 1871 *Canadian Illustrated News* engraving shows the tower above the station buildings.
+
+<p align="center"><a href="images/adm1848-profile.jpg"><img src="images/adm1848-profile.jpg" width="640" alt="The island as a sailor saw it on approach in the 1840s: &quot;Fog Bell&quot;, &quot;Lighthouse&quot; and &quot;Flagstaff&quot;, with the city of Saint John beyond. Coastal view printed on Admiralty Chart 1551"></a><br>
+<sub><b>The island as a sailor saw it on approach in the 1840s: &quot;Fog Bell&quot;, &quot;Lighthouse&quot; and &quot;Flagstaff&quot;, with the city of Saint John beyond. Coastal view printed on Admiralty Chart 1551.</b> UK Hydrographic Office, Admiralty Chart 1551 (public domain), via Wikimedia Commons; detail. <a href="https://github.com/Partridge-island/partridge-island-media/blob/main/images/famine-quarantine-art/1848_Admiralty_Chart_1551_detail_coastal_view.jpg">Full resolution</a></sub></p>
+
+
+<p align="center"><a href="images/cin1871.jpg"><img src="images/cin1871.jpg" width="640" alt="&quot;Partridge Island, Harbour of St. John, N.B.&quot; Wood engraving from a sketch by Albert J. Hill, Canadian Illustrated News, 28 January 1871, p. 52. The lighthouse, flagstaff and station buildings on the island, the bar beacon in the channel"></a><br>
+<sub><b>&quot;Partridge Island, Harbour of St. John, N.B.&quot; Wood engraving from a sketch by Albert J. Hill, Canadian Illustrated News, 28 January 1871, p. 52. The lighthouse, flagstaff and station buildings on the island, the bar beacon in the channel.</b> Canadian Illustrated News, vol. 3 no. 4 (public domain), scan from Canadiana (oocihm.8_06230_65); also listed by Library and Archives Canada, CIN item 4293. <a href="https://github.com/Partridge-island/partridge-island-media/blob/main/images/famine-quarantine-art/1871-01-28_CIN_p52_Partridge_Island_Albert_J_Hill.jpg">Full resolution</a></sub></p>
+
+
 <table>
 <tr>
 <td align="center" valign="top" width="33%"><a href="images/p193-34.jpg"><img src="images/p193-34.jpg" width="250" alt="Partridge Island from the breakwater, about 1895-1898, with the lighthouse at the summit"></a><br><sub>Partridge Island from the breakwater, about 1895-1898, with the lighthouse at the summit<br><i>Provincial Archives of New Brunswick, P193-34</i></sub></td>
@@ -60,7 +70,7 @@ The story of the steam fog alarm is more tangled than the plaque suggests.[^fog]
 <tr>
 <td align="center" valign="top" width="33%"><a href="images/p116-241.jpg"><img src="images/p116-241.jpg" width="250" alt="The Partridge Island fog alarm, sketch attributed to J. C. Miles, about 1865"></a><br><sub>The Partridge Island fog alarm, sketch attributed to J. C. Miles, about 1865<br><i>Provincial Archives of New Brunswick, P116-241</i></sub></td>
 <td align="center" valign="top" width="33%"><a href="images/p4-3-48.jpg"><img src="images/p4-3-48.jpg" width="250" alt="&quot;Original fog horn, Partridge Island - St. John Harbor,&quot; 1878-1896"></a><br><sub>&quot;Original fog horn, Partridge Island - St. John Harbor,&quot; 1878-1896<br><i>Provincial Archives of New Brunswick, P4-3-48</i></sub></td>
-<td align="center" valign="top" width="33%"><a href="images/foghorn1898.jpg"><img src="images/foghorn1898.jpg" width="250" alt="&quot;Fog horn, Partridge Island,&quot; photograph dated 14 August 1898"></a><br><sub>&quot;Fog horn, Partridge Island,&quot; photograph dated 14 August 1898<br><i>New Brunswick Museum, PR2004-001.42.3-177, via Wikimedia Commons</i></sub></td>
+<td align="center" valign="top" width="33%"><a href="images/foghorn1898.jpg"><img src="images/foghorn1898.jpg" width="250" alt="&quot;Fog Horn, Partridge Island, with vessels lying outside of harbour for fair wind &amp; tide,&quot; 19 August 1898 (the photographer&#x27;s own caption)"></a><br><sub>&quot;Fog Horn, Partridge Island, with vessels lying outside of harbour for fair wind &amp; tide,&quot; 19 August 1898 (the photographer&#x27;s own caption)<br><i>Edwin Lester Brittain, Canadian Museum of History, PR2004-001.42.3-177 (CC BY-SA 4.0, via Wikimedia Commons)</i></sub></td>
 </tr>
 </table>
 

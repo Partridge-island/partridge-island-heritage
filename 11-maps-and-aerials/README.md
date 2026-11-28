@@ -51,6 +51,16 @@ The full poster includes two insets, on drownings and wrecks in the harbour appr
 </table>
 
 
+The Admiralty chart of the harbour, surveyed in 1844 and published in 1848, is the earliest detailed survey of the island in the Collection. The close-up shows the light, the "Tower" and the bell buoy.
+
+<table>
+<tr>
+<td align="center" valign="top" width="50%"><a href="images/adm1848.jpg"><img src="images/adm1848.jpg" width="380" alt="Admiralty Chart 1551, &quot;The Harbour of St. John,&quot; surveyed in 1844 by Lieutenants Harding and Kortright under Captain W. F. W. Owen, first published 1848"></a><br><sub>Admiralty Chart 1551, &quot;The Harbour of St. John,&quot; surveyed in 1844 by Lieutenants Harding and Kortright under Captain W. F. W. Owen, first published 1848<br><i>UK Hydrographic Office, Admiralty Chart 1551 (public domain), via Wikimedia Commons</i></sub></td>
+<td align="center" valign="top" width="50%"><a href="images/adm1848-island.jpg"><img src="images/adm1848-island.jpg" width="380" alt="Partridge Island on Admiralty Chart 1551 (survey 1844, published 1848): the light 119 feet above high water, the &quot;Tower&quot;, the bell buoy, and a note of the steam whistle sounding once a minute in fog, added in a later correction (the whistle dates from 1859)"></a><br><sub>Partridge Island on Admiralty Chart 1551 (survey 1844, published 1848): the light 119 feet above high water, the &quot;Tower&quot;, the bell buoy, and a note of the steam whistle sounding once a minute in fog, added in a later correction (the whistle dates from 1859)<br><i>UK Hydrographic Office, Admiralty Chart 1551 (public domain), via Wikimedia Commons; detail</i></sub></td>
+</tr>
+</table>
+
+
 The 1847 O'Keleher plan is described in [chapter 4](../04-cemeteries-and-memorials/README.md#the-1847-okeleher-plan). The undated WWII site plan (about 1941–44, drawn by John Gasparac) is the key source for the wartime buildings, but it is in Crown copyright until the end of 2028 and cannot be shown here ([open question 23](../13-open-questions/README.md#before-anything-is-published)).
 
 Many more historic maps of the harbour are known, from about 1813 onward. They are listed, with where to find them, in the project's maps, plans and aerials catalogue (working files).

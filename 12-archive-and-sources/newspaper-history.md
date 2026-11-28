@@ -1,7 +1,7 @@
 # A history from the newspapers
 
-<p align="center"><a href="images/view1898.jpg"><img src="images/view1898.jpg" width="100%" alt="Looking from Partridge Island towards the city, 1898 (handwritten caption on the print)"></a><br>
-<sub><b>Looking from Partridge Island towards the city, 1898 (handwritten caption on the print).</b> New Brunswick Museum, PR2004-001.42.4-178, via Wikimedia Commons. <a href="https://github.com/Partridge-island/partridge-island-media/blob/main/images/historic/wikimedia_view_PR2004-001.42.4-178.jpg">Full resolution</a></sub></p>
+<p align="center"><a href="images/view1898.jpg"><img src="images/view1898.jpg" width="100%" alt="&quot;Looking from Partridge Island towards Red Head &amp; Black Point,&quot; with a tug towing a schooner out of the harbour, 19 August 1898 (the photographer&#x27;s own caption)"></a><br>
+<sub><b>&quot;Looking from Partridge Island towards Red Head &amp; Black Point,&quot; with a tug towing a schooner out of the harbour, 19 August 1898 (the photographer&#x27;s own caption).</b> Edwin Lester Brittain, Canadian Museum of History, PR2004-001.42.4-178 (CC BY-SA 4.0, via Wikimedia Commons). <a href="https://github.com/Partridge-island/partridge-island-media/blob/main/images/historic/wikimedia_view_PR2004-001.42.4-178.jpg">Full resolution</a></sub></p>
 
 
 **This report tells the island's story through the Saint John newspapers, from 1847 to 1997:** drownings, keepers, the quarantine station and the famine, buildings and notable events. It was compiled in November 2026 from newspaper pages and transcriptions, and was first shared as a PDF.
@@ -24,7 +24,7 @@ November 2026
 
 ## 1. Summary
 
-Partridge Island sits at the mouth of Saint John Harbour. Over two centuries it has been a lighthouse and fog-signal station, a fortified post, and Saint John's quarantine station. It is also the burial place of the Irish famine immigrants of 1847. This booklet brings together what the newspapers say about it. Every fact comes from a newspaper page we found and transcribed, and every fact is cited. Where a Newspapers.com image link is known, the citation links straight to the page.
+Partridge Island sits at the mouth of Saint John Harbour. Over two centuries it has been a lighthouse and fog-signal station, a fortified post, and Saint John's quarantine station. It is also the burial place of the Irish famine immigrants of 1847. This report brings together what the newspapers say about it. Every fact comes from a newspaper page we found and transcribed, and every fact is cited. Where a Newspapers.com image link is known, the citation links straight to the page.
 
 - **Lighthouse.** The New Brunswick Legislature provided for a light in 1788, and it was first lit in 1791 [Evening Times-Globe, 11 Jul 1931, p. 6; Evening Times-Globe, 8 Jul 1960, p. 11]. It was later described as Canada's third lighthouse and the first in New Brunswick [Telegraph-Journal, 3 Jul 1997, p. A3]. The old tower was replaced on 7 July 1960 [Evening Times-Globe, 8 Jul 1960, p. 11]. The light was automated, and the last keeper left in 1989 [Telegraph-Journal, 3 Jul 1997, p. A3].
 - **Fog signals.** The steam fog alarm devised by Robert Foulis was installed on the island in 1859. Later papers called it the world's first [Evening Times-Globe, 31 May 1949, p. 20; Telegraph-Journal, 3 Jul 1997, p. A3]. Other accounts give 1860 or 1861 (see section 8).

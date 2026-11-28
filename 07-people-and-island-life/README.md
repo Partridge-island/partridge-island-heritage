@@ -100,12 +100,24 @@ On summer holidays the island was sometimes "swarming with thousands of people."
 | 27–28 Jul 1880 | Irish Friendly Society picnic and Calvin Church Sunday School picnic on the island; steamers every half hour from Reed's Point |
 | 18 May 1883 | Loyalist Centennial: the Calithumpians sail round the island dressed as Loyalists |
 | 26 Aug 1885 | York Loyal Orange Lodge picnic: boat races, baseball, archery, dancing, and a tug of war against the Garrison Artillery |
+| 19 Aug 1898 | Edwin Lester Brittain and companions sail to the island and photograph the harbour and the city (pictures below) |
 | 22 Aug 1903 | "Pleasure in a trip to Partridge Island": rustic seats, swings, open-air meals, and visitors stopping at the graveyard with hats off |
 | Oct 1927 | The steamer *Laurentian* carries more than 600 people to the unveiling of the Celtic Cross |
 | 24 Aug 1933 | A Board of Trade "good-will outing" of about 150 businessmen tours the new fog horn and the quarantine buildings |
 | Aug 1984 | Harold Wright's first public picnic on the island (32 people) |
 
 From 1982 to 1995, boat tours brought visitors to a small museum on the island.[^wiki]
+
+On Friday 19 August 1898 Edwin Lester Brittain sailed out to the island and photographed the harbour from it. One of his album captions reads "W. Taylor, H. A. Folkins, Miss. McIntyre Leaving + I sailed to Partdge. Isld."; W. Taylor stands in the foreground of another view.
+
+<table>
+<tr>
+<td align="center" valign="top" width="33%"><a href="images/brit-179.jpg"><img src="images/brit-179.jpg" width="250" alt="&quot;View from opposite side of Partridge Isld. showing the breakwater, harbor, Elevator &amp; East &amp; West sides of City,&quot; 19 August 1898 (the photographer&#x27;s own caption)"></a><br><sub>&quot;View from opposite side of Partridge Isld. showing the breakwater, harbor, Elevator &amp; East &amp; West sides of City,&quot; 19 August 1898 (the photographer&#x27;s own caption)<br><i>Edwin Lester Brittain, Canadian Museum of History, PR2004-001.42.5-179 (CC BY-SA 4.0, via Wikimedia Commons)</i></sub></td>
+<td align="center" valign="top" width="33%"><a href="images/brit-180.jpg"><img src="images/brit-180.jpg" width="250" alt="&quot;View from same side of Island, showing Harbor &amp; City with W. Taylor in foreground,&quot; 19 August 1898"></a><br><sub>&quot;View from same side of Island, showing Harbor &amp; City with W. Taylor in foreground,&quot; 19 August 1898<br><i>Edwin Lester Brittain, Canadian Museum of History, PR2004-001.43.1-180 (CC BY-SA 4.0, via Wikimedia Commons)</i></sub></td>
+<td align="center" valign="top" width="33%"><a href="images/brit-176.jpg"><img src="images/brit-176.jpg" width="250" alt="&quot;Passing fishing schooner, St. John Har.,&quot; 19 August 1898, with Fort Dufferin and the breakwater behind. The album caption ends: &quot;W. Taylor, H. A. Folkins, Miss. McIntyre Leaving + I sailed to Partdge. Isld.&quot;"></a><br><sub>&quot;Passing fishing schooner, St. John Har.,&quot; 19 August 1898, with Fort Dufferin and the breakwater behind. The album caption ends: &quot;W. Taylor, H. A. Folkins, Miss. McIntyre Leaving + I sailed to Partdge. Isld.&quot;<br><i>Edwin Lester Brittain, Canadian Museum of History, PR2004-001.42.2-176 (CC BY-SA 4.0, via Wikimedia Commons)</i></sub></td>
+</tr>
+</table>
+
 
 ## Stories told about the island
 

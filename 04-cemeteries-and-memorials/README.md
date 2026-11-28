@@ -87,7 +87,7 @@ The Cross was the scene of yearly pilgrimages. In 1930, for example, the Ancient
 <tr>
 <td align="center" valign="top" width="33%"><a href="images/p116-73.jpg"><img src="images/p116-73.jpg" width="250" alt="A gathering at the Cross in honour of the Irish dead, September 1936"></a><br><sub>A gathering at the Cross in honour of the Irish dead, September 1936<br><i>Provincial Archives of New Brunswick, P116-73</i></sub></td>
 <td align="center" valign="top" width="33%"><a href="images/p116-245.jpg"><img src="images/p116-245.jpg" width="250" alt="Visitors at the base of the Celtic Cross, 1963"></a><br><sub>Visitors at the base of the Celtic Cross, 1963<br><i>Provincial Archives of New Brunswick, P116-245</i></sub></td>
-<td align="center" valign="top" width="33%"><a href="images/cross-modern.jpg"><img src="images/cross-modern.jpg" width="250" alt="The Celtic Cross today, on the high ground of the island"></a><br><sub>The Celtic Cross today, on the high ground of the island<br><i>Wikimedia Commons (author and licence to be recorded before publication)</i></sub></td>
+<td align="center" valign="top" width="33%"><a href="images/cross-modern.jpg"><img src="images/cross-modern.jpg" width="250" alt="The Celtic Cross today, on the high ground of the island"></a><br><sub>The Celtic Cross today, on the high ground of the island<br><i>Photo: Ian Mackenzie, 17 March 2006 (CC BY 2.0, via Wikimedia Commons)</i></sub></td>
 </tr>
 </table>
 

@@ -6,7 +6,7 @@
 
 **For more than 150 years, ships bound for Saint John stopped at Partridge Island so a doctor could examine their passengers.** The sick were kept on the island until they recovered or died. In 1847, the worst year, ships carrying Irish families fleeing the Great Famine brought typhus, and the station was overwhelmed.
 
-**On this page:** [Why a quarantine island](#why-a-quarantine-island) · [Cholera and smallpox, 1830s](#cholera-and-smallpox-the-1830s) · [The famine years](#the-famine-years-18451846) · [1847](#1847) · [The doctors](#the-doctors) · [After 1847](#after-1847-rebuilding-plans) · [The later station](#the-later-station-18501941) · [The 1854 cholera ship](#the-1854-cholera-ship) · [Documents and records](#documents-and-records) · [Sources](#sources)
+**On this page:** [Why a quarantine island](#why-a-quarantine-island) · [Cholera and smallpox, 1830s](#cholera-and-smallpox-the-1830s) · [The famine years](#the-famine-years-18451846) · [1847](#1847) · [The doctors](#the-doctors) · [After 1847](#after-1847-rebuilding-plans) · [The later station](#the-later-station-18501941) · [The 1854 cholera ship](#the-1854-cholera-ship) · [Documents and records](#documents-and-records) · [In pictures](famine-and-quarantine-in-pictures.md) · [Sources](#sources)
 
 > [!NOTE]
 > This chapter speaks of illness and death on a large scale. The people who suffered here are named, where the records name them, with respect.
@@ -34,6 +34,12 @@ In the early years, arriving passengers waited in **tents on the south-western t
 In the early 1830s a wave of poor Irish emigrants arrived, many carrying smallpox and cholera. The island's facilities proved "desperately inadequate," and people released too soon spread sickness into the city. Dr **John Boyd**, the examining physician, was joined by doctors appointed in haste by the Common Council.[^dp05]
 
 The response changed the station. Permanent buildings were put up, and from then on a doctor lived on the island through the immigration season. The post went to Edinburgh-trained Dr **George J. Harding**, who came to be identified more than anyone with the Irish on the island.[^dp05]
+
+<p align="center"><a href="images/hall1835.jpg"><img src="images/hall1835.jpg" width="640" alt="&quot;Partridge Island, and the harbour of St. John, N.B.&quot; Hand-coloured lithograph by Mary G. Hall, printed by Pendleton&#x27;s Lithography, Boston, 1835. The lighthouse stands on the island&#x27;s summit; the beacon on the bar is in mid-channel"></a><br>
+<sub><b>&quot;Partridge Island, and the harbour of St. John, N.B.&quot; Hand-coloured lithograph by Mary G. Hall, printed by Pendleton&#x27;s Lithography, Boston, 1835. The lighthouse stands on the island&#x27;s summit; the beacon on the bar is in mid-channel.</b> Library and Archives Canada, Acc. No. 1996-370-1, copy negative C-008744 (copyright expired). Another copy: Toronto Public Library, JRR39. <a href="https://github.com/Partridge-island/partridge-island-media/blob/main/images/famine-quarantine-art/1835_Hall_Partridge_Island_and_harbour_of_St_John_LAC_C-008744.jpg">Full resolution</a></sub></p>
+
+
+More pictures of the island in these years are gathered in [Famine & Quarantine in Pictures](famine-and-quarantine-in-pictures.md).
 
 ## The famine years, 1845–1846
 
@@ -157,12 +163,13 @@ His last report says the deaths on the island "have been unusually small, viz th
 
 ## Documents and records
 
-Two gallery pages let you read the 1847 records on screen.
+Two gallery pages let you read the 1847 records on screen, and a third gathers the pictures.
 
 | Page | What it holds |
 |---|---|
 | [**The 1847 document gallery**](document-gallery-1847.md) | 68 items from the PANB exhibition "In the Wake of Dark Passage": letters, quarantine lists, newspaper reports, the Board of Physicians report, the 1848 plans, with transcripts |
 | [**RS555 immigration record scans**](rs555-records.md) | 244 page images of provincial immigration records, 1846–55: the island's correspondence and accounts, the 1846 return of deaths, the Emigrants' Hospital register |
+| [**Famine & Quarantine in Pictures**](famine-and-quarantine-in-pictures.md) | Paintings, prints, charts and photographs of the island from 1776 to the 1930s, with the 1847 pictures and the memorials, plus links to modern artworks that cannot be shown |
 
 The [RS555 page](rs555-records.md#what-the-records-say) has transcriptions and summaries of the 1846 return of deaths, the 1847–48 Emigrant Hospital returns, the 1854 cholera reports and the island's accounts. The 470 names in the 1848 city hospital register are now transcribed, and the key letters of 1846–54 are summarised by date. The accounts still need a full reading ([open questions 16–18](../13-open-questions/README.md#quarantine-station-and-1847)).
 
