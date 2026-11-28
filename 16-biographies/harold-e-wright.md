@@ -30,6 +30,7 @@ Wright told the *NB Traveler* podcast in November 2024 that his work on the isla
 - **A keeper list.** A working list of the island's "over two dozen" light keepers and assistants, with the observation that eight of them were of Irish background.
 - **The Day Collection,** including the story of Hazel Day and the Armistice flags of 1918.
 - **The Nellie McGowan diary.** He discovered the diary and edited it for publication in 1984 (see below).
+- **Other island diaries.** In 1981 the *Telegraph-Journal* said he "has several diaries kept by people who lived on the island," and at the July 1983 reunion of about 125 former residents the *Times-Globe* said he "has delved into files of photographs, diaries and documents," with trips to Ottawa and England. The 1983 report also notes the National Historic Site declaration of May 1983. Which diaries these were is not known; see [Diaries & Journals](diaries-and-journals.md#other-diaries-harold-wright-gathered).
 - **Dr James Patrick Collins.** His 1988 booklet records the young doctor who died of typhus on the island on 2 July 1847, aged 23.
 - **Robert Foulis.** With Randall F. Miller, a 1990 article in *Geoscience Canada* on the Saint John inventor of the steam fog horn.
 - **The Irish connection.** "Partridge Island: Re-discovering the Irish Connection," in Thomas P. Power (ed.), *The Irish in Atlantic Canada, 1780–1900* (1991).

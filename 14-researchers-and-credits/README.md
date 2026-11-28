@@ -24,7 +24,7 @@ A short list. For a fuller account, see [Past Researchers](past-researchers.md).
 
 | Person | Contribution |
 |---|---|
-| **Jean A. MacCallum** (later Sweet) | Island teacher for eight years to 1930; wrote the 1931 history of the light station from **Mary Wilson's** memories |
+| **Jean A. MacCallum** (later Sweet) | Island teacher, about 1930 to 1933; wrote a series of island articles in 1931, including the history of the light station from **Mary Wilson's** memories |
 | **Nellie McGowan** | Diary of island life, 1902 |
 | **W. F. Ganong** | Recorded the island's Wolastoqey name |
 | **Frank P. Vaughan** | Recalled the Glooscap story in 1949 |

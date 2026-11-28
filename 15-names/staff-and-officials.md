@@ -132,7 +132,7 @@ This index names the physicians, stewards, nurses, boatmen and caretakers of the
 
 | Surname | Given names | Variants | Role / details | Date(s) | Ship | Age / origin | Source |
 |---|---|---|---|---|---|---|---|
-| **Reid** | H. D. |  | quarantine officer | 1933 |  |  | [Times-Globe / Telegraph-Journal 25 Aug 1933][s12] |
+| **Reid** | H. D. | Dr Henry Douglas Reid; "Dr and Mrs D. H. Reid" in PANB P194-2213 (initials as catalogued) | island doctor, 1928–50 (as named at the 1983 island reunion); quarantine officer in 1933 | 1928–1950 |  |  | [Times-Globe / Telegraph-Journal 25 Aug 1933; Times-Globe 11 Jul 1983 p. 2][s12] |
 | **Robinson** | F. P. | "Hon. F. P. Robinson" | Auditor General of New Brunswick; reported on the island accounts | 1847–1853 |  |  | [PANB RS555 B1c2b, F16226 frames 0130, 0132, 0135, 0153, 0155 (named as Auditor General in 0153)][s9] |
 | **Ruddock** | R. C. |  | medical superintendent, resident on the island | 1913 |  |  | [Standard 13 Dec 1913][s12] |
 | **Rutherford** | Dr |  | port physician in charge for the Immigration Department; lived in the brick residence | 1923–1924 |  |  | [Telegraph-Journal 19 Jul 1924][s12] |

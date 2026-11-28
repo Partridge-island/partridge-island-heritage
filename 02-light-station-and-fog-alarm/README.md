@@ -66,6 +66,8 @@ The story of the steam fog alarm is more tangled than the plaque suggests.[^fog]
 3. It went into regular service the next spring, with **James Wilson** as its first engineer from **1 April 1860**.
 4. In 1864 a committee of the New Brunswick House of Assembly found that **Robert Foulis**, a Saint John civil engineer, was "the true inventor" of the steam fog alarm. Foulis received recognition but no money, and died poor in 1866.
 
+**Foulis's daughter.** The teacher and writer [Jean MacCallum](../16-biographies/jean-maccallum.md) recalled in 1968 that while researching Foulis she found his "frail old daughter" living quietly in Saint John in the 1930s, the only child of his second wife, and that the two became friends. Around **1934 or 1935** the University of Glasgow invited her, and paid her expenses, to an event marking the founding of its College of Fine Arts, which had been founded by her great-grandfather; she received honours there, in "complete contrast to her life in Saint John, where 'nobody knew who she was.'" This is MacCallum's memory, written 33 years later; the Glasgow event and the daughter's name have not been checked.[^foulisd] MacCallum also wrote about the fog alarm in 1931 ("Our Friend, The Fog-horn," 16 June) and 1956 ("Steam Fog Alarm Local Invention," 14 December); the original horn, she was told, was scrapped on a city wharf before she began her search.
+
 <table>
 <tr>
 <td align="center" valign="top" width="33%"><a href="images/p116-241.jpg"><img src="images/p116-241.jpg" width="250" alt="The Partridge Island fog alarm, sketch attributed to J. C. Miles, about 1865"></a><br><sub>The Partridge Island fog alarm, sketch attributed to J. C. Miles, about 1865<br><i>Provincial Archives of New Brunswick, P116-241</i></sub></td>
@@ -171,6 +173,7 @@ A petition to protect the tower under the Heritage Lighthouse Protection Act did
 [^records]: Canadian Coast Guard List of Lights; *Canada Gazette*, 22 Aug 2015. See [site records](../06-buildings-and-foundations/site-records-and-plans.md), Key finding 5-6.
 [^psae]: "Ralph Allen Eldridge," 2024 Public Service Award of Excellence, Government of Canada, https://www.canada.ca/en/government/publicservice/workforce/awards-recognition-special-events/public-service-award-excellence/public-service-award-excellence-2024.html. Green's Point and Machias Seal Island keeper lists: https://www.lighthousefriends.com/light.asp?ID=1024 and https://www.lighthousefriends.com/light.asp?ID=1371.
 [^cbc17]: "Get a tour of Saint John's abandoned, historic Partridge Island," CBC News, 28 July 2017, https://www.cbc.ca/news/canada/new-brunswick/get-a-tour-of-saint-john-s-abandoned-historic-partridge-island-1.4223873.
+[^foulisd]: Jean Sweet, "In My Opinion: Partridge Island's real history isn't military," *Evening Times-Globe*, 12 March 1968, p. 5: <https://www.newspapers.com/image/1113651403/>. The 1931 and 1956 articles are listed on her [biography page](../16-biographies/jean-maccallum.md#everything-she-wrote-about-the-island).
 
 
 ---

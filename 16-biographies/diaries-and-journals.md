@@ -16,14 +16,14 @@
 
 | Diary | Writer | Dates | Held at | Read it | Status |
 |---|---|---|---|---|---|
-| **The Diary of Nellie McGowan** | Nellie McGowan, steward's daughter | 31 Dec 1901 to 31 Dec 1902 | Original not located. Published by the Partridge Island Research Project, 1984 | [Biography](nellie-mcgowan.md); extracts in [Backyard History](https://backyardhistory.ca/articles/nellie-mcgowans-quarantine-journal/) | **Published**, full text not online |
+| **The Diary of Nellie McGowan** | Nellie McGowan, steward's daughter | 31 Dec 1901 to 31 Dec 1902 | **Original: location unknown.** Published by the Partridge Island Research Project, 1984 (ed. Harold Wright) | [Biography](nellie-mcgowan.md); extracts in [Backyard History](https://backyardhistory.ca/articles/nellie-mcgowans-quarantine-journal/) | **Published**, full text not online |
 | **Thomas H. Raddall diary** | Thomas Head Raddall (1903 to 1994), Marconi wireless operator, later a novelist | 29 May 1919 to 15 May 1923 (255 pages); the Partridge Island period is April to 10 May 1919 | Dalhousie University Archives, MS-2-202 (Thomas Head Raddall fonds) | [Item page](https://dal.scholaris.ca/items/5c29e506-614b-4adb-b7b6-432d86ab9f91) · [handle 10222/75879](http://hdl.handle.net/10222/75879) · [collection](https://dal.scholaris.ca/collections/ae7554bb-8330-469d-b54d-94e1ddf103df) | **Online**, handwritten page images (160 MB PDF, no text layer) |
 
 ### Nellie McGowan, 1901 to 1902
 
 The only diary found that was written on the island by someone who lived there. It follows the immigrant ships, a smallpox scare, a secret courtship and the final illness of her father. Highlights, with short quotations, are on her [biography page](nellie-mcgowan.md). Example, **as quoted in *Backyard History* (2025)**: "Everyone is kept busy all the time as the clothes all have to be disinfected and the men have to bring all the provisions down, pump water, and carry coal. Father has to attend the hospital."[^bh]
 
-**Read the full diary:** *The Diary of Nellie McGowan, Partridge Island Quarantine Station, 1902*, ed. Harold E. Wright (Partridge Island Research Project, Saint John, 1984). **Needs** a library copy or a request to Harold Wright or PANB. The original diary's location is not stated anywhere found.
+**Read the full diary:** *The Diary of Nellie McGowan, Partridge Island Quarantine Station, 1902*, ed. Harold E. Wright (Partridge Island Research Project, Saint John, 1984). **Needs** a library copy or a request to Harold Wright or PANB. **The original diary's location is unknown**: not stated in the 1984 *Times-Globe* review, the 2025 *Backyard History* article or anything else found. The 1984 review is on her [biography page](nellie-mcgowan.md#the-1984-book-and-its-reviews).
 
 ### Thomas H. Raddall, 1919
 
@@ -63,6 +63,27 @@ Kennedy joined the 7th Overseas Siege Battery on 1 May 1916, aged 18, in Saint J
 
 The 1837 passenger's account is the earliest diary found that mentions the island: "The 9th we cast anchor about two o'clock in the Sabath morning at the Quarantine Island (now Partridge Island) within two miles or so of St. Johns… and read Quarantine until 11th the Tuesday afternoon [we] weigh anchor and sailed up to St. Johns."[^piercy]
 
+## Not a primary source
+
+| Item | What it is | Why it is listed |
+|---|---|---|
+| **"Dear Diary," Michael Crawley, 1983** (*Telegraph-Journal*, 12 March 1983, p. 13; [page image](https://www.newspapers.com/image/1112446745/)) | A fictional diary of a character called **Liam O'Hanley**, written for the newspaper | **Fiction. Not a diary kept on the island, and not a source for any fact.** It is listed only so that nobody mistakes it for one when they find it in a search. Nothing in the Collection is drawn from it |
+
+## Other diaries Harold Wright gathered
+
+Two newspaper items show that Harold Wright held more island diaries than the one he published. In 1981 a *Telegraph-Journal* profile (5 September 1981, p. 15; [page image](https://www.newspapers.com/image/1110215138/)) says he "has several diaries kept by people who lived on the island." At the July 1983 reunion of about 125 former residents (*Times-Globe*, 11 July 1983, p. 2; [page image](https://www.newspapers.com/image/1114589293/)), he "has delved into files of photographs, diaries and documents." Neither names a writer. **Which diaries these were, and where they are now, is unknown**; Wright (see [his biography](harold-e-wright.md)) is the person to ask.
+
+## Newspaper leads not yet opened
+
+Hits from a read-only Newspapers.com search of 28 November 2026. Each is a page image to read, and none is confirmed to be about the island:
+
+| Lead | Where |
+|---|---|
+| "Log book," *Times-Globe*, 29 January 1938, p. 8 | [Page image](https://www.newspapers.com/image/1113638139/) |
+| "Lighthouse keeper" diary hits: *Telegraph-Journal*, 13 January 1891, p. 3; *Times-Globe*, 12 July 1995, p. 15 and 3 April 1997, p. 17 | [1891](https://www.newspapers.com/image/1108289144/) · [1995](https://www.newspapers.com/image/1115161552/) · [1997](https://www.newspapers.com/image/1116005507/) |
+| "Journal keeper" hits: *Telegraph-Journal*, 3 November 1875 p. 1, 3 April 1902 p. 6, 19 July 1924 p. 14, 17 January 1949 p. 13 | [1875](https://www.newspapers.com/image/1108972090/) · [1902](https://www.newspapers.com/image/1108709070/) · [1924](https://www.newspapers.com/image/1109806881/) · [1949](https://www.newspapers.com/image/1110096219/) |
+| *Halifax Herald*, 3 August 1887 and 11 January 1890 | [1887](https://www.newspapers.com/image/774460252/) · [1890](https://www.newspapers.com/image/774461033/) |
+
 ## Looked for and not found
 
 | What was looked for | Result |
@@ -86,7 +107,8 @@ The 1837 passenger's account is the earliest diary found that mentions the islan
 | 3rd (NB) Coast Brigade diary, after October 1941 | Not yet read | Canadiana reels T-15472 and T-15473 |
 | Joseph Henry's 1866 notebook | Smithsonian archive | Smithsonian Institution Archives |
 | LAC lighthouse keepers' files (RG 12-B-15) | Possible keeper papers | LAC, in person or by order |
-| MacCallum's 1930s newspaper series | Not on the open web | Newspapers.com; the library's microfilm |
+| MacCallum's 1931 newspaper series | Not on the open web; ten articles found, seven not yet transcribed | Newspapers.com (links on her [biography](jean-maccallum.md#everything-she-wrote-about-the-island)); the library's microfilm |
+| The newspaper leads above | Not yet opened | Newspapers.com |
 
 ## Planned biographies
 

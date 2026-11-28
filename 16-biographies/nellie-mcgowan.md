@@ -6,7 +6,7 @@
 
 **A steward's daughter who kept a diary for exactly one year on Partridge Island, from New Year's Eve 1901. It is the best first-hand record of everyday life at the quarantine station, and it was written by a young woman who had no thought of history.**
 
-**On this page:** [At a glance](#at-a-glance) · [The diary](#the-diary) · [A year on the island](#a-year-on-the-island) · [Her father's death](#her-fathers-illness-and-death) · [After the island](#after-the-island) · [Read the full diary](#read-the-full-diary) · [Questions](#questions-the-diary-raises) · [Sources](#sources)
+**On this page:** [At a glance](#at-a-glance) · [The diary](#the-diary) · [A year on the island](#a-year-on-the-island) · [Her father's death](#her-fathers-illness-and-death) · [The 1984 book and reviews](#the-1984-book-and-its-reviews) · [After the island](#after-the-island) · [Read the full diary](#read-the-full-diary) · [Questions](#questions-the-diary-raises) · [Sources](#sources)
 
 ## At a glance
 
@@ -22,7 +22,7 @@
 ## The diary
 
 > [!NOTE]
-> **Every quotation from Nellie's diary on this page is as quoted in *Backyard History* (1 January 2025), not checked against the 1984 book.** That article's own brackets and ellipses are kept. The 1984 edition, which has the full text, has not been seen.
+> **Every quotation from Nellie's diary on this page is as quoted in *Backyard History* (1 January 2025), not checked against the 1984 book, except the one snowstorm line in [the 1984 review](#the-1984-book-and-its-reviews), which is as quoted in the *Times-Globe*.** That article's own brackets and ellipses are kept. The 1984 edition, which has the full text, has not been seen.
 
 By the account in the 2025 *Backyard History* article, Nellie began the diary because she was investigating a mystery: whether her older sister Bessie had a secret sweetheart. The opening entry, for New Year's Eve 1901, reads in part: "Fred walked over … and thereon hangs a tale." She had stayed home while Bessie and Fred went into Saint John for the night. The diary ends a year later, on 31 December 1902. As the article puts it, "Nothing bad happened to her, she simply stopped writing." *(as quoted in Backyard History, 2025)*[^bh]
 
@@ -54,13 +54,21 @@ The family was given a month to leave. Bessie and Fred stayed on the island for 
 
 Nothing is known about Nellie McGowan's later life. Nothing found gives her birth, marriage or death dates.
 
+## The 1984 book and its reviews
+
+The first public notice found is the *Evening Times-Globe* review of **21 December 1984**, p. 2, "Book Gives Unique Glimpse Into Life On Partridge Island," by **Judith Kellock-Heward** ([page image](https://www.newspapers.com/image/1114656365/), a subscription site).[^kh] The review gives the publication details: published in 1984 by the **Partridge Island Research Project** as *The Diary of Nellie McGowan, Partridge Island Quarantine Station, 1902*, **edited by Harold Wright**. It calls the diary "the only look we have at the island in a completely social setting." Its one diary quotation is a winter line: "Could hardly make our way against the wind but were sheltered in the land and got well snowballed all the way through." It picks out Nellie's sister Bessie, **Fred Hargrove**, Watch Night at Centenary Church, a smallpox steamer, and the crew of the *Lake Michigan*, and it says that a crew member, **William MacRae**, died on 26 March. (*Backyard History* describes the death on the *Lake Michigan* as that of one of the "sick Irish passengers"; whether the two accounts describe the same man has not been settled. MacRae has a row in the [burials and memorials index](../15-names/burials-and-memorials.md).)
+
+Wright's own work on the diaries was reported earlier. In the *Telegraph-Journal* of **5 September 1981**, p. 15, a profile says he "has several diaries kept by people who lived on the island" ([page image](https://www.newspapers.com/image/1110215138/)).[^t81] In the *Times-Globe* of **11 July 1983**, p. 2, a report on the island reunion of about 125 former residents says Wright "has delved into files of photographs, diaries and documents," with trips to Ottawa and England ([page image](https://www.newspapers.com/image/1114589293/)).[^t83] Neither article names Nellie's diary. They show the diaries were being gathered by 1981, three years before the diary was published.
+
+**Where the original is held: unknown.** None of the three articles says, and the 2025 *Backyard History* piece does not either.
+
 ## Read the full diary
 
 | | |
 |---|---|
 | **Published edition** | *The Diary of Nellie McGowan, Partridge Island Quarantine Station, 1902*, ed. Harold E. Wright (Saint John: Partridge Island Research Project, 1984). Cited in the PANB community record for Partridge Island and in UNB's New Brunswick bibliography. A physical copy is needed to read the whole text |
 | **Online** | No full text found. Long extracts and a summary: [Backyard History](https://backyardhistory.ca/articles/nellie-mcgowans-quarantine-journal/) (1 January 2025, also in the *Telegraph-Journal*); the shamrock entry at [New Ireland NB](https://newirelandnb.ca/quarantine-stations/partridge-island) |
-| **The original** | Not located. Wright, who discovered it, is the person to ask where it is held. Harold Wright has said he is contemplating a re-issue |
+| **The original** | **Location unknown**: not stated in the 1984 review or any other source found. Wright, who discovered it, is the person to ask where it is held. Harold Wright has said he is contemplating a re-issue |
 | **Needs** | A visit to a library with a copy, or a request to Wright or PANB. See the [Diaries & Journals index](diaries-and-journals.md) |
 
 ## Questions the diary raises
@@ -74,6 +82,9 @@ Nothing is known about Nellie McGowan's later life. Nothing found gives her birt
 
 [^bh]: Andrew MacLean, "Nellie McGowan's Quarantine Journal from Partridge Island," *Backyard History*, 1 January 2025: <https://backyardhistory.ca/articles/nellie-mcgowans-quarantine-journal/>. Every diary quotation on the page is as quoted in this article (with its own brackets and ellipses), kept short; not checked against the 1984 book.
 [^wright]: Harold E. Wright (ed.), *The Diary of Nellie McGowan, Partridge Island Quarantine Station, 1902* (Saint John: Partridge Island Research Project, 1984). Not seen in full.
+[^kh]: Judith Kellock-Heward, "Book Gives Unique Glimpse Into Life On Partridge Island," *Evening Times-Globe*, 21 December 1984, p. 2. The quotations are short and cited; copyright unverified.
+[^t81]: "Harold Wright" profile, *Telegraph-Journal*, 5 September 1981, p. 15. Headline not recorded; read from the search page.
+[^t83]: Report on the Partridge Island reunion, *Evening Times-Globe*, 11 July 1983, p. 2. Headline not recorded.
 [^ni]: "Partridge Island," New Ireland NB: <https://newirelandnb.ca/quarantine-stations/partridge-island>.
 [^names]: Names as in [Keepers of the light](../02-light-station-and-fog-alarm/keepers.md); Bessie's husband Fred is probably Fred Hargrove (not confirmed).
 

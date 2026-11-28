@@ -2,7 +2,7 @@
 
 This index names everyone known to have died on Partridge Island, and the people the island commemorates. Nearly all are emigrants who died in the quarantine hospital in 1846–48. Their graves are unmarked. Keepers' families and others who died on the island were usually taken to the mainland for burial; where a notice says so, the entry records it. See [chapter 4](../04-cemeteries-and-memorials/README.md).
 
-**663 entries.** Download or search the full table as a spreadsheet: [`burials_and_memorials.csv`](https://github.com/Partridge-island/partridge-island-data/blob/main/data/names/burials_and_memorials.csv) in the data repository.
+**664 entries.** Download or search the full table as a spreadsheet: [`burials_and_memorials.csv`](https://github.com/Partridge-island/partridge-island-data/blob/main/data/names/burials_and_memorials.csv) in the data repository.
 
 > [!NOTE]
 > **Sources and how reliable they are.**
@@ -471,6 +471,7 @@ This index names everyone known to have died on Partridge Island, and the people
 | Surname | Given names | Variants | Role / details | Date(s) | Ship | Age / origin | Source |
 |---|---|---|---|---|---|---|---|
 | **Mack** | Mary |  | died in the quarantine hospital on Partridge Island. Burial: presumably in the island burial grounds (graves unmarked) | 7 May–2 Jul 1847 | *Aldebaran* | aged 8; sailed from Sligo | [Return of deaths, 7 May–2 Jul 1847 (NB Courier 10 Jul 1847, via DFJ)][s1] · [scan][s2] |
+| **MacRae** | William |  | crew member of the steamer *Lake Michigan*, said in the 1984 Times-Globe review of Nellie McGowan's diary to have died on 26 March (1902), presumably at the quarantine station. Burial place not stated. Nellie's entry (as quoted in 2025) has one of the sick Irish passengers dying after 17 March; it is not settled whether these are the same death | d. 26 Mar 1902 | *Lake Michigan* |  | [Times-Globe 21 Dec 1984 p. 2 (J. Kellock-Heward)][s28] |
 | **Madden** | Mary |  | died in the quarantine hospital on Partridge Island. Burial: presumably in the island burial grounds (graves unmarked) | 17–24 Sep 1847 | *Lord Fitzgerald* | aged 27 | [Return of deaths, 17–24 Sep 1847 (NB Courier 25 Sep 1847, via DFJ)][s10] |
 | **Madden** | Patrick |  | died in the quarantine hospital on Partridge Island. Burial: presumably in the island burial grounds (graves unmarked) | 17–24 Sep 1847 | *Lord Fitzgerald* | aged 73 | [Return of deaths, 17–24 Sep 1847 (NB Courier 25 Sep 1847, via DFJ)][s10] |
 | **Madroon** | John |  | died in the quarantine hospital on Partridge Island. Burial: presumably in the island burial grounds (graves unmarked) | 10–17 Sep 1847 | *Yeoman* | aged 4; sailed from Sligo | [Return of deaths, 10–17 Sep 1847 (NB Courier 18 Sep 1847, via DFJ)][s9] |
@@ -493,7 +494,7 @@ This index names everyone known to have died on Partridge Island, and the people
 | **Mann** | Mary |  | died in the quarantine hospital on Partridge Island. Burial: presumably in the island burial grounds (graves unmarked) | 7 May–2 Jul 1847 | *Aldebaran* | aged 25; sailed from Sligo | [Return of deaths, 7 May–2 Jul 1847 (NB Courier 10 Jul 1847, via DFJ)][s1] · [scan][s2] |
 | **Mannian** | Andrew |  | died in the quarantine hospital on Partridge Island. Burial: presumably in the island burial grounds (graves unmarked) | 7 May–2 Jul 1847 | *Pallas* | aged 40; sailed from Cork | [Return of deaths, 7 May–2 Jul 1847 (NB Courier 10 Jul 1847, via DFJ)][s1] · [scan][s2] |
 | **Mantan** | Bartley | Manian (Irish Portal transcript) | died in the quarantine hospital on Partridge Island. Burial: presumably in the island burial grounds (graves unmarked) | 7 May–2 Jul 1847 | *Aldebaran* | aged 30; sailed from Sligo | [Return of deaths, 7 May–2 Jul 1847 (NB Courier 10 Jul 1847, via DFJ)][s1] · [scan][s2] |
-| **Marks** | William |  | one of the first two immigrants recorded as dying on the island (see Agnes Murphy); buried on the island in an unmarked grave. Secondary source: not yet checked against a 1830 record | d. late Jun 1830 |  |  | [H. E. Wright, *Partridge Island: A Gateway to North America* (1995), p. 40, as cited by L. R. G. LeBlanc, UPEI M.A. thesis (2026); New Ireland NB][s28] |
+| **Marks** | William |  | one of the first two immigrants recorded as dying on the island (see Agnes Murphy); buried on the island in an unmarked grave. Secondary source: not yet checked against a 1830 record | d. late Jun 1830 |  |  | [H. E. Wright, *Partridge Island: A Gateway to North America* (1995), p. 40, as cited by L. R. G. LeBlanc, UPEI M.A. thesis (2026); New Ireland NB][s29] |
 | **Marrygan** | Mary |  | died in the quarantine hospital on Partridge Island. Burial: presumably in the island burial grounds (graves unmarked) | July 1847 (and 31 Jul–6 Aug) | *Pallas* | aged 49; sailed from Cork | [Return of deaths, July 1847 (and 31 Jul–6 Aug) (NB Courier 7 Aug 1847, via DFJ)][s4] |
 | **Marshall** | Margaret |  | died in the quarantine hospital on Partridge Island. Burial: presumably in the island burial grounds (graves unmarked) | 6–27 Aug 1847 | *British Merchant* | aged 25; sailed from Cork | [Return of deaths, 6–27 Aug 1847 (NB Courier 28 Aug 1847, via DFJ)][s5] |
 | **Martin** | John |  | died in the quarantine hospital on Partridge Island. Burial: presumably in the island burial grounds (graves unmarked) | 7 May–2 Jul 1847 | *Aldebaran* | aged 15; sailed from Sligo | [Return of deaths, 7 May–2 Jul 1847 (NB Courier 10 Jul 1847, via DFJ)][s1] · [scan][s2] |
@@ -505,7 +506,7 @@ This index names everyone known to have died on Partridge Island, and the people
 | **Mauricey** | Michael |  | died in the quarantine hospital on Partridge Island. Burial: presumably in the island burial grounds (graves unmarked) | 6–27 Aug 1847 | *British Merchant* | aged 46; sailed from Cork | [Return of deaths, 6–27 Aug 1847 (NB Courier 28 Aug 1847, via DFJ)][s5] |
 | **Maxley** | Hanaway |  | died in the quarantine hospital on Partridge Island. Burial: presumably in the island burial grounds (graves unmarked) | week ending 11 Sep 1847 | *British Merchant* | aged 32; sailed from Cork | [Return of deaths, week ending 11 Sep 1847 (NB Courier 18 Sep 1847, via DFJ)][s6] |
 | **McAffe** | Patrick | printed "Pat." | died in the quarantine hospital on Partridge Island. Burial: presumably in the island burial grounds (graves unmarked) | 6–27 Aug 1847 | *Ward Chipman* | aged 35; sailed from Cork | [Return of deaths, 6–27 Aug 1847 (NB Courier 28 Aug 1847, via DFJ)][s5] |
-| **McArthur** | George |  | contractor of Saint John; led the campaign for the Celtic Cross and, as its bronze tablet says, designed and erected it; died 4 Oct 1932 and buried in the grass plot at its base (his is the only individually marked grave on the island; headstone read 1 Nov 1865 – 4 Oct 1932 when seen in 2019) | 1 Nov 1865 – 4 Oct 1932 |  |  | [Times-Globe 8 and 11 Oct 1927; Saltscapes 11 Mar 2021 (headstone); Telegraph-Journal 1933][s29] |
+| **McArthur** | George |  | contractor of Saint John; led the campaign for the Celtic Cross and, as its bronze tablet says, designed and erected it; died 4 Oct 1932 and buried in the grass plot at its base (his is the only individually marked grave on the island; headstone read 1 Nov 1865 – 4 Oct 1932 when seen in 2019) | 1 Nov 1865 – 4 Oct 1932 |  |  | [Times-Globe 8 and 11 Oct 1927; Saltscapes 11 Mar 2021 (headstone); Telegraph-Journal 1933][s30] |
 | **McCalee** | John |  | died in the quarantine hospital on Partridge Island. Burial: presumably in the island burial grounds (graves unmarked) | 7 May–2 Jul 1847 | *Aldebaran* | aged 32; sailed from Sligo | [Return of deaths, 7 May–2 Jul 1847 (NB Courier 10 Jul 1847, via DFJ)][s1] · [scan][s2] |
 | **McCann** | Mary |  | died in the quarantine hospital on Partridge Island. Burial: presumably in the island burial grounds (graves unmarked) | 6–27 Aug 1847 | *Hannah* | aged 23; sailed from Sligo | [Return of deaths, 6–27 Aug 1847 (NB Courier 28 Aug 1847, via DFJ)][s5] |
 | **McCann** | Michael |  | died in the quarantine hospital on Partridge Island. Burial: presumably in the island burial grounds (graves unmarked) | 17–24 Sep 1847 | *Lady Sale* | aged 18 | [Return of deaths, 17–24 Sep 1847 (NB Courier 25 Sep 1847, via DFJ)][s10] |
@@ -554,7 +555,7 @@ This index names everyone known to have died on Partridge Island, and the people
 | **McGowan** | Mary |  | died in the quarantine hospital on Partridge Island. Burial: presumably in the island burial grounds (graves unmarked) | 24 Sep–1 Nov 1847 | *Lady Sale* | aged 30; sailed from Sligo | [Return of deaths, 24 Sep–1 Nov 1847 (NB Courier 20 Nov 1847, via DFJ)][s3] |
 | **McGowan** | Mary |  | died in the quarantine hospital on Partridge Island. Burial: presumably in the island burial grounds (graves unmarked) | July 1847 (and 31 Jul–6 Aug) | *Hannah* | aged 28; sailed from Sligo | [Return of deaths, July 1847 (and 31 Jul–6 Aug) (NB Courier 7 Aug 1847, via DFJ)][s4] |
 | **McGowan** | Michael | printed "Mich." | died in the quarantine hospital on Partridge Island. Burial: presumably in the island burial grounds (graves unmarked) | 24 Sep–1 Nov 1847 | *Lady Sale* | aged 1; sailed from Sligo | [Return of deaths, 24 Sep–1 Nov 1847 (NB Courier 20 Nov 1847, via DFJ)][s3] |
-| **McGowan** | Thomas H. | Thos. H. McGowan | quarantine steward; said in Nellie McGowan's 1902 diary (retold in 2025) to have caught smallpox, died and been buried on the island (the 2025 article calls him lighthouse keeper; see open question 8) | d. about Aug–Sep 1902 |  |  | [Telegraph-Journal 1 Jan 2025 ("Backyard History"); not yet checked against a 1902 record][s30] |
+| **McGowan** | Thomas H. | Thos. H. McGowan | quarantine steward; said in Nellie McGowan's 1902 diary (retold in 2025) to have caught smallpox, died and been buried on the island (the 2025 article calls him lighthouse keeper; see open question 8) | d. about Aug–Sep 1902 |  |  | [Telegraph-Journal 1 Jan 2025 ("Backyard History"); not yet checked against a 1902 record][s31] |
 | **McGrath** | Ann |  | died in the quarantine hospital on Partridge Island. Burial: presumably in the island burial grounds (graves unmarked) | July 1847 (and 31 Jul–6 Aug) | *Thorney Close* | aged 25; sailed from Sligo | [Return of deaths, July 1847 (and 31 Jul–6 Aug) (NB Courier 7 Aug 1847, via DFJ)][s4] |
 | **McGrath** | Michael | printed "Mick." | died in the quarantine hospital on Partridge Island. Burial: presumably in the island burial grounds (graves unmarked) | July 1847 (and 31 Jul–6 Aug) | *Amazon* | aged 30; sailed from Liverpool | [Return of deaths, July 1847 (and 31 Jul–6 Aug) (NB Courier 7 Aug 1847, via DFJ)][s4] |
 | **McGraugh** | Thomas |  | died in the quarantine hospital on Partridge Island. Burial: presumably in the island burial grounds (graves unmarked) | 7 May–2 Jul 1847 | *Amazon* | aged 30; sailed from Liverpool | [Return of deaths, 7 May–2 Jul 1847 (NB Courier 10 Jul 1847, via DFJ)][s1] · [scan][s2] |
@@ -601,7 +602,7 @@ This index names everyone known to have died on Partridge Island, and the people
 | **Mullin** | Francis W. | given name Francis (Irish Portal transcript) | died in the quarantine hospital on Partridge Island. Burial: presumably in the island burial grounds (graves unmarked) | 7 May–2 Jul 1847 | *Amazon* | aged 45; sailed from Liverpool | [Return of deaths, 7 May–2 Jul 1847 (NB Courier 10 Jul 1847, via DFJ)][s1] · [scan][s2] |
 | **Mullin** | Margaret |  | died in the quarantine hospital on Partridge Island. Burial: presumably in the island burial grounds (graves unmarked) | July 1847 (and 31 Jul–6 Aug) | *Amazon* | aged 24; sailed from Liverpool | [Return of deaths, July 1847 (and 31 Jul–6 Aug) (NB Courier 7 Aug 1847, via DFJ)][s4] |
 | **Mulroon** | James |  | died in the quarantine hospital on Partridge Island. Burial: presumably in the island burial grounds (graves unmarked) | week ending 11 Sep 1847 | *Yeoman* | aged 6; sailed from Sligo | [Return of deaths, week ending 11 Sep 1847 (NB Courier 18 Sep 1847, via DFJ)][s6] |
-| **Murphy** | Agnes |  | one of the first two immigrants recorded as dying on the island (the brigs *Feronia*, smallpox, and *Leslie Gault*, typhus, were quarantined in June 1830); buried on the island in an unmarked grave. Secondary source: not yet checked against a 1830 record | d. late Jun 1830 |  |  | [H. E. Wright, *Partridge Island: A Gateway to North America* (1995), p. 40, as cited by L. R. G. LeBlanc, UPEI M.A. thesis (2026); New Ireland NB][s28] |
+| **Murphy** | Agnes |  | one of the first two immigrants recorded as dying on the island (the brigs *Feronia*, smallpox, and *Leslie Gault*, typhus, were quarantined in June 1830); buried on the island in an unmarked grave. Secondary source: not yet checked against a 1830 record | d. late Jun 1830 |  |  | [H. E. Wright, *Partridge Island: A Gateway to North America* (1995), p. 40, as cited by L. R. G. LeBlanc, UPEI M.A. thesis (2026); New Ireland NB][s29] |
 | **Murphy** | James | printed "Jim." | died in the quarantine hospital on Partridge Island. Burial: presumably in the island burial grounds (graves unmarked) | July 1847 (and 31 Jul–6 Aug) | *Royal Mint* | aged 40; sailed from Liverpool | [Return of deaths, July 1847 (and 31 Jul–6 Aug) (NB Courier 7 Aug 1847, via DFJ)][s4] |
 | **Murphy** | Mary |  | died in the quarantine hospital on Partridge Island. Burial: presumably in the island burial grounds (graves unmarked) | by 26 Jun 1848 | *Dealy* | aged 6 years; sailed from Berehaven | [Return of deaths, season of 1848 to 26 Jun (NB Courier 1 Jul 1848, via DFJ)][s14] |
 | **Murray** | Betsy |  | died in the quarantine hospital on Partridge Island. Burial: presumably in the island burial grounds (graves unmarked) | July 1847 (and 31 Jul–6 Aug) | *Perseverance* | aged 20; sailed from Cork | [Return of deaths, July 1847 (and 31 Jul–6 Aug) (NB Courier 7 Aug 1847, via DFJ)][s4] |
@@ -683,8 +684,8 @@ This index names everyone known to have died on Partridge Island, and the people
 | **Real** | Joseph |  | died in the quarantine hospital on Partridge Island. Burial: presumably in the island burial grounds (graves unmarked) | 6–27 Aug 1847 | *Ambassadress* | aged 20; sailed from Liverpool | [Return of deaths, 6–27 Aug 1847 (NB Courier 28 Aug 1847, via DFJ)][s5] |
 | **Reardon** | Jane |  | died in the quarantine hospital on Partridge Island. Burial: presumably in the island burial grounds (graves unmarked) | July 1847 (and 31 Jul–6 Aug) | *Friends* | aged 32; sailed from Waterford | [Return of deaths, July 1847 (and 31 Jul–6 Aug) (NB Courier 7 Aug 1847, via DFJ)][s4] |
 | **Reardon** | John |  | died in the quarantine hospital on Partridge Island. Burial: presumably in the island burial grounds (graves unmarked) | 17–24 Sep 1847 | *Pero* | aged 75 | [Return of deaths, 17–24 Sep 1847 (NB Courier 25 Sep 1847, via DFJ)][s10] |
-| **Reed** | Frances Isabella |  | widow of keeper James Reed; died on the island. Funeral from the residence of Thomas Reed, Reed's Point (buried on the mainland) | d. 10 Jul 1846 |  | aged 60; native of Liverpool, England | [DFJ, NB Courier 11 Jul 1846][s31] |
-| **Reed** | James |  | keeper of the light; found dead on the north shore of the island; buried in the New Burying Ground, Portland Parish, with Masonic honours | d. 20 Sep 1835 |  | aged 50 | [DFJ, NB Royal Gazette 30 Sep 1835][s32] |
+| **Reed** | Frances Isabella |  | widow of keeper James Reed; died on the island. Funeral from the residence of Thomas Reed, Reed's Point (buried on the mainland) | d. 10 Jul 1846 |  | aged 60; native of Liverpool, England | [DFJ, NB Courier 11 Jul 1846][s32] |
+| **Reed** | James |  | keeper of the light; found dead on the north shore of the island; buried in the New Burying Ground, Portland Parish, with Masonic honours | d. 20 Sep 1835 |  | aged 50 | [DFJ, NB Royal Gazette 30 Sep 1835][s33] |
 | **Roach** | Mary |  | died in the quarantine hospital on Partridge Island. Burial: presumably in the island burial grounds (graves unmarked) | 6–27 Aug 1847 | *Ward Chipman* | aged 35; sailed from Cork | [Return of deaths, 6–27 Aug 1847 (NB Courier 28 Aug 1847, via DFJ)][s5] |
 | **Rooney** | James |  | died in the quarantine hospital on Partridge Island. Burial: presumably in the island burial grounds (graves unmarked) | July 1847 (and 31 Jul–6 Aug) | *Amazon* | aged 15; sailed from Liverpool | [Return of deaths, July 1847 (and 31 Jul–6 Aug) (NB Courier 7 Aug 1847, via DFJ)][s4] |
 | **Rooney** | Margaret |  | died in the quarantine hospital on Partridge Island. Burial: presumably in the island burial grounds (graves unmarked) | July 1847 (and 31 Jul–6 Aug) | *Ambassadress* | aged 26; sailed from Liverpool | [Return of deaths, July 1847 (and 31 Jul–6 Aug) (NB Courier 7 Aug 1847, via DFJ)][s4] |
@@ -703,7 +704,7 @@ This index names everyone known to have died on Partridge Island, and the people
 |---|---|---|---|---|---|---|---|
 | **Savage** | Michael |  | died in the quarantine hospital on Partridge Island. Burial: presumably in the island burial grounds (graves unmarked) | July 1847 (and 31 Jul–6 Aug) | *Perseverance* | aged 40; sailed from Cork | [Return of deaths, July 1847 (and 31 Jul–6 Aug) (NB Courier 7 Aug 1847, via DFJ)][s4] |
 | **Scanlan** | Michael |  | died in the quarantine hospital on Partridge Island. Burial: presumably in the island burial grounds (graves unmarked) | week ending 3 Sep 1847 | *Ward Chipman* | aged 27; sailed from Liverpool | [Return of deaths, week ending 3 Sep 1847 (NB Courier 4 Sep 1847, via DFJ)][s7] |
-| **Scott** | Samuel A. |  | son of Capt. Amos H. Scott of Yarmouth NS; died on the island of typhus fever. Burial place not stated | d. Oct 1857 |  | aged 22; of Yarmouth NS | [DFJ, 10 Oct 1857][s33] |
+| **Scott** | Samuel A. |  | son of Capt. Amos H. Scott of Yarmouth NS; died on the island of typhus fever. Burial place not stated | d. Oct 1857 |  | aged 22; of Yarmouth NS | [DFJ, 10 Oct 1857][s34] |
 | **Seely** | Ann |  | died in the quarantine hospital on Partridge Island. Burial: presumably in the island burial grounds (graves unmarked) | 17–24 Sep 1847 | *John S. DeWolfe* | aged 21 | [Return of deaths, 17–24 Sep 1847 (NB Courier 25 Sep 1847, via DFJ)][s10] |
 | **Sexton** | Patrick |  | died in the quarantine hospital on Partridge Island. Burial: presumably in the island burial grounds (graves unmarked) | 24 Sep–1 Nov 1847 | *Lord Fitzgerald* | aged 55; sailed from Galway | [Return of deaths, 24 Sep–1 Nov 1847 (NB Courier 20 Nov 1847, via DFJ)][s3] |
 | **Shannon** | Mary |  | died in the quarantine hospital on Partridge Island. Burial: presumably in the island burial grounds (graves unmarked) | July 1847 (and 31 Jul–6 Aug) | *Governor Douglas* | aged 3; sailed from Castletown, Beerhaven | [Return of deaths, July 1847 (and 31 Jul–6 Aug) (NB Courier 7 Aug 1847, via DFJ)][s4] |
@@ -713,7 +714,7 @@ This index names everyone known to have died on Partridge Island, and the people
 | **Sleran** | Mary |  | died in the quarantine hospital on Partridge Island. Burial: presumably in the island burial grounds (graves unmarked) | 6–27 Aug 1847 | *Ward Chipman* | aged 7; sailed from Cork | [Return of deaths, 6–27 Aug 1847 (NB Courier 28 Aug 1847, via DFJ)][s5] |
 | **Smellie** | Patrick |  | died in the quarantine hospital on Partridge Island. Burial: presumably in the island burial grounds (graves unmarked) | 6–27 Aug 1847 | *Leviathan* | aged 31; sailed from Baltimore, Ireland | [Return of deaths, 6–27 Aug 1847 (NB Courier 28 Aug 1847, via DFJ)][s5] |
 | **Smith** | John |  | died in the quarantine hospital on Partridge Island. Burial: presumably in the island burial grounds (graves unmarked) | 6–27 Aug 1847 | *British Merchant* | aged 25; sailed from Cork | [Return of deaths, 6–27 Aug 1847 (NB Courier 28 Aug 1847, via DFJ)][s5] |
-| **Smith** | Mary Lyle | Lyell | mother of Janet Wilson; widow of James Smith of Mauchline, Ayrshire; died on the island | d. 13 Feb 1882 |  | in her 81st year | [DFJ, 15 Feb 1882][s34] |
+| **Smith** | Mary Lyle | Lyell | mother of Janet Wilson; widow of James Smith of Mauchline, Ayrshire; died on the island | d. 13 Feb 1882 |  | in her 81st year | [DFJ, 15 Feb 1882][s35] |
 | **Speed** | Martin |  | died in the quarantine hospital on Partridge Island. Burial: presumably in the island burial grounds (graves unmarked) | July 1847 (and 31 Jul–6 Aug) | *Ambassadress* | aged 4; sailed from Liverpool | [Return of deaths, July 1847 (and 31 Jul–6 Aug) (NB Courier 7 Aug 1847, via DFJ)][s4] |
 | **Stanton** | Lucinda |  | died in the quarantine hospital on Partridge Island. Burial: presumably in the island burial grounds (graves unmarked) | 6–27 Aug 1847 | *John S. DeWolfe* | aged 36; sailed from Killala | [Return of deaths, 6–27 Aug 1847 (NB Courier 28 Aug 1847, via DFJ)][s5] |
 | **Stubs** | Thomas | printed "Thos." | seaman; died in the quarantine hospital on Partridge Island. Burial: presumably in the island burial grounds (graves unmarked) | July 1847 (and 31 Jul–6 Aug) | *Trafalgar* | aged 20; sailed from Cork | [Return of deaths, July 1847 (and 31 Jul–6 Aug) (NB Courier 7 Aug 1847, via DFJ)][s4] |
@@ -744,13 +745,13 @@ This index names everyone known to have died on Partridge Island, and the people
 | **Taylor** | Alexander |  | died in the quarantine hospital on Partridge Island. Burial: presumably in the island burial grounds (graves unmarked) | 7 May–2 Jul 1847 | *Amazon* | aged 38; sailed from Liverpool | [Return of deaths, 7 May–2 Jul 1847 (NB Courier 10 Jul 1847, via DFJ)][s1] · [scan][s2] |
 | **Teague** | Biddy |  | died in the quarantine hospital on Partridge Island. Burial: presumably in the island burial grounds (graves unmarked) | 6–27 Aug 1847 | *John S. DeWolfe* | aged 4; sailed from Killala | [Return of deaths, 6–27 Aug 1847 (NB Courier 28 Aug 1847, via DFJ)][s5] |
 | **Thomas** | George |  | died in the island hospital; cause: fever. Burial: presumably in the island burial grounds (graves unmarked) | 27 May 1846 | *Albion* | aged 55; sailed from Cork | [Return of passengers who died in hospital at Partridge Island, 1846 (G. J. Harding), RS555 B1c2c frame 0170][s12] · [scan][s13] |
-| **Todd** | William F. | W. F. Todd | Lieutenant-Governor of New Brunswick; unveiled the Celtic Cross on Monday 10 Oct 1927 | 10 Oct 1927 |  |  | [Telegraph-Journal 11 Oct 1927 p. 14 (photo and report); Times-Globe 11 Oct 1927 p. 12][s35] |
+| **Todd** | William F. | W. F. Todd | Lieutenant-Governor of New Brunswick; unveiled the Celtic Cross on Monday 10 Oct 1927 | 10 Oct 1927 |  |  | [Telegraph-Journal 11 Oct 1927 p. 14 (photo and report); Times-Globe 11 Oct 1927 p. 12][s36] |
 | **Toher** | Sally |  | died in the quarantine hospital on Partridge Island. Burial: presumably in the island burial grounds (graves unmarked) | 7 May–2 Jul 1847 | *Æolus* | aged 18; sailed from Sligo | [Return of deaths, 7 May–2 Jul 1847 (NB Courier 10 Jul 1847, via DFJ)][s1] · [scan][s2] |
 | **Treagh** | John |  | died in the quarantine hospital on Partridge Island. Burial: presumably in the island burial grounds (graves unmarked) | July 1847 (and 31 Jul–6 Aug) | *Seraph* | aged 50; sailed from Cork | [Return of deaths, July 1847 (and 31 Jul–6 Aug) (NB Courier 7 Aug 1847, via DFJ)][s4] |
 | **Tummany** | Conly | Tumman (Irish Portal transcript); given name yConly (Irish Portal transcript) | died in the quarantine hospital on Partridge Island. Burial: presumably in the island burial grounds (graves unmarked) | 7 May–2 Jul 1847 | *Aldebaran* | aged 23; sailed from Sligo | [Return of deaths, 7 May–2 Jul 1847 (NB Courier 10 Jul 1847, via DFJ)][s1] · [scan][s2] |
 | **Tummany** | Mary |  | died in the quarantine hospital on Partridge Island. Burial: presumably in the island burial grounds (graves unmarked) | 7 May–2 Jul 1847 | *Thorney Close* | aged 26; sailed from Donegal | [Return of deaths, 7 May–2 Jul 1847 (NB Courier 10 Jul 1847, via DFJ)][s1] · [scan][s2] |
 | **Tuomey** | Catherine |  | died in the quarantine hospital on Partridge Island. Burial: presumably in the island burial grounds (graves unmarked) | 6–27 Aug 1847 | *British Merchant* | aged 26; sailed from Cork | [Return of deaths, 6–27 Aug 1847 (NB Courier 28 Aug 1847, via DFJ)][s5] |
-| **Tyner** | Robert |  | survivor of the 1847 fever ships; pulled the cord that unveiled the Celtic Cross, 10 Oct 1927 (died 3 Apr 1934) | 10 Oct 1927 |  | aged 86 in 1934 | [Times-Globe 11 Oct 1927 p. 12; Tyner obituary, Telegraph-Journal 4 Apr 1934 (Irish Portal item 67)][s36] |
+| **Tyner** | Robert |  | survivor of the 1847 fever ships; pulled the cord that unveiled the Celtic Cross, 10 Oct 1927 (died 3 Apr 1934) | 10 Oct 1927 |  | aged 86 in 1934 | [Times-Globe 11 Oct 1927 p. 12; Tyner obituary, Telegraph-Journal 4 Apr 1934 (Irish Portal item 67)][s37] |
 
 ### V
 
@@ -778,19 +779,19 @@ This index names everyone known to have died on Partridge Island, and the people
 | **White** | Daniel |  | died in the quarantine hospital on Partridge Island. Burial: presumably in the island burial grounds (graves unmarked) | 10–17 Sep 1847 | *Lady Sale* | aged 45; sailed from Sligo | [Return of deaths, 10–17 Sep 1847 (NB Courier 18 Sep 1847, via DFJ)][s9] |
 | **Wholeby** | John |  | died in the quarantine hospital on Partridge Island. Burial: presumably in the island burial grounds (graves unmarked) | 6–27 Aug 1847 | *British Merchant* | aged 25; sailed from Cork | [Return of deaths, 6–27 Aug 1847 (NB Courier 28 Aug 1847, via DFJ)][s5] |
 | **Williamson** | J. |  | seaman; died on the island of malignant confluent smallpox. Burial place not stated | d. 2 Jun 1851 | *Integrity* |  | [DFJ, 14 Jun 1851][s15] |
-| **Wilson** | Euphemia Jane |  | daughter of keeper James W. Wilson; died on the island of bronchitis. Funeral from Reed's Point, service at St David's Church | 1871 – 28 Feb 1891 |  | aged 20 | [DFJ, 2–3 Mar 1891][s37] |
-| **Wilson** | Hendrie McEwan | "Henry", "Hendri McEwen" | third son of keeper James W. Wilson; Salvation Army captain; died on the island of congestion of the lungs | 24 May 1868 – 12 Feb 1891 |  | aged 22 | [DFJ, 14 Feb 1891][s38] |
+| **Wilson** | Euphemia Jane |  | daughter of keeper James W. Wilson; died on the island of bronchitis. Funeral from Reed's Point, service at St David's Church | 1871 – 28 Feb 1891 |  | aged 20 | [DFJ, 2–3 Mar 1891][s38] |
+| **Wilson** | Hendrie McEwan | "Henry", "Hendri McEwen" | third son of keeper James W. Wilson; Salvation Army captain; died on the island of congestion of the lungs | 24 May 1868 – 12 Feb 1891 |  | aged 22 | [DFJ, 14 Feb 1891][s39] |
 | **Wiseman** | Ellen |  | died in the quarantine hospital on Partridge Island. Burial: presumably in the island burial grounds (graves unmarked) | July 1847 (and 31 Jul–6 Aug) | *Caledonia* | aged 25; sailed from Cork | [Return of deaths, July 1847 (and 31 Jul–6 Aug) (NB Courier 7 Aug 1847, via DFJ)][s4] |
-| **Wright** | Theodophilus |  | passenger landed ill with fever; died on the island. Burial place not stated | d. Jun 1853 | *Eudocia* |  | [DFJ, 18 Jun 1853][s39] |
+| **Wright** | Theodophilus |  | passenger landed ill with fever; died on the island. Burial place not stated | d. Jun 1853 | *Eudocia* |  | [DFJ, 18 Jun 1853][s40] |
 
 ### Other
 
 | Surname | Given names | Variants | Role / details | Date(s) | Ship | Age / origin | Source |
 |---|---|---|---|---|---|---|---|
-| **(a Scottish family)** | — |  | father, mother and son said to have died of typhus in one night in the early 1830s (the buried-gold legend) | early 1830s |  |  | [Telegraph-Journal 19 Jul 1924][s40] |
-| **(cholera victims)** | — |  | "Cholera victims taken to the island died and were buried there" (1860s) | 1860s |  |  | [Telegraph-Journal 19 Jul 1924][s41] |
-| **(the Irish emigrants of 1847)** | — |  | the Celtic Cross inscription records about 600 buried on the island (other sources give up to 1,500 dead) | 1847 |  |  | [LAC photograph C-35127; Daily Telegraph 3 Nov 1875][s42] |
-| **(unnamed)** | — |  | child who died aboard the *Princess* while she lay at quarantine, "buried on the Island" | d. May 1846 | *Princess* |  | [DFJ, NB Courier 23 May 1846][s43] |
+| **(a Scottish family)** | — |  | father, mother and son said to have died of typhus in one night in the early 1830s (the buried-gold legend) | early 1830s |  |  | [Telegraph-Journal 19 Jul 1924][s41] |
+| **(cholera victims)** | — |  | "Cholera victims taken to the island died and were buried there" (1860s) | 1860s |  |  | [Telegraph-Journal 19 Jul 1924][s42] |
+| **(the Irish emigrants of 1847)** | — |  | the Celtic Cross inscription records about 600 buried on the island (other sources give up to 1,500 dead) | 1847 |  |  | [LAC photograph C-35127; Daily Telegraph 3 Nov 1875][s43] |
+| **(unnamed)** | — |  | child who died aboard the *Princess* while she lay at quarantine, "buried on the Island" | d. May 1846 | *Princess* |  | [DFJ, NB Courier 23 May 1846][s44] |
 
 
 
@@ -821,22 +822,23 @@ This index names everyone known to have died on Partridge Island, and the people
 [s25]: https://archives2.gnb.ca/Search/NewspaperVitalStats/Details.aspx?culture=en-CA&guid=bd9bacf5-7f9a-4423-9f7b-24a30119c12c
 [s26]: https://archives2.gnb.ca/Search/NewspaperVitalStats/Details.aspx?culture=en-CA&guid=d66e1f0f-805b-4107-b48b-ac431f93ddfa
 [s27]: https://archives2.gnb.ca/Search/NewspaperVitalStats/Details.aspx?culture=en-CA&guid=05d3e003-87eb-40c8-b2b3-e2e5606eab63
-[s28]: https://newirelandnb.ca/quarantine-stations/partridge-island
-[s29]: ../04-cemeteries-and-memorials/celtic-cross.md#george-mcarthur
-[s30]: https://tj.news/saint-john-south/backyard-history-nellie-mcgowans-quarantine-journal
-[s31]: https://archives2.gnb.ca/Search/NewspaperVitalStats/Details.aspx?culture=en-CA&guid=99ffb0d0-1706-4f0f-801a-478977e56fab
-[s32]: https://archives2.gnb.ca/Search/NewspaperVitalStats/Details.aspx?culture=en-CA&guid=3d73ebf5-923d-4fe2-86c2-c4ee3197d5d7
-[s33]: https://archives2.gnb.ca/Search/NewspaperVitalStats/Details.aspx?culture=en-CA&guid=f1c1fafd-626f-4c67-8423-7bbe01b33e5c
-[s34]: https://archives2.gnb.ca/Search/NewspaperVitalStats/Details.aspx?culture=en-CA&guid=e45e6350-bf1c-400f-82bb-963ad041f026
-[s35]: https://www.newspapers.com/image/1110006888/
-[s36]: https://www.newspapers.com/image/1111913292/
-[s37]: https://archives2.gnb.ca/Search/NewspaperVitalStats/Details.aspx?culture=en-CA&guid=06cb14b9-e0aa-48f7-a5cd-0c502dffd9ab
-[s38]: https://archives2.gnb.ca/Search/NewspaperVitalStats/Details.aspx?culture=en-CA&guid=6789c8b6-af00-4f5e-892e-89c5ebba6271
-[s39]: https://archives2.gnb.ca/Search/NewspaperVitalStats/Details.aspx?culture=en-CA&guid=99e336da-84aa-4f68-ac07-c27f66977004
-[s40]: ../07-people-and-island-life/README.md
-[s41]: ../04-cemeteries-and-memorials/README.md
-[s42]: ../04-cemeteries-and-memorials/README.md#how-many-are-buried
-[s43]: https://archives2.gnb.ca/Search/NewspaperVitalStats/Details.aspx?culture=en-CA&guid=2ff03079-0bfa-4d9e-a28a-8d3021d5d5c4
+[s28]: https://www.newspapers.com/image/1114656365/
+[s29]: https://newirelandnb.ca/quarantine-stations/partridge-island
+[s30]: ../04-cemeteries-and-memorials/celtic-cross.md#george-mcarthur
+[s31]: https://tj.news/saint-john-south/backyard-history-nellie-mcgowans-quarantine-journal
+[s32]: https://archives2.gnb.ca/Search/NewspaperVitalStats/Details.aspx?culture=en-CA&guid=99ffb0d0-1706-4f0f-801a-478977e56fab
+[s33]: https://archives2.gnb.ca/Search/NewspaperVitalStats/Details.aspx?culture=en-CA&guid=3d73ebf5-923d-4fe2-86c2-c4ee3197d5d7
+[s34]: https://archives2.gnb.ca/Search/NewspaperVitalStats/Details.aspx?culture=en-CA&guid=f1c1fafd-626f-4c67-8423-7bbe01b33e5c
+[s35]: https://archives2.gnb.ca/Search/NewspaperVitalStats/Details.aspx?culture=en-CA&guid=e45e6350-bf1c-400f-82bb-963ad041f026
+[s36]: https://www.newspapers.com/image/1110006888/
+[s37]: https://www.newspapers.com/image/1111913292/
+[s38]: https://archives2.gnb.ca/Search/NewspaperVitalStats/Details.aspx?culture=en-CA&guid=06cb14b9-e0aa-48f7-a5cd-0c502dffd9ab
+[s39]: https://archives2.gnb.ca/Search/NewspaperVitalStats/Details.aspx?culture=en-CA&guid=6789c8b6-af00-4f5e-892e-89c5ebba6271
+[s40]: https://archives2.gnb.ca/Search/NewspaperVitalStats/Details.aspx?culture=en-CA&guid=99e336da-84aa-4f68-ac07-c27f66977004
+[s41]: ../07-people-and-island-life/README.md
+[s42]: ../04-cemeteries-and-memorials/README.md
+[s43]: ../04-cemeteries-and-memorials/README.md#how-many-are-buried
+[s44]: https://archives2.gnb.ca/Search/NewspaperVitalStats/Details.aspx?culture=en-CA&guid=2ff03079-0bfa-4d9e-a28a-8d3021d5d5c4
 
 
 ---

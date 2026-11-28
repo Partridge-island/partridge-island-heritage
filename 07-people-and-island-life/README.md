@@ -32,6 +32,7 @@ Harold Wright, speaking about "Living on Partridge Island," said hundreds of peo
 | Thomas H. McGowan | Assistant to keeper Wilson, then quarantine steward | by 1860; steward by 1894 | Lived in the doctor's house |
 | Edward Kelly | In charge of the hospital and quarantine buildings | 1903 | House on the western part of the island |
 | Frederick Hargrove | Assistant caretaker; captain of the quarantine boat | 1913; 1924 | Government cottage built for him in 1913 |
+| Dr Henry Douglas Reid | Island doctor; quarantine officer in 1933 | 1928–1950 | Named at the 1983 island reunion as the island doctor 1928–50. He and Mrs Reid (as "D. H. Reid") appear in the PANB photograph with the island school ([Jean MacCallum](../16-biographies/jean-maccallum.md#photographs))[^reid] |
 | Dr Rutherford | Port physician | 1924 | Described the station that year |
 | Dr William Warwick | Bacteriologist, federal quarantine service; later Chief Medical Officer | from 1911; 1932–40 | PANB P107\1\13 |
 
@@ -71,7 +72,7 @@ Soldiers were on the island from 1800 to 1947. Photographs in the Heritage Resou
 
 A few islanders have a biography page of their own. Groups stay on this page; individuals are in [chapter 16, Island Biographies](../16-biographies/README.md):
 
-- **[Jean A. MacCallum (Jean Sweet)](../16-biographies/jean-maccallum.md)**: island teacher, about 1922 to 1930; later writer and broadcaster.
+- **[Jean A. MacCallum (Jean Sweet)](../16-biographies/jean-maccallum.md)**: island teacher, about 1930 to 1933; later writer and journalist (died 1978).
 - **[James Woodburn Wilson](../16-biographies/james-wilson.md)**: 1832 to 1911; keeper of the light 1873 to 1900.
 - **[Nellie McGowan](../16-biographies/nellie-mcgowan.md)**: steward's daughter; kept a diary on the island in 1902.
 - **[David Laurence (Larry) MacLaren](../16-biographies/david-laurence-maclaren.md)**: 1893 to 1960; officer of the 6th Siege Battery, mayor, minister, Lieutenant-Governor.
@@ -82,11 +83,11 @@ Also in that chapter: [Diaries & Journals](../16-biographies/diaries-and-journal
 
 ## The island school
 
-The island had its own school for the children of keepers, stewards and soldiers. **Jean MacCallum** taught there, probably from about 1922 to 1930 (the sources say six or eight years), and wrote the island's first newspaper histories ([her biography](../16-biographies/jean-maccallum.md)). Up to a dozen pupils sometimes attended, in vacant hospital rooms, homes, or the blockhouse beside the lighthouse. In 1909 the school reopened under the teacher **Eliza Hargreaves**, "in a room in the assistant lightkeeper's house."[^keepers] **Forbes Elliott** also taught on the island.[^wiki]
+The island had its own school for the children of keepers, stewards and soldiers. **Jean MacCallum** taught there, about 1930 to 1933 on the best-dated evidence (other sources say six or eight years; see her page), and wrote the island's first newspaper histories ([her biography](../16-biographies/jean-maccallum.md)). Up to a dozen pupils sometimes attended, in vacant hospital rooms, homes, or the blockhouse beside the lighthouse. In 1909 the school reopened under the teacher **Eliza Hargreaves**, "in a room in the assistant lightkeeper's house."[^keepers] **Forbes Elliott** also taught on the island.[^wiki]
 
 **The schoolhouse was a fort.** MacCallum described the school in 1931 as "a sturdy little building, clapboarded without, and sheathed inside, but between these, are strong brick walls," with the old earthworks for a fence and "the remains of old cannon" for playground equipment. The brick had been so well mortared that when the porch was enlarged "it was found almost impossible to separate enough of the bricks." Below it she found a cellar divided into "three or four sections or rooms" and concluded that the school was "a brick building in disguise" over an older foundation (see [military defences](../05-military-defences/README.md#early-defences-17801900)). She also recorded a local tale: "long ago a little Harding girl found an old boot, the sole of which was lined with gold sovereigns!"[^mac1931]
 
-A 1923 photograph of the island school, shared with the UMass Boston "Mass. Memories Road Show," names the teacher as "Jean McCollum," taken here to be Jean MacCallum, and the pupils **Terrance and Charlie Cochrane**, **Margaret and Allen Hargrove**, **Margaret Kennedy** and **Vera Rutherford**. The photograph itself is not copied here (copyright restrictions).[^umass] The students in the photograph at the top of this chapter are from the Provincial Archives (P194-2213).
+A 1923 photograph of the island school, shared with the UMass Boston "Mass. Memories Road Show," names the teacher as "Jean McCollum" (possibly Jean MacCallum, though she was teaching at Sandy Point Road in 1926, so this is unresolved; see [her page](../16-biographies/jean-maccallum.md#teacher-on-the-island)), and the pupils **Terrance and Charlie Cochrane**, **Margaret and Allen Hargrove**, **Margaret Kennedy** and **Vera Rutherford**. The photograph itself is not copied here (copyright restrictions).[^umass] The students in the photograph at the top of this chapter are from the Provincial Archives (P194-2213).
 
 ## Everyday life
 
@@ -140,6 +141,7 @@ Islands with graves gather stories. These are recorded here as folklore, with wh
 - **Ghosts that frightened young soldiers on guard duty**, recalled by First World War veterans revisiting the island in 1953.[^outings]
 - **The lady in white**, seen by a sentry about 1920, according to a 1990 retelling.[^outings]
 - **The "Codfish Man."** In this story, Daniel Keymore (or Kaymore), a Navy Island fisherman, was lost off the island while drifting for gaspereau on 18 April 1889, and his body was never found. For five years afterwards his ghost left a codfish on his widow's doorstep. A West Side fisherman, not named in the paper, told it to the *Evening Times-Globe* in 1975, and it has been retold many times since.[^keymore]
+- **"When Ghosts Walked,"** the earliest ghost-story article found: [Jean MacCallum's](../16-biographies/jean-maccallum.md) piece in the *Times-Globe* of 21 July 1931, on the Black Dog, pirates and Irishmen. Only the headline and subjects have been read; the text is not yet transcribed.[^outings]
 - **The "talking fog horn"** of 1933, announced to speak "Partridge Island!" in fog. It never did ([chapter 2](../02-light-station-and-fog-alarm/README.md#diaphones-fire-and-silence)).[^outings]
 
 In 1984 the columnist Fred Hazel wrote that the island was haunted by "ghosts of history, ghosts of injustice, ghosts of despair," meaning the memory of the Irish graves.[^outings]
@@ -149,6 +151,7 @@ The full research on outings and folklore, decade by decade: **[Picnics, excursi
 ## Sources
 
 [^wright]: Harold E. Wright, quoted in "Partridge Island history not all doom and gloom," *Your Saint John*. https://yoursaintjohn.ca/partridge-island-history-not-all-doom-gloom/
+[^reid]: *Evening Times-Globe*, 11 July 1983, p. 2, report on the island reunion of about 125 former residents ([page image](https://www.newspapers.com/image/1114589293/)); *Times-Globe* and *Telegraph-Journal*, 25 August 1933 ("H. D. Reid, quarantine officer"). The two years given for his service (1928–50) are the reunion report's; no appointment record has been seen.
 [^mac1931]: Jean A. MacCallum, "Partridge Island Kiddies' School Is One-Time Fort," *Evening Times-Globe*, 25 November 1931, p. 5: <https://www.newspapers.com/image/1111473544/>. Quoted briefly; in copyright (status unverified).
 [^keepers]: [Keepers of the light](../02-light-station-and-fog-alarm/keepers.md), sections on families and other island families, citing *Telegraph-Journal* 16 Oct 1948, 13 Sep 1950; *Times-Globe* 11 Jul 1931; *Daily Telegraph* 22 Aug 1903; *St. John Standard* 13 Dec 1913; Find a Grave; Wright 1984.
 [^staff]: Working files: `people/quarantine-staff-doctors-and-chaplains.md`; PANB catalogue (`panb_items.csv`) for Dr Warwick, P107\1\13.

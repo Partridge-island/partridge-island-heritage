@@ -13,7 +13,7 @@
 <table>
 <tr>
 <td width="150" valign="top" align="center"><a href="jean-maccallum.md"><img src="images/p194-2213-thumb.jpg" width="130" alt="Jean A. MacCallum (Jean Sweet)"></a></td>
-<td valign="top"><a href="jean-maccallum.md"><b>Jean A. MacCallum (Jean Sweet)</b></a><br><sub>Island teacher, about 1922 to 1930; later writer and broadcaster</sub><br>Taught the island school in the old blockhouse, dug into its cellar, and wrote the island&#x27;s first newspaper histories: the light, the nurse, the fort under the school.</td>
+<td valign="top"><a href="jean-maccallum.md"><b>Jean A. MacCallum (Jean Sweet)</b></a><br><sub>Island teacher, about 1930 to 1933; later writer and journalist (died 1978)</sub><br>Taught the island school in the old blockhouse, dug into its cellar, and wrote the island&#x27;s first newspaper histories: the light, the nurse, the fort under the school.</td>
 </tr>
 <tr>
 <td width="150" valign="top" align="center"><a href="james-wilson.md"><img src="images/p225-5370-thumb.jpg" width="130" alt="James Woodburn Wilson"></a></td>

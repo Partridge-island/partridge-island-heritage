@@ -2,7 +2,7 @@
 
 This index names the other people in the sources: island residents and their families, teachers and pupils, branch pilots of the port, tradesmen and suppliers paid from the island accounts (1846–1854), visitors and picnickers, journalists, and people named in incidents aboard ships at the island.
 
-**137 entries.** Download or search the full table as a spreadsheet: [`others.csv`](https://github.com/Partridge-island/partridge-island-data/blob/main/data/names/others.csv) in the data repository.
+**142 entries.** Download or search the full table as a spreadsheet: [`others.csv`](https://github.com/Partridge-island/partridge-island-data/blob/main/data/names/others.csv) in the data repository.
 
 > [!NOTE]
 > **Sources and how reliable they are.**
@@ -82,12 +82,13 @@ This index names the other people in the sources: island residents and their fam
 | **Fenty** | Walter |  | present at the Celtic Cross dedication | 10 Oct 1927 |  |  | [Times-Globe 11 Oct 1927 p. 12 / Telegraph-Journal 11 Oct 1927 p. 14][s1] |
 | **Flood** | Harry W. |  | chairman of the Design and Erection Committee for the 1967 replica cross (secondary source) | 1967 |  |  | [Geocaching listing GC3MNCD][s13] |
 | **Foster** | A. L. |  | Board of Trade president; 1933 excursion to the island | 1933 |  |  | [Times-Globe 25 Aug 1933][s6] |
+| **Foulis** | Miss (daughter of Robert Foulis) |  | only child of Robert Foulis's second wife; lived quietly in Saint John in the 1930s and befriended Jean MacCallum; invited and honoured by the University of Glasgow about 1934–35 (MacCallum's memory, 1968; not checked) | 1930s; c. 1934–35 |  |  | [Times-Globe 12 Mar 1968 p. 5][s15] |
 
 ### G
 
 | Surname | Given names | Variants | Role / details | Date(s) | Ship | Age / origin | Source |
 |---|---|---|---|---|---|---|---|
-| **Gibbs** | George |  | married, with four children living on the island; lost in 1887 (see Drownings) | d. Jan 1887 |  |  | [Saint John Globe 20 Jan 1887][s15] |
+| **Gibbs** | George |  | married, with four children living on the island; lost in 1887 (see Drownings) | d. Jan 1887 |  |  | [Saint John Globe 20 Jan 1887][s16] |
 | **Gore Booth** | Sir Henry |  | Sligo landlord whose estates sent the *Yeoman* and other ships of emigrants in 1847 | 1847 | *Yeoman* |  | [Daily Telegraph 1875; 1894][s14] |
 
 ### H
@@ -98,10 +99,11 @@ This index names the other people in the sources: island residents and their fam
 | **Hargreaves** | Eliza |  | teacher; the school reopened in a room of the assistant keeper's house | 1909 |  |  | [1909 papers (batch-4 digest)][s5] |
 | **Hargrove** | Allen |  | pupil, in the "Partridge Island School 1923" photo; possibly of the family of Fred Hargrove, assistant caretaker (not confirmed) | 1923 |  |  | [UMass Boston, Mass. Memories Road Show, "Partridge Island School 1923" photo caption (Digital Commonwealth; photo not copied)][s12] |
 | **Hargrove** | Margaret |  | pupil, in the "Partridge Island School 1923" photo; possibly of the family of Fred Hargrove, assistant caretaker (not confirmed) | 1923 |  |  | [UMass Boston, Mass. Memories Road Show, "Partridge Island School 1923" photo caption (Digital Commonwealth; photo not copied)][s12] |
-| **Harrison** | Morton L. |  | musician; his mother nursed the sick on the island in 1847 (Times-Globe 13 Oct 1927, "Mother of M. L. Harrison One of the Band of 1847") | 13 Oct 1927 |  |  | [Times-Globe 13 Oct 1927 p. 20][s16] |
-| **Haslett** | William |  | Constable; recovered the body of James Richard Latimer | Jul 1958 |  |  | [Telegraph-Journal 22 Jul 1958][s15] |
+| **Harrison** | Morton L. |  | musician; his mother nursed the sick on the island in 1847 (Times-Globe 13 Oct 1927, "Mother of M. L. Harrison One of the Band of 1847") | 13 Oct 1927 |  |  | [Times-Globe 13 Oct 1927 p. 20][s17] |
+| **Haslett** | William |  | Constable; recovered the body of James Richard Latimer | Jul 1958 |  |  | [Telegraph-Journal 22 Jul 1958][s16] |
 | **Hatfield** | Daniel |  | Branch Pilot of the port of Saint John (listed with the Partridge Island keeper in the almanac) | 1838, 1839, 1841, 1842, 1843 |  |  | [NB almanacs 1838, 1839, 1841, 1842, 1843 (Canadiana)][s3] |
 | **Haughney** | John | Daughney (reading uncertain) | paid for the 1851 repairs to the emigrant buildings on the island | 1851 |  |  | [PANB RS555 B1c2b, F16226 frame 0151][s4] |
+| **Howard** | Edmund G. |  | dressed Jean MacCallum for her harbour-floor dive in a diver's suit | 22 Nov 1932 |  |  | [Telegraph-Journal 22 Nov 1932 p. 12 (headline and caption read)][s18] |
 | **Hume** | Robert | Robt. Hume (of Reed, Hume & McPherson) | shingling and repairs to the emigrant buildings on the island | 1851 |  |  | [PANB RS555 B1c2b, F16226 frame 0151][s4] |
 | **Hutton** | — |  | Hutton's crew won the rowing match around the island | 24 May 1861 |  |  | [Community Stories (Paris Crew)][s6] |
 
@@ -130,50 +132,52 @@ This index names the other people in the sources: island residents and their fam
 
 | Surname | Given names | Variants | Role / details | Date(s) | Ship | Age / origin | Source |
 |---|---|---|---|---|---|---|---|
+| **Lawson** | Jessie I. | Dr Jessie I. Lawson | co-author with Jean MacCallum of the school history "Our New Brunswick Story" | 1941 |  |  | [Obituary of Jean Sweet, Times-Globe 6 Mar 1978 p. 2][s19] |
 | **Leavitt** | John |  | Branch Pilot of the port of Saint John (listed with the Partridge Island keeper in the almanac) | 1838, 1839 |  |  | [NB almanacs 1838, 1839 (Canadiana)][s3] |
 | **Leavitt** | William |  | Branch Pilot of the port of Saint John (listed with the Partridge Island keeper in the almanac) | 1838 |  |  | [NB almanacs 1838 (Canadiana)][s3] |
-| **Leavitt** | William, junior |  | Branch Pilot of the port of Saint John (listed with the Partridge Island keeper in the almanac) | 1839, 1841, 1843 |  |  | [NB almanacs 1839, 1841, 1843 (Canadiana)][s17] |
+| **Leavitt** | William, junior |  | Branch Pilot of the port of Saint John (listed with the Partridge Island keeper in the almanac) | 1839, 1841, 1843 |  |  | [NB almanacs 1839, 1841, 1843 (Canadiana)][s20] |
 | **Lonergan** | Mary |  | sister of the deceased emigrant William Pine; claimed his money | 1847 | *Seraph* |  | [Irish Portal item 42][s9] |
 | **Lunny** | Daniel J. |  | of Randolph; his bottle thrown off Sand Point was found at the island | Apr–May 1916 |  |  | [Telegraph-Journal 4 May 1916][s7] |
 | **Lunt** | — | "Lunt & Pickup" (reading uncertain) | firm paid for the 1851 repairs to the emigrant buildings on the island | 1851 |  |  | [PANB RS555 B1c2b, F16226 frame 0151][s4] |
 | **Lynch** | Charlie |  | boy radio entertainer; his family lived on the island 4–5 years before moving to Carleton | c. 1929–1933 |  |  | [Times-Globe 25 Aug 1933][s7] |
-| **Lynch** | James |  | helped recover the body of James Richard Latimer | Jul 1958 |  |  | [Telegraph-Journal 22 Jul 1958][s15] |
+| **Lynch** | James |  | helped recover the body of James Richard Latimer | Jul 1958 |  |  | [Telegraph-Journal 22 Jul 1958][s16] |
 | **Lynch** | Johnny |  | boy radio entertainer; brother of Charlie | c. 1929–1933 |  |  | [Times-Globe 25 Aug 1933][s7] |
 
 ### M
 
 | Surname | Given names | Variants | Role / details | Date(s) | Ship | Age / origin | Source |
 |---|---|---|---|---|---|---|---|
-| **MacCallum** | Jean A. | later Jean Sweet; "Jean McCollum (teacher)" in the 1923 school photo caption | teacher on the island for eight years to 1930; wrote the 1931 history of the light station. The 1923 caption name is taken to be her (same post and years; spelling differs) | 1922–1930 |  |  | [Times-Globe 6 Apr and 11 Jul 1931; UMass Boston, "Partridge Island School 1923" (Digital Commonwealth)][s5] · **[biography](../16-biographies/jean-maccallum.md)** |
+| **MacCallum** | Jean A. | later Jean Sweet (Mrs Harry C. L. Sweet); "Jean McCollum (teacher)" in the 1923 school photo caption (identity uncertain); "MacCullam" on the Harbour Passage marker is a misspelling | teacher on the island, about 1930–33; wrote ten island articles for the Times-Globe in 1931 and four more as Jean Sweet, 1956–68; co-author of "Our New Brunswick Story" (1941); died 3 Mar 1978 aged 74 | c. 1903–1978; on the island c. 1930–33 |  |  | [Times-Globe 11 Jul 1931, 12 Mar 1968, 6 and 9 Mar 1978 (obituary); UMass Boston, "Partridge Island School 1923" (Digital Commonwealth)][s5] · **[biography](../16-biographies/jean-maccallum.md)** |
+| **MacIntosh** | William | Dr William MacIntosh; McIntosh | uncle of Jean MacCallum; New Brunswick Museum; known for museum work, history and natural history; trained her in research while she taught on the island | 1930s |  |  | [Times-Globe 12 Mar 1968 p. 5][s15] |
 | **Masters** | C. H. |  | sailed to the island with E. L. Brittain | 1902 |  |  | [Canadian Museum of History][s6] |
 | **McArthur** | Mrs George |  | wife of the cross's builder; present at the dedication | 10 Oct 1927 |  |  | [Times-Globe 11 Oct 1927 p. 12 / Telegraph-Journal 11 Oct 1927 p. 14][s1] |
 | **McCafferty** | B. P. |  | present at the Celtic Cross dedication | 10 Oct 1927 |  |  | [Times-Globe 11 Oct 1927 p. 12 / Telegraph-Journal 11 Oct 1927 p. 14][s1] |
 | **McDermott** | J. J. | Rev. | of St John the Baptist church; member of the Celtic Cross committee; speaker at the dedication | 10 Oct 1927 |  |  | [Times-Globe 11 Oct 1927 p. 12 / Telegraph-Journal 11 Oct 1927 p. 14][s1] |
-| **McDougall** | Donald | Daniel McDougall (1840 rescue) | Branch Pilot of the port of Saint John (listed with the Partridge Island keeper in the almanac) | 1841, 1842, 1843 |  |  | [NB almanacs 1841, 1842, 1843 (Canadiana)][s18] |
+| **McDougall** | Donald | Daniel McDougall (1840 rescue) | Branch Pilot of the port of Saint John (listed with the Partridge Island keeper in the almanac) | 1841, 1842, 1843 |  |  | [NB almanacs 1841, 1842, 1843 (Canadiana)][s21] |
 | **McGinnis** | Felix |  | paid for the 1851 repairs to the emigrant buildings on the island | 1851 |  |  | [PANB RS555 B1c2b, F16226 frame 0151][s4] |
-| **McGowan** | Ann |  | widow of James McGowan of Partridge Island; died at Torryburn | d. Jun 1879 |  | aged 66 | [DFJ, 24–30 Jun 1879][s19] |
+| **McGowan** | Ann |  | widow of James McGowan of Partridge Island; died at Torryburn | d. Jun 1879 |  | aged 66 | [DFJ, 24–30 Jun 1879][s22] |
 | **McGowan** | Bessie |  | daughter of steward Thomas H. McGowan; probably married Fred Hargrove (1902) | 1902 |  |  | [keeper research tables][s8] |
-| **McGowan** | James |  | "of Partridge Island" (husband of Ann McGowan) | before 1879 |  |  | [DFJ, 24 Jun 1879][s19] |
-| **McGowan** | Mary Jane |  | daughter of Thomas H. McGowan of Partridge Island; married John McPherson of Saint John | m. 9 Apr 1883 |  |  | [DFJ, 10 Apr 1883][s20] |
-| **McGowan** | Nellie |  | daughter of steward Thomas H. McGowan; her 1901–02 diary is the best everyday record of island life (published 1984) | 1901–1902 |  |  | [Wright, The Diary of Nellie McGowan (1984)][s21] · **[biography](../16-biographies/nellie-mcgowan.md)** |
+| **McGowan** | James |  | "of Partridge Island" (husband of Ann McGowan) | before 1879 |  |  | [DFJ, 24 Jun 1879][s22] |
+| **McGowan** | Mary Jane |  | daughter of Thomas H. McGowan of Partridge Island; married John McPherson of Saint John | m. 9 Apr 1883 |  |  | [DFJ, 10 Apr 1883][s23] |
+| **McGowan** | Nellie |  | daughter of steward Thomas H. McGowan; her 1901–02 diary is the best everyday record of island life (published 1984) | 1901–1902 |  |  | [Wright, The Diary of Nellie McGowan (1984)][s24] · **[biography](../16-biographies/nellie-mcgowan.md)** |
 | **McGowan** | Sam |  | son of steward Thomas H. McGowan; rowed to and from the island | 1902 |  |  | [Nellie McGowan's diary (retold)][s8] |
-| **McHugh** | Mrs Harry |  | eye-witness to the HDC 15 capsizing; mother-in-law of Signalman Jasper | Apr 1943 |  |  | [Times-Globe / Telegraph-Journal 15 Apr 1943][s15] |
+| **McHugh** | Mrs Harry |  | eye-witness to the HDC 15 capsizing; mother-in-law of Signalman Jasper | Apr 1943 |  |  | [Times-Globe / Telegraph-Journal 15 Apr 1943][s16] |
 | **McInerney** | F. J. |  | present at the Celtic Cross dedication | 10 Oct 1927 |  |  | [Times-Globe 11 Oct 1927 p. 12 / Telegraph-Journal 11 Oct 1927 p. 14][s1] |
 | **McKinney** | Daniel |  | member of the Celtic Cross committee; present at the dedication | 10 Oct 1927 |  |  | [Times-Globe 11 Oct 1927 p. 12 / Telegraph-Journal 11 Oct 1927 p. 14][s1] |
 | **McLardy** | Charlotte |  | administratrix of the estate of John McLardy; receipted the 1854 bread account (signed per A. McLardy) | Sep 1854 |  |  | [PANB RS555 B1c2b, F16226 frame 0161][s4] |
 | **McLardy** | John |  | baker; his estate was paid for bread supplied to the Commissioners of Partridge Island (he had died by Sept 1854) | 1854 |  |  | [PANB RS555 B1c2b, F16226 frames 0161–0162, 0167][s4] |
 | **McNaughton** | James |  | paid for the 1851 repairs to the emigrant buildings on the island | 1851 |  |  | [PANB RS555 B1c2b, F16226 frame 0151][s4] |
-| **McNutt** | George |  | convicted of the 1875 murder of John Yealch below the island | 1875 | *King Coelric* |  | [DFJ 21 Dec 1886][s22] |
+| **McNutt** | George |  | convicted of the 1875 murder of John Yealch below the island | 1875 | *King Coelric* |  | [DFJ 21 Dec 1886][s25] |
 | **McPherson** | John | of Reed, Hume & McPherson | shingling and repairs to the emigrant buildings on the island | 1851 |  |  | [PANB RS555 B1c2b, F16226 frame 0151][s4] |
 | **McSweeney** | John | John Sweeney; Sweeny | supplied provisions for the Pons Aelii passengers on Partridge Island on Dr G. J. Harding's requisitions | Jul–Sep 1846 | *Pons Aelii* |  | [PANB RS555 B1c2b, F16226 frames 0121–0128][s4] |
 | **Milliken** | James |  | lumber for repairs to the emigrant buildings on the island (reading uncertain) | 1851 |  |  | [PANB RS555 B1c2b, F16226 frame 0151][s4] |
 | **Mills** | Alexander |  | Branch Pilot of the port of Saint John (listed with the Partridge Island keeper in the almanac) | 1838, 1839, 1841, 1842, 1843 |  |  | [NB almanacs 1838, 1839, 1841, 1842, 1843 (Canadiana)][s3] |
 | **Mills** | John |  | Branch Pilot of the port of Saint John (listed with the Partridge Island keeper in the almanac) | 1838, 1839, 1841, 1842, 1843 |  |  | [NB almanacs 1838, 1839, 1841, 1842, 1843 (Canadiana)][s3] |
-| **Mitchell** | George |  | Constable; recovered the body of James Richard Latimer | Jul 1958 |  |  | [Telegraph-Journal 22 Jul 1958][s15] |
+| **Mitchell** | George |  | Constable; recovered the body of James Richard Latimer | Jul 1958 |  |  | [Telegraph-Journal 22 Jul 1958][s16] |
 | **Mooney** | Michael F. |  | said to have built a small wooden memorial cross on the island in the 1890s (secondary source, not yet checked) | 1890s |  |  | [Geocaching listing GC3MNCD, repeating a Heritage Resources history][s13] |
-| **Moore** | John W. |  | first mate of the British ship *Anna Lois*, assaulted outside the island | Jun 1867 | *Anna Lois* |  | [DFJ 29 Aug 1867][s23] |
+| **Moore** | John W. |  | first mate of the British ship *Anna Lois*, assaulted outside the island | Jun 1867 | *Anna Lois* |  | [DFJ 29 Aug 1867][s26] |
 | **Mulcahy** | A. J. | Capt. | present at the Celtic Cross dedication | 10 Oct 1927 |  |  | [Times-Globe 11 Oct 1927 p. 12 / Telegraph-Journal 11 Oct 1927 p. 14][s1] |
-| **Mulholland** | James |  | second mate of the *Lillie Soullard*; shot James Lambourn near the island | 1880 | *Lillie Soullard* |  | [DFJ 30 Jun 1880][s24] |
+| **Mulholland** | James |  | second mate of the *Lillie Soullard*; shot James Lambourn near the island | 1880 | *Lillie Soullard* |  | [DFJ 30 Jun 1880][s27] |
 | **Mullan** | Irene | Mrs. | teacher on the island in the 1930s | 1930s |  |  | [Telegraph-Journal 1984][s5] |
 | **Murphy** | Arthur H. |  | read his poem about the island on the 1933 excursion | 1933 |  |  | [Times-Globe 25 Aug 1933][s6] |
 | **Murray** | Edward |  | Branch Pilot of the port of Saint John (listed with the Partridge Island keeper in the almanac) | 1838, 1839, 1841, 1842, 1843 |  |  | [NB almanacs 1838, 1839, 1841, 1842, 1843 (Canadiana)][s3] |
@@ -191,7 +195,7 @@ This index names the other people in the sources: island residents and their fam
 | Surname | Given names | Variants | Role / details | Date(s) | Ship | Age / origin | Source |
 |---|---|---|---|---|---|---|---|
 | **Pelly** | Cornelius |  | shopkeeper, Galway; to receive the chest of the deceased emigrant John Kennedy | 1847 | *Bloomfield* |  | [Irish Portal item 42][s9] |
-| **Pert** | Norman R. |  | named in the 1950 photo caption of the wrecked keeper's cruiser | 1950 |  |  | [Telegraph-Journal 13 Sep 1950][s25] |
+| **Pert** | Norman R. |  | named in the 1950 photo caption of the wrecked keeper's cruiser | 1950 |  |  | [Telegraph-Journal 13 Sep 1950][s28] |
 | **Powers** | Mark N. |  | supplied coffins for the island, 1854 (voucher 2, £2.18.3; the voucher itself is not among the scans) | 1854 |  |  | [PANB RS555 B1c2b, F16226 frame 0167][s4] |
 | **Price** | James |  | lumber for repairs to the emigrant buildings on the island (reading uncertain) | 1851 |  |  | [PANB RS555 B1c2b, F16226 frame 0151][s4] |
 
@@ -216,23 +220,24 @@ This index names the other people in the sources: island residents and their fam
 | **Sclanders** | Ian |  | journalist, author of the 1948 island feature | 1948 |  |  | [Telegraph-Journal 16 Oct 1948][s7] |
 | **Scott** | John |  | Branch Pilot of the port of Saint John (listed with the Partridge Island keeper in the almanac) | 1838, 1839, 1841, 1842, 1843 |  |  | [NB almanacs 1838, 1839, 1841, 1842, 1843 (Canadiana)][s3] |
 | **Seely** | John |  | Branch Pilot of the port of Saint John (listed with the Partridge Island keeper in the almanac) | 1838, 1839, 1841 |  |  | [NB almanacs 1838, 1839, 1841 (Canadiana)][s3] |
-| **Seely** | John W. |  | Branch Pilot of the port of Saint John (listed with the Partridge Island keeper in the almanac) | 1842, 1843 |  |  | [NB almanacs 1842, 1843 (Canadiana)][s26] |
+| **Seely** | John W. |  | Branch Pilot of the port of Saint John (listed with the Partridge Island keeper in the almanac) | 1842, 1843 |  |  | [NB almanacs 1842, 1843 (Canadiana)][s29] |
 | **Seely** | William |  | Branch Pilot of the port of Saint John (listed with the Partridge Island keeper in the almanac) | 1838, 1839, 1841, 1842, 1843 |  |  | [NB almanacs 1838, 1839, 1841, 1842, 1843 (Canadiana)][s3] |
 | **Segee** | James |  | Capt.; took the steamboat *General Smyth* "out around Partridge Island" on her trial run | 10 May 1816 | *General Smyth* |  | [Saltscapes, "Full Steam Ahead"][s6] |
 | **Smithson** | Bartholomew |  | paid for the 1851 repairs to the emigrant buildings on the island (reading uncertain) | 1851 |  |  | [PANB RS555 B1c2b, F16226 frame 0151][s4] |
 | **Spears** | John |  | Branch Pilot of the port of Saint John (listed with the Partridge Island keeper in the almanac) | 1838, 1839, 1841, 1842, 1843 |  |  | [NB almanacs 1838, 1839, 1841, 1842, 1843 (Canadiana)][s3] |
 | **Spears** | William |  | Branch Pilot of the port of Saint John (listed with the Partridge Island keeper in the almanac) | 1838, 1839, 1841, 1842, 1843 |  |  | [NB almanacs 1838, 1839, 1841, 1842, 1843 (Canadiana)][s3] |
-| **Sproul** | John |  | pilot; boarded the bark *Avon* to take her as far as the island | 1887 | *Avon* |  | [DFJ 9 Dec 1887][s27] |
+| **Sproul** | John |  | pilot; boarded the bark *Avon* to take her as far as the island | 1887 | *Avon* |  | [DFJ 9 Dec 1887][s30] |
 | **Sterritt** | Elizabeth A. |  | Boston nurse and lighthouse lecturer | 1924 |  |  | [Telegraph-Journal 15 Nov 1924][s8] |
 | **Stevens** | Charles | Chas. | boy of Portland, caught in a rope while a barge was being moored at the York L.O.L. picnic (survived) | 26 Aug 1885 |  |  | [Part D picnics research][s6] |
 | **Stewart** | Keith |  | proposed island teacher | 1948 |  |  | [1948 papers (batch-4 digest)][s5] |
+| **Sweet** | Harry C. L. | H. C. L. Sweet | husband of Jean A. MacCallum (married July 1933); died before her | 1933–before 1978 |  |  | [Times-Globe 4 Jul 1933 p. 6; obituary 6 Mar 1978 p. 2][s19] |
 
 ### T
 
 | Surname | Given names | Variants | Role / details | Date(s) | Ship | Age / origin | Source |
 |---|---|---|---|---|---|---|---|
 | **Thomas** | George |  | Branch Pilot of the port of Saint John (listed with the Partridge Island keeper in the almanac) | 1838, 1839, 1841, 1842, 1843 |  |  | [NB almanacs 1838, 1839, 1841, 1842, 1843 (Canadiana)][s3] |
-| **Thomas** | James P. |  | Branch Pilot of the port of Saint John (listed with the Partridge Island keeper in the almanac) | 1841, 1842, 1843 |  |  | [NB almanacs 1841, 1842, 1843 (Canadiana)][s18] |
+| **Thomas** | James P. |  | Branch Pilot of the port of Saint John (listed with the Partridge Island keeper in the almanac) | 1841, 1842, 1843 |  |  | [NB almanacs 1841, 1842, 1843 (Canadiana)][s21] |
 | **Thomas** | Price |  | Branch Pilot of the port of Saint John (listed with the Partridge Island keeper in the almanac) | 1838, 1839 |  |  | [NB almanacs 1838, 1839 (Canadiana)][s3] |
 
 ### V
@@ -248,7 +253,7 @@ This index names the other people in the sources: island residents and their fam
 |---|---|---|---|---|---|---|---|
 | **Warnock** | William | His Excellency | Ambassador of Ireland; dedicated the half-scale replica cross at St Patrick's Square, Saint John, on 5 Nov 1967 (secondary source) | 5 Nov 1967 |  |  | [Geocaching listing GC3MNCD][s13] |
 | **White** | Edith | Miss | present at the Celtic Cross dedication | 10 Oct 1927 |  |  | [Times-Globe 11 Oct 1927 p. 12 / Telegraph-Journal 11 Oct 1927 p. 14][s1] |
-| **White** | Ellen |  | deceased emigrant; her effects (chest of apparel, silver watch and chain, wallet, gold ring, £2 0s 9d) were held by the Province. The letter does not say where she died or connect her with the island | Jan 1855 |  |  | [PANB RS555 A, F16224 frames 0282–0283][s28] |
+| **White** | Ellen |  | deceased emigrant; her effects (chest of apparel, silver watch and chain, wallet, gold ring, £2 0s 9d) were held by the Province. The letter does not say where she died or connect her with the island | Jan 1855 |  |  | [PANB RS555 A, F16224 frames 0282–0283][s31] |
 | **White** | W. W. | Dr; Mayor of Saint John | speaker at the Celtic Cross dedication; owned a portrait of Dr Collins | 10 Oct 1927 |  |  | [Times-Globe 11 Oct 1927 p. 12 / Telegraph-Journal 11 Oct 1927 p. 14][s1] |
 | **Woodley** | John |  | Branch Pilot of the port of Saint John (listed with the Partridge Island keeper in the almanac) | 1838, 1839, 1841, 1842 |  |  | [NB almanacs 1838, 1839, 1841, 1842 (Canadiana)][s3] |
 | **Woodrow** | Ross |  | present at the Celtic Cross dedication | 10 Oct 1927 |  |  | [Times-Globe 11 Oct 1927 p. 12 / Telegraph-Journal 11 Oct 1927 p. 14][s1] |
@@ -269,20 +274,23 @@ This index names the other people in the sources: island residents and their fam
 [s12]: https://www.digitalcommonwealth.org/search/commonwealth-oai:v118tw59b
 [s13]: https://www.geocaching.com/geocache/GC3MNCD
 [s14]: ../03-quarantine-station-and-1847/README.md
-[s15]: ../08-drownings/README.md
-[s16]: https://www.newspapers.com/image/1111917840/
-[s17]: https://www.canadiana.ca/view/oocihm.38423/27
-[s18]: https://www.canadiana.ca/view/oocihm.39607/35
-[s19]: https://archives2.gnb.ca/Search/NewspaperVitalStats/Details.aspx?culture=en-CA&guid=731f3341-816a-47b9-9a2a-061193087088
-[s20]: https://archives2.gnb.ca/Search/NewspaperVitalStats/Details.aspx?culture=en-CA&guid=8f0c4f0c-f068-4b9d-aeb5-baad4f4fddbc
-[s21]: ../07-people-and-island-life/README.md#keepers-and-their-families
-[s22]: https://archives2.gnb.ca/Search/NewspaperVitalStats/Details.aspx?culture=en-CA&guid=de88c407-81a6-4dee-8d8f-555fe8e9f51f
-[s23]: https://archives2.gnb.ca/Search/NewspaperVitalStats/Details.aspx?culture=en-CA&guid=d523d839-ee84-4bb5-a83c-34332e0849e1
-[s24]: https://archives2.gnb.ca/Search/NewspaperVitalStats/Details.aspx?culture=en-CA&guid=98372ac4-538e-400b-b6c9-c149c8665b18
-[s25]: ../09-wrecks-and-rescues/README.md
-[s26]: https://www.canadiana.ca/view/oocihm.38425/29
-[s27]: https://archives2.gnb.ca/Search/NewspaperVitalStats/Details.aspx?culture=en-CA&guid=433bd013-2964-411b-9a6c-d58b6be4d9f5
-[s28]: ../03-quarantine-station-and-1847/rs555-records.md
+[s15]: https://www.newspapers.com/image/1113651403/
+[s16]: ../08-drownings/README.md
+[s17]: https://www.newspapers.com/image/1111917840/
+[s18]: https://www.newspapers.com/image/1109961332/
+[s19]: https://www.newspapers.com/image/1114702930/
+[s20]: https://www.canadiana.ca/view/oocihm.38423/27
+[s21]: https://www.canadiana.ca/view/oocihm.39607/35
+[s22]: https://archives2.gnb.ca/Search/NewspaperVitalStats/Details.aspx?culture=en-CA&guid=731f3341-816a-47b9-9a2a-061193087088
+[s23]: https://archives2.gnb.ca/Search/NewspaperVitalStats/Details.aspx?culture=en-CA&guid=8f0c4f0c-f068-4b9d-aeb5-baad4f4fddbc
+[s24]: ../07-people-and-island-life/README.md#keepers-and-their-families
+[s25]: https://archives2.gnb.ca/Search/NewspaperVitalStats/Details.aspx?culture=en-CA&guid=de88c407-81a6-4dee-8d8f-555fe8e9f51f
+[s26]: https://archives2.gnb.ca/Search/NewspaperVitalStats/Details.aspx?culture=en-CA&guid=d523d839-ee84-4bb5-a83c-34332e0849e1
+[s27]: https://archives2.gnb.ca/Search/NewspaperVitalStats/Details.aspx?culture=en-CA&guid=98372ac4-538e-400b-b6c9-c149c8665b18
+[s28]: ../09-wrecks-and-rescues/README.md
+[s29]: https://www.canadiana.ca/view/oocihm.38425/29
+[s30]: https://archives2.gnb.ca/Search/NewspaperVitalStats/Details.aspx?culture=en-CA&guid=433bd013-2964-411b-9a6c-d58b6be4d9f5
+[s31]: ../03-quarantine-station-and-1847/rs555-records.md
 
 
 ---
