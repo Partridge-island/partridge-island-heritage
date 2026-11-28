@@ -13,23 +13,25 @@
 ```mermaid
 timeline
     title Partridge Island at a glance
-    section Light & signals, 1785-1850
+    section Before the famine, 1776-1845
+        1776 : J. F. W. Des Barres's view "The Entrance of the River St. John" names ...
         1785 : Saint John harbour quarantine use of Partridge Island begins
         1788 : NB Lighthouse Act provides for a light on Partridge Island
         1791 : First light lit, Samuel Duffy keeper
         1810 : Samuel Duffy leaves the light, Lewis Huestis takes over, about 1809-10
         1828 : Keeper Lewis Huestis dies on the island after 19 years as "Superintend...
         1830 : James Reed named keeper of the light in the Saint John Almanack for 18...
-        1835 : Keeper James Reed dies after a fall from a cliff on the island, Alexan... : Alexander Reed succeeds his father James Reed as keeper
+        1835 : Keeper James Reed dies after a fall from a cliff on the island, Alexan... : Alexander Reed succeeds his father James Reed as keeper : Mary G. Hall's lithograph "Partridge Island, and the harbour of St. Jo...
     section Famine & quarantine, 1846-1900
         1846 : Pons Aelii passengers from Berehaven landed on the island, washing the... : Return of deaths at the island hospital - eight emigrants died 19 May-...
-        1847 : Quarantine list of 31 May 1847, Irish famine migration peaks : New building for the sick handed over by the carpenters and filled at ... : "Upwards of five hundred" on the island, nearly all sick, emigrants bu... : Perley's weekly return - 223 sick, 375 under observation, 26 deaths 13... : Health Officer reports 800 emigrants on the island, about 600 sick, 46... : Thomas O'Keleher, "Plan of Partridge Island", marks the graveyard and ... : Royal Engineers have charge of the island and plan barracks and fortif... : Dr James P. Collins dies of typhus on the island, in the keeper's hous...
+        1847 : Quarantine list of 31 May 1847, Irish famine migration peaks : New building for the sick handed over by the carpenters and filled at ... : "Upwards of five hundred" on the island, nearly all sick, emigrants bu... : Dr James P. Collins dies of typhus on the island, in the keeper's hous... : Perley's weekly return - 223 sick, 375 under observation, 26 deaths 13... : Dr G. J. Harding falls ill with fever about the first week of August, ... : Health Officer reports 800 emigrants on the island, about 600 sick, 46... : Thomas O'Keleher, "Plan of Partridge Island", marks the graveyard and ... : Courier reports the quarantine establishment "broken up this week" - e... : Royal Engineers have charge of the island and plan barracks and fortif...
         1848 : City Emigrant Hospital register opens - 470 patients to 1 Jan 1849 : John Cunningham drawings for the fever hospital, superintendent's hous...
         1853 : Thos. McAvity, Superintendent of Partridge Island and the Quarantine S...
         1854 : Cholera ship Blanche from Liverpool - emigrants landed on the island
         1859 : Fog bell kept by James W. Wilson
         1860 : First steam fog alarm, James W. Wilson engineer
         1875 : Daily Telegraph retrospective on the island
+        1898 : Edwin Lester Brittain photographs the island, the fog horn and the har...
     section Twentieth century, 1900-1947
         1913 : New diaphone fog signal described by keeper J. B. Day
         1918 : Hazel Day raises the signal flags announcing the Armistice
@@ -60,6 +62,7 @@ Confidence: ✅ documented in a contemporary source · 📋 from a compiled list
 
 | Date | Event | Theme | Confidence | Sources |
 |---|---|---|---|---|
+| **1776-11-14** | J. F. W. Des Barres's view "The Entrance of the River St. John" (Atlantic Neptune) names Partridge Island in its key | history | ✅ documented | <sub>LOC LC-USZ62-46031</sub> |
 | **1785** | Saint John harbour quarantine use of Partridge Island begins (traditional date; verify) | quarantine | ❔ to verify | <sub>Plan/website outline; PIRP</sub> |
 | **1788** | NB Lighthouse Act (28 Geo. III c.4) provides for a light on Partridge Island | light-station | ✅ documented | <sub>BNALD-NB-1788-c4</sub> |
 | **1791** | First light lit; Samuel Duffy keeper | light-station | 📋 compiled | <sub>LHF-1377</sub> |
@@ -68,16 +71,19 @@ Confidence: ✅ documented in a contemporary source · 📋 from a compiled list
 | **1830** | James Reed named keeper of the light in the Saint John Almanack for 1831 | light-station | ✅ documented | <sub>Canadiana oocihm.8_02229_1</sub> |
 | **1835-09-20** | Keeper James Reed dies after a fall from a cliff on the island; Alexander Reed probably succeeds him | light-station | ✅ documented | <sub>DFJ NBRG 1835-09-30</sub> |
 | **1835** | Alexander Reed succeeds his father James Reed as keeper (named in the NB Almanack for 1836) | light-station | ✅ documented | <sub>NB Almanack 1835, 1836 (Canadiana oocihm.38419, 38420)</sub> |
+| **1835** | Mary G. Hall's lithograph "Partridge Island, and the harbour of St. John, N.B." (Pendleton's Lithography, Boston) | history | ✅ documented | <sub>LAC C-008744</sub> |
 | **1846-06-03** | Pons Aelii passengers from Berehaven landed on the island; washing them empties the wells (Harding) | quarantine | ✅ documented | <sub>PANB-RS555-B1c2a f.0027, 0033</sub> |
 | **1846-06-24** | Return of deaths at the island hospital: eight emigrants died 19 May-16 June 1846 (G. J. Harding) | quarantine | ✅ documented | <sub>PANB-RS555-B1c2c</sub> |
 | **1847-05-31** | Quarantine list of 31 May 1847; Irish famine migration peaks | 1847 | ✅ documented | <sub>PANB-IrishPortal</sub> |
 | **1847-06-08** | New building for the sick handed over by the carpenters and filled at once; 50 sick still in tents | 1847 | ✅ documented | <sub>PANB-RS555-B1c2a f.0049</sub> |
 | **1847-06-26** | "Upwards of five hundred" on the island, nearly all sick; emigrants burn Mr Reed's fences for fuel | 1847 | ✅ documented | <sub>PANB-RS555-B1c2a f.0053</sub> |
+| **1847-07-02** | Dr James P. Collins dies of typhus on the island, in the keeper's house | 1847 | ✅ documented | <sub>PANB-IrishPortal; LHF-1377; DCB vol. 7 (Collins, James Patrick)</sub> |
 | **1847-07-22** | Perley's weekly return: 223 sick, 375 under observation, 26 deaths 13-20 July; Ward Chipman arrives with 482 | 1847 | ✅ documented | <sub>PANB-RS555-B1c2a f.0061</sub> |
+| **1847-08** | Dr G. J. Harding falls ill with fever about the first week of August; Dr W. S. Harding does the Health Officer's work for the next three months | 1847 | ✅ documented | <sub>PANB-RS555-B1c2b f.0132-0134</sub> |
 | **1847-08-26** | Health Officer reports 800 emigrants on the island, about 600 sick, 46 deaths in the past week | 1847 | ✅ documented | <sub>PANB-RS555-B1c2a f.0067</sub> |
 | **1847-10-06** | Thomas O'Keleher, "Plan of Partridge Island" (Crown Land Office); marks the graveyard and 1847 pits 1 and 2 | cemetery | ✅ documented | <sub>NBM original; PANB-P110-257</sub> |
+| **1847-11-06** | Courier reports the quarantine establishment "broken up this week": emigrants moved to the Alms House Hospital; a very few too ill to move stay with the steward McGowan and his wife | 1847 | ✅ documented | <sub>PANB-IrishPortal newspaper item 735 (NB Courier 1847-11-06)</sub> |
 | **1847-12-17** | Royal Engineers have charge of the island and plan barracks and fortifications; emigrant buildings to be sited clear of them | buildings | ✅ documented | <sub>PANB-RS555-B1c2a f.0071</sub> |
-| **1847** | Dr James P. Collins dies of typhus on the island, in the keeper's house | 1847 | ✅ documented | <sub>PANB-IrishPortal; LHF-1377</sub> |
 | **1848-04-30** | City Emigrant Hospital register (Saint John, not the island) opens: 470 patients to 1 Jan 1849 | 1847 | ✅ documented | <sub>PANB-RS555-B1c3 f.0174-0207; data/hospital/emigrant_hospital_1848.csv</sub> |
 | **1848** | John Cunningham drawings for the fever hospital, superintendent's house, office and store | buildings | ✅ documented | <sub>NBM Cunningham drawings 1848</sub> |
 | **1853-10-07** | Thos. McAvity, Superintendent of Partridge Island and the Quarantine Station, reports gale damage to the two emigrant buildings at the north-west point | buildings | ✅ documented | <sub>PANB-RS555-B1c2a f.0094</sub> |
@@ -85,6 +91,7 @@ Confidence: ✅ documented in a contemporary source · 📋 from a compiled list
 | **1859** | Fog bell kept by James W. Wilson | fog-alarm | ✅ documented | <sub>TG-1931-07-11</sub> |
 | **1860-04-01** | First steam fog alarm; James W. Wilson engineer | fog-alarm | ✅ documented | <sub>TG-1931-07-11; LHF-1377</sub> |
 | **1875-11-03** | Daily Telegraph retrospective on the island (graves "at the western end") | history | ✅ documented | <sub>TJ-1875-11-03-p1</sub> |
+| **1898-08-19** | Edwin Lester Brittain photographs the island, the fog horn and the harbour from Partridge Island | history | ✅ documented | <sub>CMH PR2004-001.42.3-177, .42.4-178, .42.5-179, .43.1-180, .42.2-176</sub> |
 | **1913** | New diaphone fog signal described by keeper J. B. Day | fog-alarm | ✅ documented | <sub>SJS-1913-12-13</sub> |
 | **1918-11-11** | Hazel Day raises the signal flags announcing the Armistice | light-station | ✅ documented | <sub>PIRP Day Collection</sub> |
 | **1927-10-10** | Celtic Cross unveiled by Lt.-Gov. Todd (built by George McArthur) | cemetery | ✅ documented | <sub>TG-1927-10-07; TG-1927-10-11</sub> |
