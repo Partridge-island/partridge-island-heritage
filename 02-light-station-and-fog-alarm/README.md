@@ -66,7 +66,7 @@ The story of the steam fog alarm is more tangled than the plaque suggests.[^fog]
 3. It went into regular service the next spring, with **James Wilson** as its first engineer from **1 April 1860**.
 4. In 1864 a committee of the New Brunswick House of Assembly found that **Robert Foulis**, a Saint John civil engineer, was "the true inventor" of the steam fog alarm. Foulis received recognition but no money, and died poor in 1866.
 
-**Foulis's daughter.** The teacher and writer [Jean MacCallum](../16-biographies/jean-maccallum.md) recalled in 1968 that while researching Foulis she found his "frail old daughter" living quietly in Saint John in the 1930s, the only child of his second wife, and that the two became friends. Around **1934 or 1935** the University of Glasgow invited her, and paid her expenses, to an event marking the founding of its College of Fine Arts, which had been founded by her great-grandfather; she received honours there, in "complete contrast to her life in Saint John, where 'nobody knew who she was.'" This is MacCallum's memory, written 33 years later; the Glasgow event and the daughter's name have not been checked.[^foulisd] MacCallum also wrote about the fog alarm in 1931 ("Our Friend, The Fog-horn," 16 June) and 1956 ("Steam Fog Alarm Local Invention," 14 December); the original horn, she was told, was scrapped on a city wharf before she began her search.
+**Foulis's daughter.** MacCallum's 1931 article names her: **Miss Jean Foulis**, the only remaining daughter of Foulis's second wife (a Miss McNeill of an old Saint John family), who "spends the winters in Saint John" and painted "lovely landscapes and glimpses of the sea, which adorn many Saint John homes." In 1968 MacCallum recalled that she found Miss Foulis, "frail" and little known, in the 1930s and that the two became friends. Around **1934 or 1935** the University of Glasgow invited her, and paid her expenses, to an event marking the founding of its College of Fine Arts, which her great-grandfather had founded; she received honours there, in "complete contrast to her life in Saint John, where 'nobody knew who she was.'" The Glasgow event is from MacCallum's memory 33 years later and has not been checked. Miss Foulis died shortly before 31 May 1949 (see the [research report](fog-alarm-history.md)).[^foulisd]
 
 <table>
 <tr>
@@ -85,6 +85,18 @@ The Historic Sites and Monuments Board of Canada plaque, designated in 1925, cal
 
 > [!NOTE]
 > **"First in the world" is disputed.** A ship's steam whistle was used as a fog signal at Beavertail, Rhode Island, in 1857. It is fair to say Partridge Island had the first steam fog alarm in British North America, and the first in regular coded service. Whether it was the first anywhere depends on how a "fog alarm" is defined.[^fog]
+
+### Fog alarm before and after 1859 (Jean MacCallum, 1931)
+
+Her article "Our Friend, The Fog-horn" (16 June 1931) gives the fog signal's history in a few lines. Short quotations; the article is cited, not reproduced.[^fog31]
+
+- **The minute-gun, 1801.** The fog alarm "in use on the Island in 1801, and probably for many years after" was a minute-gun.
+- **The great bell, 1831.** A bell of "one thousand pounds" "arrived on September 8, 1831." It was mounted "on a high steel tower, to the west of the present Quarantine Hospital site," worked "by some mechanical device," and sounded through "the fogs of 28 years" until the Foulis alarm silenced it. "The fall of the tower was one witness to the fury of the Saxby Gale" (1869). Hers is the earliest source found for the exact day and the steel tower.
+- **Foulis's career.** She lists him as surgeon, chemist, portrait-painter, civil engineer, lecturer, foundryman and inventor, and gives his Mechanics' Institute work, the county surveyorship of 1822, a night school of 1838 and a gas apparatus of 1852. For the fog alarm, "for five years he urged the government to give it a trial on Partridge Island," and when it was placed there in 1859 "by another man it took five more years to persuade them to recognize his claim."
+- **The Miles painting.** "Probably the only existing picture of the original building is a painting by Miles, which hangs in the home of Walter Allison, at Rothesay."
+- **The Customs tablet.** "In recent years a tablet has been placed on the Customs building, Prince William street, honoring Robert Foulis as inventor of the fog-horn" (the tablet was unveiled 28 August 1928, according to a 1949 report).
+- **The 1931 diesels.** "This year the old boilers have been replaced by modern diesel engines, and the building remodelled, but the tone has been changed very little, and the timing not at all." This does not fit the usual date of the diesel diaphone, 1954; see the research report.
+- **Recognising the signal.** The master of a ship knows it is Partridge Island and not another station "by the length of the blasts, and the number of seconds between them."
 
 ## Diaphones, fire and silence
 
@@ -173,6 +185,7 @@ A petition to protect the tower under the Heritage Lighthouse Protection Act did
 [^records]: Canadian Coast Guard List of Lights; *Canada Gazette*, 22 Aug 2015. See [site records](../06-buildings-and-foundations/site-records-and-plans.md), Key finding 5-6.
 [^psae]: "Ralph Allen Eldridge," 2024 Public Service Award of Excellence, Government of Canada, https://www.canada.ca/en/government/publicservice/workforce/awards-recognition-special-events/public-service-award-excellence/public-service-award-excellence-2024.html. Green's Point and Machias Seal Island keeper lists: https://www.lighthousefriends.com/light.asp?ID=1024 and https://www.lighthousefriends.com/light.asp?ID=1371.
 [^cbc17]: "Get a tour of Saint John's abandoned, historic Partridge Island," CBC News, 28 July 2017, https://www.cbc.ca/news/canada/new-brunswick/get-a-tour-of-saint-john-s-abandoned-historic-partridge-island-1.4223873.
+[^fog31]: Jean A. MacCallum, "Our Friend, The Fog-horn," *Evening Times-Globe*, 16 June 1931, p. 6: <https://www.newspapers.com/image/1112205427/>. [Transcript](https://github.com/Partridge-island/partridge-island-research/blob/main/sources/newspaper-transcripts/1931/1931-06-16_timesglobe_p6.md) in the research repository; copyright unverified.
 [^foulisd]: Jean Sweet, "In My Opinion: Partridge Island's real history isn't military," *Evening Times-Globe*, 12 March 1968, p. 5: <https://www.newspapers.com/image/1113651403/>. The 1931 and 1956 articles are listed on her [biography page](../16-biographies/jean-maccallum.md#everything-she-wrote-about-the-island).
 
 

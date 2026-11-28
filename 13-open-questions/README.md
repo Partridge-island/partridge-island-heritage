@@ -432,7 +432,8 @@ The question is about the street name only. A 1923 photograph titled "Larry MacL
 
 | Question | Status | Chapter |
 |---|---|---|
-| When did quarantine use of the island actually begin: 1785, 1816 or another year? When did it end? | open | [3](../03-quarantine-station-and-1847/README.md) |
+| When did quarantine use of the island actually begin: 1785, 1816, 1830 or 1832 (MacCallum, 1931)? When did it end? | open | [3](../03-quarantine-station-and-1847/README.md#1931-account-by-jean-maccallum) |
+| Where is the 1847 trench for the 40 bodies from the "dead house," which MacCallum (1931) puts "just west of the hospital," and where exactly did the 1847 main hospital stand ("near the present whistle house")? | open: needs the 1847 plans, a ground survey or the cemetery records | [3](../03-quarantine-station-and-1847/README.md#1931-account-by-jean-maccallum) |
 | Which figure for the 1847 dead is best supported, and can a list of names be assembled? | partly: 1846 return and 1847 Emigrant Hospital totals found | [3](../03-quarantine-station-and-1847/README.md#how-many-died), [4](../04-cemeteries-and-memorials/README.md#how-many-are-buried) |
 | Was the Celtic Cross dedicated on 2 or 10 October 1927? | ✅ answered: Monday 10 Oct (all the 1927 newspapers; no newspaper gives 2 Oct) | [4](../04-cemeteries-and-memorials/dedication-1927.md) |
 | What are the correct spelling, meaning and Nation of the island's Indigenous name? (Consult Wolastoqey knowledge-keepers.) | open | [1](../01-the-island/README.md#its-names) |

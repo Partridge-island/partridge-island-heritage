@@ -6,7 +6,7 @@
 
 **Partridge Island is a rocky island of about 25 hectares at the mouth of Saint John Harbour.** Its position, right where ships enter the harbour from the Bay of Fundy, shaped its whole history. It held a light, a signal station, a quarantine station and a fortress, often all at once.
 
-**On this page:** [Where it is](#where-it-is) · [Its names](#its-names) · [Stories of how it was made](#stories-of-how-it-was-made) · [Early pictures](#the-island-in-early-pictures) · [The island's story at a glance](#the-islands-story-at-a-glance) · [The island today](#the-island-today) · [Sources](#sources)
+**On this page:** [Where it is](#where-it-is) · [Its names](#its-names) · [Stories of how it was made](#stories-of-how-it-was-made) · [The woods](#the-islands-woods) · [Early pictures](#the-island-in-early-pictures) · [The island's story at a glance](#the-islands-story-at-a-glance) · [The island today](#the-island-today) · [Sources](#sources)
 
 ## Where it is
 
@@ -27,12 +27,12 @@ A stone breakwater runs out from the mainland towards the island; photographs fr
 
 | Name | Language | What we know |
 |---|---|---|
-| **Quak-m'kagan'ik** (also written *Quakm'kay'ganik*) | Wolastoqey (Maliseet); also reported as Mi'kmaw | "A piece cut out." Recorded by W. F. Ganong; told in Saint John in 1949 as "the Indian Maliseet name."[^ganong][^tj1949] |
-| **Île aux Perdrix** / Isle aux Perdrix | French | "Partridge Island." The French name appears on early maps of the harbour mouth.[^maps] |
+| **Quak-m'kagan'ik** (also written *Quakm'kay'ganik*) | Wolastoqey (Maliseet); also reported as Mi'kmaw | "A piece cut out." Recorded by W. F. Ganong; told in Saint John in 1949 as "the Indian Maliseet name."[^ganong][^tj1949] **The earliest printed form found is Jean MacCallum's of 18 April 1931:** "Quak'm'kagan'lk" (the last letter is probably a misprint for *i*), "meaning, 'a piece cut out.'"[^mac31] |
+| **Île aux Perdrix** / Isle aux Perdrix | French | "Partridge Island." The French name appears on early maps of the harbour mouth.[^maps] MacCallum (1931), who prints it "Illeau Perdrix," says it appears on "the earliest authentic maps of the French Period" and was so named "because of the partridges which abounded in its woods." She gives no map; the check against early maps is still to be done.[^mac31] |
 | **Partridge Island** | English | The English form of the French name. |
 
 > [!NOTE]
-> **About the Wolastoqey name.** The name is known to us only through English-language writers such as Ganong and a 1949 newspaper account, and spellings differ. Some sources call it a Mi'kmaw name.[^wiki] We have not yet confirmed the spelling, meaning or which Nation's name it is with Wolastoqey knowledge-keepers. It should be checked with them before anything is published.
+> **About the Wolastoqey name.** The name is known to us only through English-language writers such as Ganong and a 1949 newspaper account, and spellings differ. Some sources call it a Mi'kmaw name.[^wiki] We have not yet confirmed the spelling, meaning or which Nation's name it is with Wolastoqey knowledge-keepers. It should be checked with them before anything is published. The same applies to the 1931 telling below, which is a settler's retelling.
 
 The French name is said to come from Samuel de Champlain, who found the island wooded and full of partridges.[^panb05] We have not yet traced this to Champlain's own writings.
 
@@ -41,9 +41,19 @@ The French name is said to come from Samuel de Champlain, who found the island w
 Two Wolastoqey stories about the island's origin have been recorded in English. They are given here as they were recorded, without interpretation.
 
 - **The piece cut out.** Glooscap broke a great beaver dam at the Reversing Falls. A piece of the dam was swept down the river and came to rest at the harbour mouth as Partridge Island. A 1949 Saint John telling names the dam-builder as Big Beaver, who had fled from the Passamaquoddy country and flooded the land.[^tj1949]
+  - **The earliest telling found (18 April 1931).** Jean MacCallum calls it "the old familiar Indian legend." Glooscap, "hero-god of the Indians," warned the Great Beaver to leave the smaller animals alone, and when the warning failed he set out with his great club. The Beaver fled to the mouth of the Woolastook (Saint John) River and dammed it, flooding central New Brunswick into a great lake, then fled to sea. Glooscap broke the dam with one blow; a great piece of it was carried out of the harbour and became the island. His club stayed where he threw it, in the gorge below the falls, "called Split Rock." She gives no teller. **This is a 1931 settler retelling, 18 years older than the 1949 one, and it has not been checked with Wolastoqey sources.** It should be read alongside the stories told by Wolastoqey people themselves, not instead of them.[^mac31]
 - **The stone canoe.** Glooscap and his grandmother travelled in a stone canoe. When it ran aground in Saint John Harbour, it became Partridge Island.[^tce]
 
 More stories told about the island, including later folklore, are in [chapter 7](../07-people-and-island-life/README.md#stories-told-about-the-island).
+
+## The island's woods
+
+The island is bare now, but earlier writers describe trees.
+
+- **Before the battery.** MacCallum wrote in 1931 that the island "was once heavily wooded with evergreens, and beautiful birch groves." The old inhabitants told her that taking so much **sod** from parts of the island to build the battery killed many trees, "but they were still quite plentiful at the close of the last century."[^mac31]
+- **1894.** The *Weekly Telegraph*, in an issue featuring the island, spoke of "lovely walks through its woods and along its shores" and said "it is safe to say, it will be one of the best known summer resorts in the province in future years." (As quoted by MacCallum; the 1894 issue itself has not been seen.)[^mac31]
+- **The First World War.** Many trees survived "until the late war," when, she was told, the siege batteries in training on the island destroyed them. In 1968 she wrote that the army "ruined the island in 1914–18, clearing off all the beautiful trees, for fear of enemy lurking in them." The only ones of any size left in 1931 were "a few old willows."[^mac31][^mac68]
+- **1923.** Dr R. T. Rutherford, then Quarantine Officer, and his staff planted about 40 young trees, "many of which have grown very well."[^mac31] (Dr Rutherford's name also appears in the [quarantine chapter](../03-quarantine-station-and-1847/README.md).)
 
 ## The island in early pictures
 
@@ -107,6 +117,8 @@ The full dated list is in [chapter 10, Timeline](../10-timeline/README.md).
 [^p193]: PANB P193-34 (about 1895-98) and P116-2 (14 Aug 1930).
 [^ganong]: Name as recorded by W. F. Ganong, cited in the project's [maps catalogue](../12-archive-and-sources/archives-catalogue.md) and the heritage map.
 [^tj1949]: Frank P. Vaughan, recollection in the *Telegraph-Journal*, 17 January 1949, p. 13. Transcript in the [working files](https://github.com/Partridge-island/partridge-island-research/blob/main/sources/newspaper-transcripts/1949/1949-01-17_tj_p13.md).
+[^mac31]: Jean A. MacCallum, "Quak-M'Kagan'Ik," *Evening Times-Globe*, 18 April 1931, p. 6: <https://www.newspapers.com/image/1111874239/>. [Transcript](https://github.com/Partridge-island/partridge-island-research/blob/main/sources/newspaper-transcripts/1931/1931-04-18_timesglobe_p6.md) in the research repository. Quoted briefly; copyright unverified.
+[^mac68]: Jean Sweet, "In My Opinion: Partridge Island's real history isn't military," *Evening Times-Globe*, 12 March 1968, p. 5: <https://www.newspapers.com/image/1113651403/>.
 [^maps]: Early harbour maps, listed in the project's maps, plans and aerials catalogue (working files: `sources/maps-plans-aerials-catalogue.md`).
 [^wiki]: "Partridge Island (Saint John County)," Wikipedia, read 23 Nov 2026. Used for general statements only; claims to be checked against primary sources.
 [^tce]: *The Canadian Encyclopedia*, "Partridge Island." https://thecanadianencyclopedia.ca/en/article/partridge-island

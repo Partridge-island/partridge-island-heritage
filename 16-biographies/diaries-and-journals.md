@@ -107,7 +107,7 @@ Hits from a read-only Newspapers.com search of 28 November 2026. Each is a page 
 | 3rd (NB) Coast Brigade diary, after October 1941 | Not yet read | Canadiana reels T-15472 and T-15473 |
 | Joseph Henry's 1866 notebook | Smithsonian archive | Smithsonian Institution Archives |
 | LAC lighthouse keepers' files (RG 12-B-15) | Possible keeper papers | LAC, in person or by order |
-| MacCallum's 1931 newspaper series | Not on the open web; ten articles found, seven not yet transcribed | Newspapers.com (links on her [biography](jean-maccallum.md#everything-she-wrote-about-the-island)); the library's microfilm |
+| MacCallum's 1931 newspaper series | Not on the open web; ten articles found, nine transcribed (in the research repository), one in progress | Newspapers.com (links on her [biography](jean-maccallum.md#everything-she-wrote-about-the-island)); the library's microfilm |
 | The newspaper leads above | Not yet opened | Newspapers.com |
 
 ## Planned biographies

@@ -6,7 +6,7 @@
 
 **The island's schoolteacher in the early 1930s, and the first person to write its history for the newspapers. As Jean MacCallum she taught in the old blockhouse school beside the lighthouse and wrote a series of island articles in 1931. As Jean Sweet she became a Saint John staff writer, and in 1968 argued that the island's real history "isn't military."**
 
-**On this page:** [At a glance](#at-a-glance) · [Her name](#how-her-name-is-spelled) · [Life timeline](#life-timeline) · [Teacher on the island](#teacher-on-the-island) · [Everything she wrote about the island](#everything-she-wrote-about-the-island) · [The 1931 school article](#the-schoolhouse-that-was-a-fort-25-november-1931) · [The 1968 opinion piece](#the-1968-opinion-piece-the-islands-real-history-isnt-military) · [What her research found](#what-her-research-found) · [Plays and stage](#plays-and-the-stage) · [Photographs](#photographs) · [Still to find](#still-to-find) · [Sources](#sources)
+**On this page:** [At a glance](#at-a-glance) · [Her name](#how-her-name-is-spelled) · [Life timeline](#life-timeline) · [Teacher on the island](#teacher-on-the-island) · [Everything she wrote about the island](#everything-she-wrote-about-the-island) · [The 1931 school article](#the-schoolhouse-that-was-a-fort-25-november-1931) · [The 1968 opinion piece](#the-1968-opinion-piece-the-islands-real-history-isnt-military) · [What her research found](#what-her-research-found) · [Conflicts](#conflicts-and-cautions-in-her-articles) · [Plays and stage](#plays-and-the-stage) · [Photographs](#photographs) · [Still to find](#still-to-find) · [Sources](#sources)
 
 ## At a glance
 
@@ -79,22 +79,22 @@ She taught the island children to act. While on the island she wrote a short pla
 
 ## Everything she wrote about the island
 
-Her island articles in date order, with the page images on Newspapers.com (a subscription site; the Collection cites the articles and does not reproduce them). All 1931 pieces are by **Jean A. MacCallum** in the *Evening Times-Globe*. The titles are as printed. "Headline read" means the headline and a summary have been read from the search page; the full text is still to be transcribed, and more of the 1931 series is being transcribed.
+Her island articles in date order, with the page images on Newspapers.com (a subscription site; the Collection cites the articles and does not reproduce them). All 1931 pieces are by **Jean A. MacCallum** in the *Evening Times-Globe*. The titles are as printed. Nine of the ten are fully transcribed, and the transcripts are in the research repository (linked below); the public pages give summaries and short cited quotations only, since the copyright status is unverified. The 20 October piece is being transcribed.
 
 ### 1931 series
 
 | Date | Page | Headline | About | Status | Image |
 |---|---|---|---|---|---|
-| 24 Mar 1931 | p. 6 | "Does Rocky Partridge Island Still Conceal Pirate Treasure?" | The pirate-treasure legend; the story comes through Mary Wilson, from James Wilson | Headline read; text not yet transcribed | [page image](https://www.newspapers.com/image/1111833607/) |
-| 6 Apr 1931 | p. 6 | "First Permanent Nurse At Partridge Island Recalls Some Experiences of Years" | Miss Annie Delaney, the station's first permanent nurse[^delaney] | Transcribed. Image link not recorded | — |
-| 18 Apr 1931 | p. 6 | "Quak-M'Kagan'Ik" | The island's Indigenous name, "a piece cut out" (the Split Rock legend), and Champlain's Ile des Perdrix | Headline read; text not yet transcribed | [page image](https://www.newspapers.com/image/1111874239/) |
-| 29 Apr 1931 | p. 6 | "The Yellow Flag," with the sidebar "Where Dr. Patrick Collins Died, a Martyr to Duty" | Quarantine in 1847, Dr Collins, about 600 buried; the sidebar places Collins at the keeper's house, occupied in 1847 by Alexander Reed and later by James Wilson | Headline and summary read; text not yet transcribed | [page image](https://www.newspapers.com/image/1111892571/) |
-| 29 May 1931 | p. 6 | "A Romance of Days Gone By" | A medical student and the quarantine; Mrs Smith's daughter later married James Wilson | Headline and summary read; text not yet transcribed | [page image](https://www.newspapers.com/image/1112188933/) |
-| 16 Jun 1931 | p. 6 | "Our Friend, The Fog-horn" | The fog alarm and Robert Foulis | Headline read; text not yet transcribed | [page image](https://www.newspapers.com/image/1112205427/) |
-| 11 Jul 1931 | p. 6 | "The Light At The Gate" | The light and its keepers from 1791; the Wilson years, from Mary Wilson's memory[^light] | Transcribed | [page image](https://www.newspapers.com/image/1112225981/) |
-| 21 Jul 1931 | p. 6 | "When Ghosts Walked" | Black Dog, pirates and Irishmen: the island's ghost stories (see [folklore](../07-people-and-island-life/picnics-excursions-and-folklore.md)) | Headline and summary read; text not yet transcribed | [page image](https://www.newspapers.com/image/1111432006/) |
+| 24 Mar 1931 | p. 6 | "Does Rocky Partridge Island Still Conceal Pirate Treasure?" | The pirate-treasure legend, as Mary Wilson told it: an assistant keeper's dream of treasure under the island's largest rock, and the arrow cut in it ([folklore](../07-people-and-island-life/picnics-excursions-and-folklore.md)) | Transcribed ([transcript](https://github.com/Partridge-island/partridge-island-research/blob/main/sources/newspaper-transcripts/1931/1931-03-24_timesglobe_p6.md)) | [page image](https://www.newspapers.com/image/1111833607/) |
+| 6 Apr 1931 | p. 6 | "First Permanent Nurse At Partridge Island Recalls Some Experiences of Years" | Miss Annie Delaney, the station's first permanent nurse[^delaney] | Transcribed ([transcript](https://github.com/Partridge-island/partridge-island-research/blob/main/sources/newspaper-transcripts/1931/1931-04-06_timesglobe_p6.md)). Image link not recorded | — |
+| 18 Apr 1931 | p. 6 | "Quak-M'Kagan'Ik" | How the island got its name: the Glooscap and Beaver legend, the name "a piece cut out," Champlain's Île aux Perdrix, and the loss of the island's trees ([names and legends](../01-the-island/README.md#its-names)) | Transcribed ([transcript](https://github.com/Partridge-island/partridge-island-research/blob/main/sources/newspaper-transcripts/1931/1931-04-18_timesglobe_p6.md)) | [page image](https://www.newspapers.com/image/1111874239/) |
+| 29 Apr 1931 | p. 6 | "The Yellow Flag," with the sidebar "Where Dr. Patrick Collins Died, a Martyr to Duty" | The yellow flag of 1847 and 1854: the Hardings, Dr Collins, the "dead house" and the trench for forty; the sidebar on the keeper's house ([1847](../03-quarantine-station-and-1847/README.md#1931-account-by-jean-maccallum)) | Transcribed ([transcript](https://github.com/Partridge-island/partridge-island-research/blob/main/sources/newspaper-transcripts/1931/1931-04-29_timesglobe_p6.md)) | [page image](https://www.newspapers.com/image/1111892571/) |
+| 29 May 1931 | p. 6 | "A Romance of Days Gone By" | The courtship of Dr George Harding in Edinburgh, and the Smith family quarantined in 1836, whose daughter married James Wilson ([Harding and Smith](../03-quarantine-station-and-1847/README.md#1931-account-by-jean-maccallum)) | Transcribed ([transcript](https://github.com/Partridge-island/partridge-island-research/blob/main/sources/newspaper-transcripts/1931/1931-05-29_timesglobe_p6.md)) | [page image](https://www.newspapers.com/image/1112188933/) |
+| 16 Jun 1931 | p. 6 | "Our Friend, The Fog-horn" | The fog alarm from the 1801 minute-gun to the 1931 diesels, and a short life of Robert Foulis ([fog alarm](../02-light-station-and-fog-alarm/README.md#fog-alarm-before-and-after-1859-jean-maccallum-1931)) | Transcribed ([transcript](https://github.com/Partridge-island/partridge-island-research/blob/main/sources/newspaper-transcripts/1931/1931-06-16_timesglobe_p6.md)) | [page image](https://www.newspapers.com/image/1112205427/) |
+| 11 Jul 1931 | p. 6 | "The Light At The Gate" | The light and its keepers from 1791; the Wilson years, from Mary Wilson's memory[^light] | Transcribed ([transcript](https://github.com/Partridge-island/partridge-island-research/blob/main/sources/newspaper-transcripts/1931/1931-07-11_timesglobe_p6.md)) | [page image](https://www.newspapers.com/image/1112225981/) |
+| 21 Jul 1931 | p. 6 | "When Ghosts Walked" | The island's ghosts: the Black Dog, the moaning buoy, the White Lady, the hanged soldier and the red-coat in the raspberry lane, and her own "ghost" ([folklore](../07-people-and-island-life/picnics-excursions-and-folklore.md)) | Transcribed ([transcript](https://github.com/Partridge-island/partridge-island-research/blob/main/sources/newspaper-transcripts/1931/1931-07-21_timesglobe_p6.md)) | [page image](https://www.newspapers.com/image/1111432006/) |
 | 20 Oct 1931 | p. 9 | "Craft That Have Passed, Small But Staunch..." | The quarantine boats, with a photograph of the *Salacia III* | Headline read; text not yet transcribed | [page image](https://www.newspapers.com/image/1111457440/) |
-| 25 Nov 1931 | p. 5 | "Partridge Island Kiddies' School Is One-Time Fort" | The old fortifications and the school built over the blockhouse (summary below)[^kiddies] | Transcribed | [page image](https://www.newspapers.com/image/1111473544/) |
+| 25 Nov 1931 | p. 5 | "Partridge Island Kiddies' School Is One-Time Fort" | The old fortifications and the school built over the blockhouse (summary below)[^kiddies] | Transcribed ([transcript](https://github.com/Partridge-island/partridge-island-research/blob/main/sources/newspaper-transcripts/1931/1931-11-25_timesglobe_p5.md)) | [page image](https://www.newspapers.com/image/1111473544/) |
 
 ### As Jean Sweet, staff writer (1956 to 1968)
 
@@ -149,10 +149,27 @@ In 1968 she looked back on the work. Three things in particular:
 
 - **The keepers.** She wrote to Ottawa for a list of keepers since 1791. "Their list started with Mr. Wilson." The explanation was that the older records were kept in Saint John and were lost in the Great Fire of 1877. "I was two up on them, with names from Mary Wilson." The department asked her for copies of her newspaper series. The two earlier names she never printed. (Details in [Keepers of the light](../02-light-station-and-fog-alarm/keepers.md).)
 - **The Quarantine Station.** She "learned things about the Quarantine Station from old records borrowed from Ottawa. Some were very amusing."
-- **Robert Foulis.** Looking for the inventor of the steam fog-horn, she found his "frail old daughter" living quietly in Saint John, and the two became friends. Foulis's daughter was the only child of his second wife; she was talking to a woman "whose father was born in 1796 (as I recall)." Around 1934 or 1935 the University of Glasgow invited her, and paid all her expenses, to a special event marking the founding of its College of Fine Arts, "which had been founded by her great-grandfather." She was honoured there, "in complete contrast to her life in Saint John, where 'nobody knew who she was.'"[^1968]
+- **Robert Foulis.** Looking for the inventor of the steam fog-horn, she found his "frail old daughter" living quietly in Saint John, and the two became friends. Her 1931 article names her: **Miss Jean Foulis**, who "spends the winters in Saint John" and painted landscapes and seascapes that "adorn many Saint John homes." Foulis's daughter was the only child of his second wife; she was talking to a woman "whose father was born in 1796 (as I recall)." Around 1934 or 1935 the University of Glasgow invited her, and paid all her expenses, to a special event marking the founding of its College of Fine Arts, "which had been founded by her great-grandfather." She was honoured there, "in complete contrast to her life in Saint John, where 'nobody knew who she was.'"[^1968]
 
 A caution on the Foulis daughter: her father's birth in 1796 "as I recall" agrees with the dates in the title of Wright and Miller's 1990 article on Foulis (1796–1866), but the Glasgow event itself is from Jean MacCallum's memory in 1968 and has not been checked against Glasgow records, and the daughter is not named.
 
+
+## Conflicts and cautions in her articles
+
+Her articles are valuable because she wrote from the island's own memory, but they are late and secondary, and they disagree with other sources in several places. These are flagged where they appear in the chapters; in one place:
+
+| Point | What she wrote | The conflict |
+|---|---|---|
+| First fortification | 1790 by order of the Duke of Kent (1968); an estimate of 14 July 1800 (1931) | See [above](#the-1968-opinion-piece-the-islands-real-history-isnt-military). The 1931 document date is preferred |
+| Quarantine station founded | "Not established there until 1832" (29 May 1931) | 1785 charter, a possible 1816 first use, a hospital in 1830 ([chapter 3](../03-quarantine-station-and-1847/README.md#1931-account-by-jean-maccallum)) |
+| Wilson's arrival | 1857, as gas engineer (11 Jul and 25 Nov 1931) | 1854 in the 1894 *Telegraph-Journal*, and "the early 1850s" in her own 1968 recollection. The three can be reconciled ([James Wilson](james-wilson.md#coming-to-the-island)) |
+| Where Collins died | In Alexander Reed's house (1931) | The 1894 *Telegraph-Journal* has the house "now occupied by Lightkeeper Wilson" |
+| The 1854 cholera ship *Blanche* | 50 dead before arrival; "more than 1,200" died in the city | Harding's own 1854 letter counts 35 deaths at sea; the 1,200 resembles the 1,196 figure for 1847 |
+| The great bell, 1831 | "Steel tower" | Steel is doubtful in the 1830s; she is the earliest source for the day and the steel ([fog alarm](../02-light-station-and-fog-alarm/README.md#fog-alarm-before-and-after-1859-jean-maccallum-1931)) |
+| Diesel engines | Replaced the boilers in 1931 | The usual date for the diesel diaphone is 1954 |
+| White Lady's sentry | Great War | A 1990 retelling says about 1920 |
+| Wolastoqey legend | The Glooscap and Beaver story, "Quak'm'kagan'lk," "a piece cut out" | A 1931 settler retelling, not checked with Wolastoqey knowledge-keepers ([chapter 1](../01-the-island/README.md#stories-of-how-it-was-made)) |
+| The Harding romance | The Edinburgh courtship | A tale told on the island; no other record found |
 
 ## Plays and the stage
 
@@ -171,8 +188,9 @@ The photograph at the top of this page, from the Provincial Archives (P194-2213)
 
 | What | Where to look |
 |---|---|
-| The unread 1931 articles (24 Mar, 18 Apr, 29 Apr, 29 May, 16 Jun, 21 Jul, 20 Oct): full transcriptions | The Newspapers.com page images linked [above](#everything-she-wrote-about-the-island) |
+| The 20 October 1931 article on the quarantine boats; the 1956 and 1968 pieces not yet read | The Newspapers.com page images linked [above](#everything-she-wrote-about-the-island) |
 | The 1956 *Telegraph-Journal* piece of 14 December and the *Times-Globe* piece of 6 April 1968 | Same |
+| The keeper's other "two earlier names" and the *Telegraph-Journal*'s 1931 coverage of the island | *Telegraph-Journal* 1931 |
 | Any other series: byline search for "Jean A. MacCallum", "Jean MacCallum" and "Jean Sweet" with "Partridge Island", 1930 to 1978 | Newspapers.com; *Telegraph-Journal* and *Times-Globe* indexes |
 | Her *Educational Review* pieces | PANB; NB school journals |
 | The island school's records: the dates she taught, and whether the 1923 "McCollum" is her | PANB; Department of Education and school inspectors' reports |

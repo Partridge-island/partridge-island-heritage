@@ -106,7 +106,7 @@ This index names everyone found in the records who kept the Partridge Island lig
 | Surname | Given names | Variants | Role / details | Date(s) | Age / origin | Source |
 |---|---|---|---|---|---|---|
 | **Smith** | Albert S. |  | principal keeper | 1972–1975 |  | [keepers.csv K14 (compiled); LHF-1377; Smith family memoir (SJFPL, 2017); LHF-1600; LHF-1348][s1] |
-| **Smith** | Mary Lyle | Lyell | mother of Janet Wilson; widow of James Smith of Mauchline, Ayrshire; died on the island | d. 13 Feb 1882 | in her 81st year | [DFJ, 15 Feb 1882][s12] |
+| **Smith** | Mary Lyle | Lyell | mother of Janet Wilson; widow of James Smith of Mauchline, Ayrshire; died on the island; "Mrs. Smith," detained at the island with her family in 1836, in the doctor's apartment building, is probably the same woman (MacCallum, Times-Globe 29 May 1931) | d. 13 Feb 1882 | in her 81st year | [DFJ, 15 Feb 1882; Times-Globe 29 May 1931][s12] |
 
 ### W
 

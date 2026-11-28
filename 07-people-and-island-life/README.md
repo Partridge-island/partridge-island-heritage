@@ -23,8 +23,8 @@ Harold Wright, speaking about "Living on Partridge Island," said hundreds of peo
 | Name | Role | Years | Notes |
 |---|---|---|---|
 | Dr John Boyd | Examining physician | 1830s–40s | Travelled between the island and the city |
-| Dr George J. Harding | Health Officer, resident physician | 1830s–1847 | Stricken with fever in 1847 |
-| Dr William Stenning Harding | Physician | 1847 to the 1890s | Survived typhus in 1847 |
+| Dr George J. Harding | Health Officer, resident physician | 1830s–1847 | Stricken with fever in 1847. His Edinburgh courtship of the future Mrs George Harding is told in [chapter 3](../03-quarantine-station-and-1847/README.md#1931-account-by-jean-maccallum) |
+| Dr William Stenning Harding | Physician | 1847 to the 1890s | Survived typhus in 1847; in 1931 MacCallum wrote that he had a trench dug "just west of the hospital" for 40 bodies (chapter 3) |
 | Dr James Patrick Collins | Physician | 1847 | Died of typhus, 2 July 1847, aged 23 |
 | Dr Robert Bayard | City physician | 1847 | Wrote on the sick emigrants, 7 July 1847 |
 | Moses H. Perley | Government emigration agent | 1843 onward | Pressed for better facilities |
@@ -139,9 +139,14 @@ Islands with graves gather stories. These are recorded here as folklore, with wh
 - **Glooscap and the piece cut out** — the Wolastoqey origin stories ([chapter 1](../01-the-island/README.md#stories-of-how-it-was-made)).
 - **The Scottish immigrant's buried gold.** A treasure legend told in 1924 by long-time residents: a family who died of typhus in the 1830s took the hiding place of their gold sovereigns with them.[^outings]
 - **Ghosts that frightened young soldiers on guard duty**, recalled by First World War veterans revisiting the island in 1953.[^outings]
-- **The lady in white**, seen by a sentry about 1920, according to a 1990 retelling.[^outings]
+- **The White Lady.** The oldest island ghost in the 1931 article by [Jean MacCallum](../16-biographies/jean-maccallum.md): an old woman who walked the island alone at all hours and one dark night fell over the cliff behind the old marine hospital. Her last reported visit was in the Great War, when a sentry fired three shots at her and fainted; she "carried her head under her arm." A 1990 retelling puts the sentry about 1920.[^outings][^ghosts31]
 - **The "Codfish Man."** In this story, Daniel Keymore (or Kaymore), a Navy Island fisherman, was lost off the island while drifting for gaspereau on 18 April 1889, and his body was never found. For five years afterwards his ghost left a codfish on his widow's doorstep. A West Side fisherman, not named in the paper, told it to the *Evening Times-Globe* in 1975, and it has been retold many times since.[^keymore]
-- **"When Ghosts Walked,"** the earliest ghost-story article found: [Jean MacCallum's](../16-biographies/jean-maccallum.md) piece in the *Times-Globe* of 21 July 1931, on the Black Dog, pirates and Irishmen. Only the headline and subjects have been read; the text is not yet transcribed.[^outings]
+- **The hanged soldier.** MacCallum (1931): "they say" a soldier hanged himself in the island schoolhouse, and until "quite recent years" the hook he hung from was on display. This is the earliest telling found of the hanged-sentry legend, 48 years before Fred Hazel's 1979 version.[^outings][^ghosts31]
+- **The red-coat in the raspberry lane.** In 1915 or 1916 a woman working for an island family, picking raspberries in the "lane" behind the schoolhouse, saw a soldier in the red coat of the old British regulars, who "gradually faded away." She fainted.[^ghosts31]
+- **The Black Dog,** which no one could identify, races around the island about once in a few years, brushing skirts and alarming horses, with a wind travelling with it (MacCallum, 1931).[^ghosts31]
+- **The moaning buoy.** A guest at an island home heard "people" groaning and trying the doors all night; it was the moaning buoy at the end of the channel (MacCallum, 1931).[^ghosts31]
+- **Jean's fog shadow.** MacCallum's own "ghost," on her first foggy night: a huge monster with a club, which was her shadow on the fog, flickering with the lighthouse flashes.[^ghosts31]
+- **The pirate-treasure dream and the arrow rock.** About 1880, an Irish assistant to keeper James Wilson dreamed three nights running of gold under the island's largest rock. Later the ground around it was found dug up and the carved arrow chiselled off; the man prospered and went home to Ireland. Told by Mary Wilson (MacCallum, 24 March 1931). Nobody saw a pirate; the headline asks the question.[^treasure31]
 - **The "talking fog horn"** of 1933, announced to speak "Partridge Island!" in fog. It never did ([chapter 2](../02-light-station-and-fog-alarm/README.md#diaphones-fire-and-silence)).[^outings]
 
 In 1984 the columnist Fred Hazel wrote that the island was haunted by "ghosts of history, ghosts of injustice, ghosts of despair," meaning the memory of the Irish graves.[^outings]
@@ -151,6 +156,8 @@ The full research on outings and folklore, decade by decade: **[Picnics, excursi
 ## Sources
 
 [^wright]: Harold E. Wright, quoted in "Partridge Island history not all doom and gloom," *Your Saint John*. https://yoursaintjohn.ca/partridge-island-history-not-all-doom-gloom/
+[^ghosts31]: Jean A. MacCallum, "When Ghosts Walked," *Evening Times-Globe*, 21 July 1931, p. 6: <https://www.newspapers.com/image/1111432006/>. [Transcript](https://github.com/Partridge-island/partridge-island-research/blob/main/sources/newspaper-transcripts/1931/1931-07-21_timesglobe_p6.md) in the research repository; quoted briefly (copyright unverified).
+[^treasure31]: Jean A. MacCallum, "Does Rocky Partridge Island Still Conceal Pirate Treasure?," *Evening Times-Globe*, 24 March 1931, p. 6: <https://www.newspapers.com/image/1111833607/>. [Transcript](https://github.com/Partridge-island/partridge-island-research/blob/main/sources/newspaper-transcripts/1931/1931-03-24_timesglobe_p6.md). The date "about 1880" is her "50 years, or more" before 1931.
 [^reid]: *Evening Times-Globe*, 11 July 1983, p. 2, report on the island reunion of about 125 former residents ([page image](https://www.newspapers.com/image/1114589293/)); *Times-Globe* and *Telegraph-Journal*, 25 August 1933 ("H. D. Reid, quarantine officer"). The two years given for his service (1928–50) are the reunion report's; no appointment record has been seen.
 [^mac1931]: Jean A. MacCallum, "Partridge Island Kiddies' School Is One-Time Fort," *Evening Times-Globe*, 25 November 1931, p. 5: <https://www.newspapers.com/image/1111473544/>. Quoted briefly; in copyright (status unverified).
 [^keepers]: [Keepers of the light](../02-light-station-and-fog-alarm/keepers.md), sections on families and other island families, citing *Telegraph-Journal* 16 Oct 1948, 13 Sep 1950; *Times-Globe* 11 Jul 1931; *Daily Telegraph* 22 Aug 1903; *St. John Standard* 13 Dec 1913; Find a Grave; Wright 1984.
