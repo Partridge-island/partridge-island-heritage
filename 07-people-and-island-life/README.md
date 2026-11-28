@@ -125,7 +125,7 @@ Islands with graves gather stories. These are recorded here as folklore, with wh
 - **The Scottish immigrant's buried gold.** A treasure legend told in 1924 by long-time residents: a family who died of typhus in the 1830s took the hiding place of their gold sovereigns with them.[^outings]
 - **Ghosts that frightened young soldiers on guard duty**, recalled by First World War veterans revisiting the island in 1953.[^outings]
 - **The lady in white**, seen by a sentry about 1920, according to a 1990 retelling.[^outings]
-- **The "Codfish Man."** In this story, Daniel Keymore (or Kaymore), a Navy Island fisherman, was lost off the island while drifting for gaspereau on 18 April 1889, and his body was never found. For five years afterwards his ghost left a codfish on his widow's doorstep. An 81-year-old West Side fisherman told it to the *Evening Times-Globe* in 1975, and it has been retold many times since.[^keymore]
+- **The "Codfish Man."** In this story, Daniel Keymore (or Kaymore), a Navy Island fisherman, was lost off the island while drifting for gaspereau on 18 April 1889, and his body was never found. For five years afterwards his ghost left a codfish on his widow's doorstep. A West Side fisherman, not named in the paper, told it to the *Evening Times-Globe* in 1975, and it has been retold many times since.[^keymore]
 - **The "talking fog horn"** of 1933, announced to speak "Partridge Island!" in fog. It never did ([chapter 2](../02-light-station-and-fog-alarm/README.md#diaphones-fire-and-silence)).[^outings]
 
 In 1984 the columnist Fred Hazel wrote that the island was haunted by "ghosts of history, ghosts of injustice, ghosts of despair," meaning the memory of the Irish graves.[^outings]
