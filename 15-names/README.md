@@ -6,19 +6,19 @@
 
 **Every person named in the Collection's sources, in one place.** These master indexes gather the names from the quarantine records of 1846–48, the keepers' and hospital records, the 1939–41 war diary, newspaper notices from 1799 onwards, and the research behind every chapter. Each index has its own page, with a note on its sources, an A–Z table and a link from every name to the record or scan it comes from.
 
-**2,383 entries** in eight indexes, plus 27 vessels. Some people appear in more than one index (an emigrant who died on the island is in both *Patients* and *Deaths & burials*).
+**2,416 entries** in eight indexes, plus 27 vessels. Some people appear in more than one index (an emigrant who died on the island is in both *Patients* and *Deaths & burials*).
 
 | Index | Entries | What it covers |
 |---|---|---|
 | [Light keepers and assistants](keepers.md) | 48 | Keepers, assistants, fog-alarm men and their families |
-| [Doctors, quarantine and hospital staff, and officials](staff-and-officials.md) | 62 | Physicians, stewards, nurses, emigration officers and officials |
-| [Soldiers and garrison](soldiers.md) | 202 | The 1939–41 war diary, and soldiers named in earlier records |
+| [Doctors, quarantine and hospital staff, and officials](staff-and-officials.md) | 63 | Physicians, stewards, nurses, emigration officers and officials |
+| [Soldiers and garrison](soldiers.md) | 203 | The 1939–41 war diary, and soldiers named in earlier records |
 | [Patients and immigrants](patients-and-immigrants.md) | 1,146 | The 1846–48 death returns, the 1848 hospital register, ship passengers |
-| [Deaths on the island, burials and memorials](burials-and-memorials.md) | 658 | Everyone known to have died on the island, and those it commemorates |
+| [Deaths on the island, burials and memorials](burials-and-memorials.md) | 663 | Everyone known to have died on the island, and those it commemorates |
 | [Drownings](drownings.md) | 95 | Lives lost in the water at and near the island, with survivors and rescuers |
 | [Wrecks: vessels and crews](wrecks.md) | 61 | Vessels wrecked or in distress, their masters, crews and rescuers |
-| [Residents, families, workers and visitors](others.md) | 111 | Everyone else named in the sources: residents, teachers, pilots, tradesmen, picnickers |
-| [Every surname](every-surname.md) | 875 surnames | One A–Z list of every surname, showing which indexes it is in |
+| [Residents, families, workers and visitors](others.md) | 137 | Everyone else named in the sources: residents, teachers, pilots, tradesmen, picnickers |
+| [Every surname](every-surname.md) | 889 surnames | One A–Z list of every surname, showing which indexes it is in |
 
 ## How to use the indexes
 
@@ -53,5 +53,5 @@
 
 ---
 
-<p align="center"><a href="../14-researchers-and-credits/README.md">← 14. Researchers &amp; Credits</a> &nbsp;·&nbsp; <a href="../README.md#contents">Contents</a></p>
+<p align="center"><a href="../14-researchers-and-credits/README.md">← 14. Researchers &amp; Credits</a> &nbsp;·&nbsp; <a href="../README.md#contents">Contents</a> &nbsp;·&nbsp; <a href="../16-biographies/README.md">16. Island Biographies →</a></p>
 

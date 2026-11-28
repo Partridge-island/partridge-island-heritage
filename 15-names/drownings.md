@@ -273,5 +273,5 @@ This index names everyone in the [Drownings](../08-drownings/README.md) chapter,
 
 ---
 
-<p align="center"><a href="README.md">↑ Names</a> &nbsp;·&nbsp; <a href="../14-researchers-and-credits/README.md">← 14. Researchers &amp; Credits</a> &nbsp;·&nbsp; <a href="../README.md#contents">Contents</a></p>
+<p align="center"><a href="README.md">↑ Names</a> &nbsp;·&nbsp; <a href="../14-researchers-and-credits/README.md">← 14. Researchers &amp; Credits</a> &nbsp;·&nbsp; <a href="../README.md#contents">Contents</a> &nbsp;·&nbsp; <a href="../16-biographies/README.md">16. Island Biographies →</a></p>
 

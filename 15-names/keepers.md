@@ -117,7 +117,7 @@ This index names everyone found in the records who kept the Partridge Island lig
 | **Wilson** | Elizabeth Ogilvie |  | daughter of keeper James W. Wilson | b. 1857 |  | [keeper research tables (Find a Grave)][s1] |
 | **Wilson** | Euphemia Jane |  | daughter of keeper James W. Wilson; died on the island of bronchitis | 1871 – 28 Feb 1891 | aged 20 | [DFJ, 2–3 Mar 1891][s15] |
 | **Wilson** | Hendrie McEwan | "Henry", "Hendri McEwen" | third son of keeper James W. Wilson; Salvation Army captain; died on the island of congestion of the lungs | 24 May 1868 – 12 Feb 1891 | aged 22 | [DFJ, 14 Feb 1891][s16] |
-| **Wilson** | James Woodburn, Sr. |  | fog-alarm engineer, then head keeper; Combined light and fog-alarm keeper from 1873 | 1859–1900 |  | [keepers.csv K05 (documented); TG-1931-07-11; LHF-1377; DT-1902-04-03][s1] |
+| **Wilson** | James Woodburn, Sr. |  | fog-alarm engineer, then head keeper; Combined light and fog-alarm keeper from 1873 | 1859–1900 |  | [keepers.csv K05 (documented); TG-1931-07-11; LHF-1377; DT-1902-04-03][s1] · **[biography](../16-biographies/james-wilson.md)** |
 | **Wilson** | James, Jr. |  | eldest son of keeper James W. Wilson; drowned bathing in the slip on the north side of the island | 21 Mar 1859 – 3 Jul 1876 | aged 17 | [DFJ, 4–6 Jul 1876][s17] |
 | **Wilson** | Janet | "Jessie"; née Smith | wife of keeper James Woodburn Wilson; m. 2 Oct 1856 | b. 1837 – d. 29 Oct 1907 | born Saint John | [Find a Grave; keeper research tables][s1] |
 | **Wilson** | Jessie Isabelle |  | daughter of keeper James W. Wilson | b. 1880 |  | [keeper research tables (Find a Grave)][s1] |
@@ -152,5 +152,5 @@ This index names everyone found in the records who kept the Partridge Island lig
 
 ---
 
-<p align="center"><a href="README.md">↑ Names</a> &nbsp;·&nbsp; <a href="../14-researchers-and-credits/README.md">← 14. Researchers &amp; Credits</a> &nbsp;·&nbsp; <a href="../README.md#contents">Contents</a></p>
+<p align="center"><a href="README.md">↑ Names</a> &nbsp;·&nbsp; <a href="../14-researchers-and-credits/README.md">← 14. Researchers &amp; Credits</a> &nbsp;·&nbsp; <a href="../README.md#contents">Contents</a> &nbsp;·&nbsp; <a href="../16-biographies/README.md">16. Island Biographies →</a></p>
 

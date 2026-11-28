@@ -6,7 +6,7 @@
 
 **Partridge Island holds the graves of people who died in quarantine over more than a century, most of them unmarked.** The largest number are Irish emigrants who died of typhus in 1847. A Celtic Cross raised in 1927 stands over the burial grounds, with later memorials to the Protestant, Catholic and Jewish dead.
 
-**On this page:** [Caring for the burial grounds](#caring-for-the-burial-grounds) · [The burial grounds](#the-burial-grounds) · [How many are buried](#how-many-are-buried) · [The 1847 O'Keleher plan](#the-1847-okeleher-plan) · [The Celtic Cross](#the-celtic-cross) · [Later memorials](#later-memorials) · [The Second World War and the graves](#the-second-world-war-and-the-graves) · [Sources](#sources)
+**On this page:** [Caring for the burial grounds](#caring-for-the-burial-grounds) · [The topics](#the-topics) · [The burial grounds](#the-burial-grounds) · [How many are buried](#how-many-are-buried) · [The 1847 O'Keleher plan](#the-1847-okeleher-plan) · [The Celtic Cross](#the-celtic-cross) · [Later memorials](#later-memorials) · [The Second World War and the graves](#the-second-world-war-and-the-graves) · [Sources](#sources)
 
 ## Caring for the burial grounds
 
@@ -20,36 +20,34 @@
 > [!TIP]
 > **Looking for a person?** Everyone known to have died or been buried on the island: [Names index](../15-names/burials-and-memorials.md) · [every surname](../15-names/every-surname.md).
 
+## The topics
+
+| Page | What it covers |
+|---|---|
+| [The Celtic Cross](celtic-cross.md) | The tablet, the timeline from the 1890s to the 1985 restoration, its height, George McArthur, the 1967 copy |
+| [The 1927 dedication](dedication-1927.md) | The day itself: the boat, the speakers, who was there, the 10 October date |
+| [How many are buried?](how-many-are-buried.md) | Every published figure, from 600 to 2,000, and how the 1847 dead were buried |
+| [Graveyards and markers](graveyards-and-markers.md) | The six burial grounds, the markers that stand there, the 1985 reburial |
+| [Dr Collins and his grave](collins-and-his-grave.md) | Named on the Cross, buried on the mainland, moved twice |
+| [Condition and protection](condition-and-protection.md) | Heritage status, access, vandalism, the rules |
+| [Records and where to look](records-and-where-to-look.md) | No register: what was searched and what might still turn up |
+| [Other communities and other burials](other-communities.md) | Protestant and Jewish dead; Wolastoqey and Mi'kmaw sources; a different "Partridge Island" |
+| [WWII construction and the cemetery](wwii-and-the-cemetery.md) | Whether the 1940 battery works disturbed graves |
+
 ## The burial grounds
 
-The dead were buried in several places over 150 years, and the sources disagree about where the 1847 graves lie.[^bg] A heritage-resources sheet from about 2000–2011 marks **six graveyards** along the south shore.[^bg] An 1875 account speaks of "a little graveyard at the western end," a belief recorded in 1924 places the Irish graves at the south-east corner, and an 1894 account mentions a trench of 1847 "just west of the quarantine hospital."[^bg]
-
-| Map # | Feature | Dates and evidence | Location |
-|---|---|---|---|
-| 33 | **Celtic Cross (memorial to the Irish of 1847 and Dr J.P. Collins)** | Erected summer 1927 ("now erected", TG 22 Jun 1927); unveiled 10 Oct 1927 (TG 7 & 11 Oct 1927); TJ 1976: "rests on the crest of a knoll where it overlooks the graves"; George McArthur buried at its base 1932 (HR) | 🟢 survives (LiDAR / mapped) |
-| 34 | **Fenced cemetery plot (Catholic / Protestant / Jewish sections; OSM: Jewish cemetery)** | Described 1997: SW corner, behind a signal-light emplacement, white picket fence; 1933: two small fenced graveyards, three marked graves | 🟢 survives (LiDAR / mapped) |
-| 35 | **"Little graveyard at the western end" (1875)** | Described 1875; immigrants who died of ship fever | 🟠 approximate, from text |
-| 36 | **Irish burial area "thought to be at the southeast corner" (1924 belief)** | 1924 belief; 1847 typhus: about 600 buried (TJ 1894 "over 600"; TJ 1924; TG 1933); TJ 1875: "close upon fifteen hundred" died of 3,000 landed | 🟠 approximate, from text |
-| 37 | **"Six graveyards" (HR #31): dashed fenced plots with crosses on the south shore, West sheet** | Burials of quarantine dead: 1847 typhus; cholera victims (TJ 1924); others | 🟡 placed from HR sheets (±30 m) |
-| 38 | **"Cemetery – Cimetière" label, WSW tip (HR West sheet)** | Burial ground marked at the west tip | 🟡 placed from HR sheets (±30 m) |
-| 39 | **"Cemetery – Cimetière" label, SSE shore near #33 (HR West sheet)** | Burial ground marked on the SSE shore | 🟡 placed from HR sheets (±30 m) |
-| 40 | **1847 trench "just west of the quarantine hospital" (1894)** | 1847 | ⚪ recorded, not placed |
-| 41 | **Unmarked Irish graves "below ... the sad little beach"; south-facing burial ground with white wild roses** | 1984; 2017 | 🟠 approximate, from text |
-
-
-<sub>Locations: 🟢 survives on the ground or in the 2025 LiDAR · 🟡 placed from Heritage Resources sheets (±30 m) · 🟠 approximate, from written descriptions · ⚪ recorded, not placed. Data: <a href="https://github.com/Partridge-island/partridge-island-data/blob/main/data/burials/burial_grounds_and_memorials.csv">burial_grounds_and_memorials.csv</a>.</sub>
-
-In 1933 a visitor described two small fenced graveyards with three marked graves. In 1997 the fenced plot in the south-west corner, with Catholic, Protestant and Jewish sections, stood behind a white picket fence.[^bg]
+The dead were buried in several places over 150 years. A heritage-resources sheet from about 2000–2011 marks **six graveyards** along the south shore, and three small fenced plots (Catholic, Protestant, Jewish) survive on a grassy promontory.[^bg] The sources disagree about where the 1847 graves lie. Details, the map table and the markers are on **[Graveyards and markers →](graveyards-and-markers.md)**.
 
 ## How many are buried
 
 | Figure | Source |
 |---|---|
-| About **600** Irish emigrants buried in 1847 | Celtic Cross inscription (LAC photograph C-35127); *Telegraph-Journal* 1894 ("over 600"), 1924; *Times-Globe* 1933[^bg][^cross] |
-| "Close upon fifteen hundred" died out of 3,000 landed in 1847 | *Daily Telegraph*, 3 Nov 1875[^bg] |
-| 595 more died in the Saint John almshouse and hospitals (mainland) | *Times-Globe*, 19 Aug 1996 (cited only)[^bg] |
+| About **600** Irish emigrants buried in 1847 | Celtic Cross tablet; *Telegraph-Journal* 1894 and 1924; *Times-Globe* 1933[^bg][^cross] |
+| **601** "in a mass grave" | Parks Canada, statement of significance |
+| **850** | Harold Wright, 2014 |
+| "Close upon fifteen hundred" died of 3,000 landed | *Daily Telegraph*, 3 Nov 1875[^bg] |
 
-Cholera victims and others who died in quarantine in other years are also buried on the island.[^bg] One record from the time: in May 1846 a child who died aboard the *Princess* "while that vessel was lying at quarantine" was "buried on the Island."[^c1846] Most of the deaths in the 1846 hospital return were probably buried on the island too ([chapter 3](../03-quarantine-station-and-1847/README.md#the-famine-years-18451846)). No burial register for the island has been found. The figures are compared in [chapter 3](../03-quarantine-station-and-1847/README.md#how-many-died).
+The full comparison, with what each number may be counting, is on **[How many are buried? →](how-many-are-buried.md)**. One record from the time: in May 1846 a child who died aboard the *Princess* "while that vessel was lying at quarantine" was "buried on the Island."[^c1846] No burial register for the island has been found ([records](records-and-where-to-look.md)). The figures for deaths are compared in [chapter 3](../03-quarantine-station-and-1847/README.md#how-many-died).
 
 ## The 1847 O'Keleher plan
 
@@ -74,14 +72,12 @@ On **6 October 1847**, by order of the Surveyor General, Thomas Baillie, the Sai
 </table>
 
 
-In 1926 the Saint John City Cornet Band asked the contractor **George McArthur** to lead a campaign for a proper memorial to the Irish dead.[^wiki] The twenty-foot Celtic Cross was in place by the summer of 1927 and was **unveiled on 10 October 1927** by Lieutenant-Governor Todd.[^cross] McArthur (1865–1932) was buried at its base in 1932.[^cross]
-
-The inscription records that about 600 Irish emigrants were buried on the island, and names Dr James Patrick Collins, who died caring for them.[^cross]
+The Celtic Cross was **unveiled on Monday 10 October 1927** by Lieutenant-Governor W. F. Todd, with the cord pulled by **Robert Tyner**, a survivor of 1847. It was designed and built by the contractor **George McArthur** (1865–1932), who is buried at its base.[^cross] The 1927 papers placed it "overlooking the spot where 600 of the plague victims were buried"; it stands on a knoll above the graveyards. The bronze tablet records that about 600 Irish emigrants were buried on the island, and names Dr James Patrick Collins, who died caring for them.[^cross]
 
 > [!NOTE]
-> **Date settled: 10 October 1927.** PANB's exhibition text gives 2 October 1927. But the Saint John *Times-Globe* of 7 and 11 October 1927, written at the time, gives 10 October, so this Collection follows the newspapers. (2 October 1927 was a Sunday, and 10 October a Monday.) The PANB date may be an earlier planned date or a slip.[^cross]
+> **Date settled: 10 October 1927.** The Saint John *Times-Globe* and *Telegraph-Journal* of 7, 8 and 11 October 1927 all give Monday 10 October. The PANB Irish Portal text that says "October 2" has no support in any 1927 newspaper (2 October was a Sunday) and is treated as a slip.[^cross]
 
-The Cross was the scene of yearly pilgrimages. In 1930, for example, the Ancient Order of Hibernians laid flowers there.[^cross] It was restored and rededicated in 1985.[^wiki] Today the island is a stop on the Bronze Shoes Global Famine Way.[^cross]
+Read more: **[The Celtic Cross →](celtic-cross.md)** (timeline, height, the 1967 copy, restoration) · **[The 1927 dedication →](dedication-1927.md)** · **[Dr Collins and his grave →](collins-and-his-grave.md)**
 
 <table>
 <tr>
@@ -94,10 +90,7 @@ The Cross was the scene of yearly pilgrimages. In 1930, for example, the Ancient
 
 ## Later memorials
 
-An earlier memorial to the Irish dead, put up in the 1890s, had decayed by the First World War.[^wiki] In the early and mid-1980s, memorials were placed by the Saint John Jewish community, the Loyal Orange Lodge, the Partridge Island Research Project and Partridge Island & Harbour Heritage Inc. They honour the Protestant, Catholic and Jewish immigrants buried in the island's graveyards, and all the Irish dead from 1830 to the 1920s.[^wiki] PANB holds a 1950 photograph of men standing behind the gravestone dedicated to Jewish immigrants (P211\2\12519) and burial-site plans from 1983 and 1985.[^cat]
-
-
-The Saint John Jewish community's own history links the Jewish graves to a later migration than the Irish. From about 1900, hundreds of Jewish immigrants from Eastern Europe came through the port of Saint John, escaping religious persecution and poverty. According to the Atlantic Jewish Council's history of the Saint John community, "those who fell ill were quarantined on Partridge Island and some are buried there." Their names have not yet been found.[^ajc]
+An earlier memorial to the Irish dead, put up in the 1890s, had decayed by the First World War.[^wiki] Memorials were placed in the 1980s and 1990s by the Saint John Jewish community (1985), the Partridge Island Research Project, Partridge Island & Harbour Heritage Inc. and the Loyal Orange Lodge (1994). PANB holds burial-site plans from 1983 and 1985.[^cat] Details: **[Graveyards and markers →](graveyards-and-markers.md)** and **[Other communities and other burials →](other-communities.md)**.
 
 <p align="center"><a href="images/p116-243.jpg"><img src="images/p116-243.jpg" width="640" alt="A group looking at a stone with a cross mounted on it, 1963"></a><br>
 <sub><b>A group looking at a stone with a cross mounted on it, 1963.</b> Provincial Archives of New Brunswick, P116-243. <a href="https://github.com/Partridge-island/partridge-island-media/blob/main/archives/panb-images/PANB_P116-243.jpg">Full resolution</a></sub></p>
@@ -117,13 +110,11 @@ The full report is on its own page: **[WWII construction and the 19th-century ce
 
 [^c1846]: *New Brunswick Courier*, 23 May 1846: [DFJ entry](https://archives2.gnb.ca/Search/NewspaperVitalStats/Details.aspx?culture=en-CA&guid=2ff03079-0bfa-4d9e-a28a-8d3021d5d5c4).
 [^bg]: Project notes on the burial grounds (working files: `cemetery/burial-grounds.md`) and heritage map features 33–41, citing *Daily Telegraph* 3 Nov 1875; *Telegraph-Journal* 1894, 19 Jul 1924, 1976, 1984, 1997; *Times-Globe* 1933, 1996, 2017; Heritage Resources Saint John, "Where on Partridge Island" sheets (c. 2000–11).
-[^cross]: *Times-Globe* 22 Jun, 7 Oct and 11 Oct 1927; 22 Sep 1930. LAC photograph C-35127. PANB P110-202 and P116-254 to P116-260. PANB Irish Portal item 68. Site records, section 3.4 (McArthur).
+[^cross]: *Times-Globe*, 7 and 11 Oct 1927; *Telegraph-Journal*, 8 and 11 Oct 1927 (links on the [dedication page](dedication-1927.md#sources)); PANB P110-202 and P116-254 to P116-260; PANB Irish Portal item 68; Site records, section 3.4 (McArthur).
 [^ok]: PANB P110-257 and record https://archives.gnb.ca/en-ca/collections/details?level=5&key=906623 ; New Brunswick Museum; CO 188/102 as cited by J. M. Whalen, "Almost as bad as Ireland," *Archivaria* (1980; cited only).
 [^wiki]: "Partridge Island (Saint John County)," Wikipedia. To be checked against primary sources.
 [^cat]: [Archives catalogue](../12-archive-and-sources/archives-catalogue.md): PANB P211\2\12519, P211\2\13531, P211\1\4612.
 [^ww2]: [WWII construction and the 19th-century cemetery](wwii-and-the-cemetery.md); LAC war diary T-16438 ([chapter 5](../05-military-defences/war-diary-1939-1941.md)); McDonald 1978, Parks Canada MRS 388 (cited only).
-
-[^ajc]: Atlantic Jewish Council, "The History of the Jewish Community in Saint John," historical background edited by Katherine Biggs-Craft, Curator of the Saint John Jewish Historical Museum: https://theajc.ca/history/the-jewish-community-of-saint-john/ (read 28 November 2026).
 
 
 ---

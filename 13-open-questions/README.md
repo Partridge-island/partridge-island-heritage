@@ -223,6 +223,17 @@ Identify the *Blanche* and her voyage: her port of departure and line (the mayor
 |---|---|---|---|
 | Q11 | Where the 1940 contract works (fog-alarm building, gun emplacements) s | open | `cemetery` `wwii-defences` `archives-request` |
 | Q19 | Check the ~52 unchecked newspaper "cemetery" hits | open | `cemetery` `newspapers` |
+| Q28 | How tall is the Celtic Cross? (20, 30, 39 or 40 feet) | open | `cemetery` `good-first-task` |
+| Q29 | Was the Celtic Cross taken down in the Second World War and put up again in 1947? | open | `cemetery` `needs-source` `newspapers` |
+| Q30 | PANB P211\2\12519 is dated 1950 but the Jewish marker is reported as dedicated in 1985 | open | `cemetery` `needs-source` |
+| Q31 | The 1927 papers put the Cross at "the southeastern point"; the heritage map puts it west of centre | open | `cemetery` `maps-gis` |
+| Q32 | Verify two secondary-source deaths: Agnes Murphy and William Marks (June 1830) and Thomas H. McGowan (1902) | open | `cemetery` `needs-source` |
+| Q33 | Read the 1983 and 1985 burial-site plans (PANB P211) and Harold Wright's papers on the burial grounds | open | `cemetery` `archives-request` |
+| Q34 | Obtain Parks Canada's 2001 Commemorative Integrity Statement and the HSMBC minutes of 1974, 1983 and 1984 | open | `cemetery` `archives-request` |
+| Q35 | Look for burial registers, church registers and Common Council records of 1847 naming the island's dead | open | `cemetery` `archives-request` |
+| Q36 | Are there any records of Wolastoqey or Mi'kmaw burials on Partridge Island? Consult before publishing | open | `cemetery` `rights-check` |
+| Q37 | Earlier memorials: the 1890s wooden cross, the 1898 Hibernian attempt and the 1908 committee | open | `cemetery` `needs-source` `newspapers` |
+| Q38 | The 1985 reburial: how many remains, from where, and who did it? | open | `cemetery` `archives-request` |
 
 <details>
 <summary>Q11 in detail</summary>
@@ -239,6 +250,84 @@ Check the ~52 unchecked newspaper "cemetery" hits.
 **Notes**
 - **Nov 2026:** Not done. The hits are on Newspapers.com, which needs a subscriber's browser session. The search list was not saved with the project.
 - Next step: re-run the searches listed in the WWII cemetery report and record each hit's page ID and a one-line verdict.
+- **28 Nov 2026 (read-only check, 1939–46):** a separate Newspapers.com search of the Saint John papers for 1939–46 (graves, burial ground, skeleton, excavation, bones) found no relevant hits; see [the 1939–1946 negative results](https://github.com/Partridge-island/partridge-island-research/blob/main/sources/newspaper-transcripts/cemetery-hits/1939-1946_negative_results.md). The ~52 hits of this question are still unchecked and stay open.
+
+</details>
+
+<details>
+<summary>Q28 in detail</summary>
+
+Published heights: 20 ft (Times-Globe 1927; Epoch Times 2014), 30 ft (geocaching page), 40 ft (Legion Magazine 2007; Saltscapes 2021), 12 m (CBC 2017). Measure from the 2025 LiDAR or a ground photograph with a known scale; check whether the 1927 figure is the shaft only.
+
+</details>
+
+<details>
+<summary>Q29 in detail</summary>
+
+One secondary source (a geocaching page repeating Heritage Resources text) says it was taken down for security, that there were calls in 1946–47 to move it to King's Square or the Old Burial Ground, and that the Army re-erected it in 1947 with the plaque facing the other way and a changed foundation. The 1939–46 Newspapers.com check found nothing (first highlighted match per page only). Look for the 1947 Telegraph-Journal / Times-Globe coverage and the Army or DND file.
+
+</details>
+
+<details>
+<summary>Q30 in detail</summary>
+
+The catalogue says: "Three men stand behind the gravestone dedicated to the Jewish immigrants" (1950). The marker is reported dedicated in August 1985 (Saltscapes; geocaching page). Either an earlier stone existed or the catalogue date is wrong. Ask the Saint John Jewish Historical Museum (needs approval) and check the photograph itself.
+
+</details>
+
+<details>
+<summary>Q31 in detail</summary>
+
+Times-Globe 11 Oct 1927: "overlooking the spot where 600 of the plague victims were buried" at the southeastern point. Heritage map feature 33 (2025 LiDAR, OSM) is at 45.237484, -66.055047, on a knoll above the south-shore graveyards. Decide whether the 1927 wording is loose, or whether the Cross was moved.
+
+</details>
+
+<details>
+<summary>Q32 in detail</summary>
+
+Murphy and Marks: Wright, Partridge Island: A Gateway to North America (1995) p. 40, via the 2026 UPEI thesis and New Ireland NB; look for the 1830 Common Council or NB Courier record (the brigs Feronia and Leslie Gault). McGowan: Nellie McGowan's 1902 diary retold in the Telegraph-Journal, 1 Jan 2025; see also Q8. All three are in the names index marked "secondary."
+
+</details>
+
+<details>
+<summary>Q33 in detail</summary>
+
+PANB P211\1\4612 (1983, five burial-site plans, "David Black – Hist. Resources") and P211\2\13531 (1985, four plans with a site map) have not been read. They may show the graveyard boundaries and where the 1985 reburial took place.
+
+</details>
+
+<details>
+<summary>Q34 in detail</summary>
+
+The statement of significance cites them, and the "601 buried in a mass grave" figure and the "area and grave markers of the island's early cemetery" character-defining element come from them. They may describe the cemetery as then understood and any archaeological work. Needs a request to Parks Canada (needs approval).
+
+</details>
+
+<details>
+<summary>Q35 in detail</summary>
+
+No island burial register is known. Candidates: Common Council minutes of 1847 (permission for burials and for Dr Collins's body), Catholic and Anglican registers of Saint John, and colonial correspondence CO 188/101-102. Needs an archive visit or a diocese request (needs approval).
+
+</details>
+
+<details>
+<summary>Q36 in detail</summary>
+
+No source found. The only Indigenous sources are the place name, origin stories, a 1987 report line ("local native legend"), and the Sacobie letter and carvings. A different Partridge Island shell midden (BgDr48, near Deer Island) must not be confused with this island. Consultation with the Wolastoqey Nation and the NB Archaeology and Heritage Branch is a condition of publishing anything on human remains (needs approval).
+
+</details>
+
+<details>
+<summary>Q37 in detail</summary>
+
+Secondary sources only (geocaching page; John Wood blog; Wikipedia), plus Times-Globe 11 Oct 1927 for the failed 1908 committee. Find the 1890s, 1898 and 1908 newspaper reports (Michael F. Mooney; the Ancient Order of Hibernians; Miles E. Agar).
+
+</details>
+
+<details>
+<summary>Q38 in detail</summary>
+
+Wright said bones he found in the 1970s were reburied "halfway between the Catholic and Protestant graveyards" in 1985. No report of numbers or locations has been found. See Q33.
 
 </details>
 
@@ -345,7 +434,7 @@ The question is about the street name only. A 1923 photograph titled "Larry MacL
 |---|---|---|
 | When did quarantine use of the island actually begin: 1785, 1816 or another year? When did it end? | open | [3](../03-quarantine-station-and-1847/README.md) |
 | Which figure for the 1847 dead is best supported, and can a list of names be assembled? | partly: 1846 return and 1847 Emigrant Hospital totals found | [3](../03-quarantine-station-and-1847/README.md#how-many-died), [4](../04-cemeteries-and-memorials/README.md#how-many-are-buried) |
-| Was the Celtic Cross dedicated on 2 or 10 October 1927? | ✅ answered: 10 Oct (newspapers of the time) | [4](../04-cemeteries-and-memorials/README.md#the-celtic-cross) |
+| Was the Celtic Cross dedicated on 2 or 10 October 1927? | ✅ answered: Monday 10 Oct (all the 1927 newspapers; no newspaper gives 2 Oct) | [4](../04-cemeteries-and-memorials/dedication-1927.md) |
 | What are the correct spelling, meaning and Nation of the island's Indigenous name? (Consult Wolastoqey knowledge-keepers.) | open | [1](../01-the-island/README.md#its-names) |
 | Did Champlain name the island? Find the passage in his writings. | open | [1](../01-the-island/README.md#its-names) |
 | When and where did the SS *Beaverhill* go aground? | ✅ answered: off the island Feb 1939; Hillyard's Reef Nov 1944 | [9](../09-wrecks-and-rescues/README.md#wrecks-and-groundings) |

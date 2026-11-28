@@ -2,7 +2,7 @@
 
 This index names the physicians, stewards, nurses, boatmen and caretakers of the quarantine station, the doctors and keeper of the city Emigrant Hospital, and the officials who ran immigration, the lights and the island's works. Their story is in [chapter 3](../03-quarantine-station-and-1847/README.md) and [chapter 7](../07-people-and-island-life/README.md).
 
-**62 entries.** Download or search the full table as a spreadsheet: [`staff_and_officials.csv`](https://github.com/Partridge-island/partridge-island-data/blob/main/data/names/staff_and_officials.csv) in the data repository.
+**63 entries.** Download or search the full table as a spreadsheet: [`staff_and_officials.csv`](https://github.com/Partridge-island/partridge-island-data/blob/main/data/names/staff_and_officials.csv) in the data repository.
 
 > [!NOTE]
 > **Sources and how reliable they are.**
@@ -80,6 +80,7 @@ This index names the physicians, stewards, nurses, boatmen and caretakers of the
 | **Harding** | William Stenning | W. S. Harding; "Dr W. Harding" | physician; went to the island with Dr Collins in 1847 and survived typhus; did the Health Officer's duties for three months from August 1847, when Dr G. J. Harding fell ill, at £75 a month; assistant from 1868; quarantine physician from 1874 into the 1890s | 1847–1890s |  |  | [RS555 letters 1847; PANB RS555 B1c2b, F16226 frames 0132–0137; Daily Telegraph 9 Jun 1894][s12] |
 | **Hargrove** | Frederick | Fred; "Hargrave" | assistant caretaker (cottage built for him 1913); captain of the quarantine boat 1924; planted 50 trees in 1923 | 1913–1924 |  |  | [Standard 13 Dec 1913; Telegraph-Journal 19 Jul 1924][s12] |
 | **Hargrove** | Jim |  | hospital steward (Wikipedia list) | early 1900s |  |  | [Wikipedia, via keeper research tables][s11] |
+| **Harrison** | Mrs (mother of Morton L. Harrison) |  | came out on a fever ship in 1847, caught typhus, recovered and stayed on the island to nurse the sick with Dr Collins, according to her son in 1927 (first name not given) | 1847 |  |  | [Times-Globe 13 Oct 1927 p. 20 ("Helped to Nurse the Sick on Island")][s16] |
 | **Hazen** | R. L. | "Hon. R. L. Hazen" | named in the 1853 letters | 1853 |  |  | [RS555 letters, frames 0089, 0091][s6] |
 | **Henry** | Joseph |  | secretary of the Smithsonian Institution; visited the light and fog alarm and noted three men employed | 1866 |  |  | [Joseph Henry notebook (Smithsonian Archives)][s11] |
 
@@ -107,7 +108,7 @@ This index names the physicians, stewards, nurses, boatmen and caretakers of the
 | **McGowan** | James | "McGowan, the Steward" (1847) | nurse and steward at the quarantine station on Partridge Island, 1 May–15 Oct 1849 (168 days at 6/3), certified by Dr G. J. Harding. Perhaps the same man as the "McGowan, the Steward" who stayed on the island with his wife and the few patients too ill to move when the station was broken up in early November 1847 (NB Courier 6 Nov 1847, PANB Irish Portal newspaper item 735). Possibly the James McGowan "of Partridge Island" (d. before 1879) in the other-people list (not confirmed) | 1847–1849 |  |  | [PANB RS555 B1c2b, F16226 frames 0149–0150; NB Courier 6 Nov 1847][s9] |
 | **McGowan** | Thomas H. | Thos. H. McGowan | assistant to keeper Wilson, then quarantine steward; lived in the doctor's house; married on the island in 1860 | 1860–1894 |  |  | [Daily Telegraph 9 Jun 1894; Telegraph-Journal 19 Jul 1924][s12] |
 | **Mitchell** | Dr |  | doctor named in Perley's letter of 6 Aug 1847 | 1847 |  |  | [RS555 B1c2a, frame 0064][s6] |
-| **Morris** | — | "Chief Morris" | engineer; superintended placing the second fog whistle on the island about 1883 | c. 1883 |  |  | [DFJ 29 Jan 1889][s16] |
+| **Morris** | — | "Chief Morris" | engineer; superintended placing the second fog whistle on the island about 1883 | c. 1883 |  |  | [DFJ 29 Jan 1889][s17] |
 | **Murphy** | Dr |  | claimed about £20 still due for medicine and attendance on the island. Given name not stated | 1847 |  |  | [PANB RS555 B1c2b, F16226 frame 0134][s9] |
 
 ### O
@@ -123,9 +124,9 @@ This index names the physicians, stewards, nurses, boatmen and caretakers of the
 |---|---|---|---|---|---|---|---|
 | **Paddock** | John |  | doctor of the city Emigrant Hospital from mid-August 1847; Visiting Physician | 1847 |  |  | [RS555 B1c3, frame 0173][s4] |
 | **Partelow** | John R. | "Hon. J. R. Partelow" | Mayor of Saint John (1847); reported on the doctors' service on the island in 1847 and asked for the warrants; later received McAvity's letters about the island accounts | 1847; 1852–1853 |  |  | [RS555 letters; PANB RS555 B1c2b, F16226 frames 0132–0138, 0153, 0156][s6] |
-| **Perkins** | A. R. |  | chaplain, 3rd (NB) Coast Regiment; watched the HDC 15 disaster from the island | 1940–1943 |  |  | [war diary; HDC 15 accounts][s17] |
+| **Perkins** | A. R. |  | chaplain, 3rd (NB) Coast Regiment; watched the HDC 15 disaster from the island | 1940–1943 |  |  | [war diary; HDC 15 accounts][s18] |
 | **Perley** | Moses Henry | M. H. Perley | H.M. Government Emigration Officer at Saint John; wrote most of the letters about the island; signed the 1847 return of money and effects | 1843–1850s |  |  | [RS555 letters; Irish Portal item 42][s6] |
-| **Peters** | George P. |  | Visiting Physician, listed with Boyd and Harding | 1843 |  |  | [NB Almanack for 1843][s18] |
+| **Peters** | George P. |  | Visiting Physician, listed with Boyd and Harding | 1843 |  |  | [NB Almanack for 1843][s19] |
 
 ### R
 
@@ -143,7 +144,7 @@ This index names the physicians, stewards, nurses, boatmen and caretakers of the
 | **Saunders** | J. S. |  | Provincial Secretary; received the island letters | 1846–1849 |  |  | [RS555 letters][s6] |
 | **Smith** | Alderman |  | "Alderman and Commissioner Smith", Alms House commissioner; probably William O. Smith, Commissioner of the Alms House in the 1847 accounts (not confirmed) | 1847 |  |  | [Irish Portal items 10–11][s3] |
 | **Smith** | William O. | Wm. O. Smith; W. O. Smith | Commissioner of the Alms House, Saint John; kept the accounts for sick and destitute emigrants on Partridge Island (provisions, clothes, medicines, coffins, nurses' and carriers' wages, May–June 1847: £423.19.11) and for 1854; also supplied small stores for the island hospitals in 1854 | 1847–1855 |  |  | [PANB RS555 B1c2b, F16226 frames 0130, 0143, 0160, 0163, 0167][s9] |
-| **Stuart** | C. J. |  | Capt., naval officer in charge of the port | 1943 |  |  | [Times-Globe 16 Apr 1943][s19] |
+| **Stuart** | C. J. |  | Capt., naval officer in charge of the port | 1943 |  |  | [Times-Globe 16 Apr 1943][s20] |
 
 ### T
 
@@ -178,13 +179,14 @@ This index names the physicians, stewards, nurses, boatmen and caretakers of the
 [s13]: https://archives2.gnb.ca/Search/NewspaperVitalStats/Details.aspx?culture=en-CA&guid=0343101e-9978-4093-bfbb-809222192065
 [s14]: https://archives2.gnb.ca/Search/NewspaperVitalStats/Details.aspx?culture=en-CA&guid=2414c1f6-9feb-4f5b-8346-d8a490b63787
 [s15]: https://archives2.gnb.ca/Search/NewspaperVitalStats/Details.aspx?culture=en-CA&guid=fb3e2a4c-741d-4574-be46-03f562f1aef8
-[s16]: https://archives2.gnb.ca/Search/NewspaperVitalStats/Details.aspx?culture=en-CA&guid=1b359243-c645-48a7-95ae-a58f11a91486
-[s17]: ../05-military-defences/README.md#chaplains-and-church-services
-[s18]: https://www.canadiana.ca/view/oocihm.39608/39
-[s19]: ../08-drownings/README.md
+[s16]: https://www.newspapers.com/image/1111917840/
+[s17]: https://archives2.gnb.ca/Search/NewspaperVitalStats/Details.aspx?culture=en-CA&guid=1b359243-c645-48a7-95ae-a58f11a91486
+[s18]: ../05-military-defences/README.md#chaplains-and-church-services
+[s19]: https://www.canadiana.ca/view/oocihm.39608/39
+[s20]: ../08-drownings/README.md
 
 
 ---
 
-<p align="center"><a href="README.md">↑ Names</a> &nbsp;·&nbsp; <a href="../14-researchers-and-credits/README.md">← 14. Researchers &amp; Credits</a> &nbsp;·&nbsp; <a href="../README.md#contents">Contents</a></p>
+<p align="center"><a href="README.md">↑ Names</a> &nbsp;·&nbsp; <a href="../14-researchers-and-credits/README.md">← 14. Researchers &amp; Credits</a> &nbsp;·&nbsp; <a href="../README.md#contents">Contents</a> &nbsp;·&nbsp; <a href="../16-biographies/README.md">16. Island Biographies →</a></p>
 

@@ -2,7 +2,7 @@
 
 This index names the soldiers of the island garrison. Most come from the war diary of the 3rd (New Brunswick) Coast Brigade, Royal Canadian Artillery, September 1939 to October 1941, which records postings, promotions, courses and duties at the Partridge Island battery. A few earlier soldiers come from newspapers and the military chapter. See [chapter 5](../05-military-defences/README.md) and [the war diary](../05-military-defences/war-diary-1939-1941.md).
 
-**202 entries.** Download or search the full table as a spreadsheet: [`soldiers_and_garrison.csv`](https://github.com/Partridge-island/partridge-island-data/blob/main/data/names/soldiers_and_garrison.csv) in the data repository.
+**203 entries.** Download or search the full table as a spreadsheet: [`soldiers_and_garrison.csv`](https://github.com/Partridge-island/partridge-island-data/blob/main/data/names/soldiers_and_garrison.csv) in the data repository.
 
 > [!NOTE]
 > **Sources and how reliable they are.**
@@ -160,86 +160,87 @@ This index names the soldiers of the island garrison. Most come from the war dia
 | **Kay** | O. |  | Sergeant, 3rd (NB) Coast Brigade/Regiment RCA; named on 3 diary pages | Sep 1939–Oct 1941 |  |  | [LAC war diary (machine-read, check the scan): T-16438 p.0685, T-16438 p.0760, T-16438 p.0867][s79] |
 | **Keith** | J.F. |  | Gunner, 3rd (NB) Coast Brigade/Regiment RCA; named on 2 diary pages | Sep 1939–Oct 1941 |  |  | [LAC war diary (machine-read, check the scan): T-16438 p.0743, T-16438 p.0792][s59] |
 | **Kelley** | L. |  | Sergeant, 3rd (NB) Coast Brigade/Regiment RCA; named on 6 diary pages | Sep 1939–Oct 1941 |  |  | [LAC war diary (machine-read, check the scan): T-16438 p.1892, T-16439 p.0034, T-16439 p.0121, T-16439 p.0133, T-16439 p.0203, T-16439 p.0270][s80] |
-| **Kyle** | W.H. |  | Bombardier, 3rd (NB) Coast Brigade/Regiment RCA; regimental no. G14057; named on 1 diary page | Sep 1939–Oct 1941 |  |  | [LAC war diary (machine-read, check the scan): T-16438 p.0791][s81] |
+| **Kennedy** | Keltie S. | Keltie Samuel Kennedy | Gunner, 7th Overseas (later 6th Canadian) Siege Battery; guard duty on the island, spring 1916; his personal war diary, 1916–19, is in the 8th Hussars Museum | 1916 |  |  | [8th Hussars Association, "Kennedy"; 8th Hussars Museum finding aid 09.14.00][s81] · **[diary](../16-biographies/diaries-and-journals.md#keltie-s-kennedy-1916)** |
+| **Kyle** | W.H. |  | Bombardier, 3rd (NB) Coast Brigade/Regiment RCA; regimental no. G14057; named on 1 diary page | Sep 1939–Oct 1941 |  |  | [LAC war diary (machine-read, check the scan): T-16438 p.0791][s82] |
 
 ### L
 
 | Surname | Given names | Variants | Role / details | Date(s) | Ship | Age / origin | Source |
 |---|---|---|---|---|---|---|---|
-| **Lawson** | B.A. |  | Gunner, 3rd (NB) Coast Brigade/Regiment RCA; regimental no. G13063; named on 1 diary page | Sep 1939–Oct 1941 |  |  | [LAC war diary (machine-read, check the scan): T-16438 p.1140][s82] |
+| **Lawson** | B.A. |  | Gunner, 3rd (NB) Coast Brigade/Regiment RCA; regimental no. G13063; named on 1 diary page | Sep 1939–Oct 1941 |  |  | [LAC war diary (machine-read, check the scan): T-16438 p.1140][s83] |
 | **Lawson** | E.A. |  | Gunner, 3rd (NB) Coast Brigade/Regiment RCA; named on 2 diary pages | Sep 1939–Oct 1941 |  |  | [LAC war diary (machine-read, check the scan): T-16438 p.0727, T-16438 p.1862][s38] |
-| **Lawton** | K.P. |  | Captain, Lieutenant, 3rd (NB) Coast Brigade/Regiment RCA; named on 15 diary pages | Sep 1939–Oct 1941 |  |  | [LAC war diary (machine-read, check the scan): T-16438 p.0669, T-16438 p.0694, T-16438 p.0696, T-16438 p.0720, T-16438 p.0732, T-16438 p.0742 …][s83] |
+| **Lawton** | K.P. |  | Captain, Lieutenant, 3rd (NB) Coast Brigade/Regiment RCA; named on 15 diary pages | Sep 1939–Oct 1941 |  |  | [LAC war diary (machine-read, check the scan): T-16438 p.0669, T-16438 p.0694, T-16438 p.0696, T-16438 p.0720, T-16438 p.0732, T-16438 p.0742 …][s84] |
 | **Leary** | S.S. |  | Gunner, 3rd (NB) Coast Brigade/Regiment RCA; regimental no. G12053; named on 1 diary page | Sep 1939–Oct 1941 |  |  | [LAC war diary (machine-read, check the scan): T-16438 p.0735][s56] |
-| **Lewis** | A.L. |  | Gunner, 3rd (NB) Coast Brigade/Regiment RCA; regimental no. G13171; named on 1 diary page | Sep 1939–Oct 1941 |  |  | [LAC war diary (machine-read, check the scan): T-16438 p.1129][s84] |
-| **Lewis** | C.A. |  | Gunner, 3rd (NB) Coast Brigade/Regiment RCA; regimental no. G12054; named on 2 diary pages | Sep 1939–Oct 1941 |  |  | [LAC war diary (machine-read, check the scan): T-16438 p.0736, T-16438 p.0832][s85] |
-| **Little** | H.D. |  | Gunner, 3rd (NB) Coast Brigade/Regiment RCA; regimental no. G3143; named on 1 diary page | Sep 1939–Oct 1941 |  |  | [LAC war diary (machine-read, check the scan): T-16438 p.1162][s86] |
+| **Lewis** | A.L. |  | Gunner, 3rd (NB) Coast Brigade/Regiment RCA; regimental no. G13171; named on 1 diary page | Sep 1939–Oct 1941 |  |  | [LAC war diary (machine-read, check the scan): T-16438 p.1129][s85] |
+| **Lewis** | C.A. |  | Gunner, 3rd (NB) Coast Brigade/Regiment RCA; regimental no. G12054; named on 2 diary pages | Sep 1939–Oct 1941 |  |  | [LAC war diary (machine-read, check the scan): T-16438 p.0736, T-16438 p.0832][s86] |
+| **Little** | H.D. |  | Gunner, 3rd (NB) Coast Brigade/Regiment RCA; regimental no. G3143; named on 1 diary page | Sep 1939–Oct 1941 |  |  | [LAC war diary (machine-read, check the scan): T-16438 p.1162][s87] |
 
 ### M
 
 | Surname | Given names | Variants | Role / details | Date(s) | Ship | Age / origin | Source |
 |---|---|---|---|---|---|---|---|
-| **MacBeath** | S.L. | Mabeath S.L. (OCR); Mebeath S.L. (OCR) | Gunner, 3rd (NB) Coast Brigade/Regiment RCA; regimental no. G13095; named on 2 diary pages | Sep 1939–Oct 1941 |  |  | [LAC war diary (machine-read, check the scan): T-16438 p.0710, T-16438 p.0745][s87] |
-| **MacLaren** | David Laurence (Larry) | D. L. MacLaren; D.L. MacLaren; Larry MacLaren | Lieutenant, 6th Canadian Siege Battery (formed on Partridge Island, Mar 1916); CEF artillery 1916–17; wounded at Vimy Ridge; founded the Byng Boys' Club, 1919; 52nd Mayor of Saint John, 1936–40; Minister of National Revenue, Apr 1945; 20th Lieutenant-Governor of New Brunswick, 1945–58; 60th Mayor of Saint John, 1958–60. The 1923 photograph titled "Larry MacLaren's Dugout" (PANB P116-52) shows a dugout-style room in the basement of his house at 101 Coburg Street, Saint John, not a structure on the island. Fuller profile in [chapter 5](../05-military-defences/README.md#david-laurence-larry-maclaren). | 1893–1960; on the island 1916; reunion 1953 |  |  | [Telegraph-Journal, 27 Jul 1953, p. 14; PANB P116-52, P116-108, P116-139; Wikipedia; Find a Grave memorial 203369591; oral account from the child of a former member of MacLaren's household staff, communicated to the heritage group, Nov 2026][s143] |
-| **MacLaren** | J.A. | Maolaren J.A. (OCR) | Lieutenant, 3rd (NB) Coast Brigade/Regiment RCA; named on 3 diary pages | Sep 1939–Oct 1941 |  |  | [LAC war diary (machine-read, check the scan): T-16439 p.0020, T-16439 p.0103, T-16439 p.0237][s88] |
+| **MacBeath** | S.L. | Mabeath S.L. (OCR); Mebeath S.L. (OCR) | Gunner, 3rd (NB) Coast Brigade/Regiment RCA; regimental no. G13095; named on 2 diary pages | Sep 1939–Oct 1941 |  |  | [LAC war diary (machine-read, check the scan): T-16438 p.0710, T-16438 p.0745][s88] |
+| **MacLaren** | David Laurence (Larry) | D. L. MacLaren; D.L. MacLaren; Larry MacLaren | Lieutenant, 6th Canadian Siege Battery (formed on Partridge Island, Mar 1916); CEF artillery 1916–17; wounded at Vimy Ridge; founded the Byng Boys' Club, 1919; 52nd Mayor of Saint John, 1936–40; Minister of National Revenue, Apr 1945; 20th Lieutenant-Governor of New Brunswick, 1945–58; 60th Mayor of Saint John, 1958–60; the 1923 photograph titled "Larry MacLaren's Dugout" (PANB P116-52) shows a dugout-style room in the basement of his house at 101 Coburg Street, Saint John, not a structure on the island | 1893–1960; on the island 1916; reunion 1953 |  |  | [Telegraph-Journal, 27 Jul 1953, p. 14; PANB P116-52, P116-108, P116-139; Wikipedia; Find a Grave memorial 203369591; oral account from the child of a former member of MacLaren's household staff, communicated to the heritage group, Nov 2026][s89] · **[biography](../16-biographies/david-laurence-maclaren.md)** |
+| **MacLaren** | J.A. | Maolaren J.A. (OCR) | Lieutenant, 3rd (NB) Coast Brigade/Regiment RCA; named on 3 diary pages | Sep 1939–Oct 1941 |  |  | [LAC war diary (machine-read, check the scan): T-16439 p.0020, T-16439 p.0103, T-16439 p.0237][s90] |
 | **Marchbank** | B.L. | Marohbank B.L. (OCR) | Gunner, 3rd (NB) Coast Brigade/Regiment RCA; regimental no. G12225; named on 1 diary page | Sep 1939–Oct 1941 |  |  | [LAC war diary (machine-read, check the scan): T-16438 p.1116][s40] |
-| **Marr** | K. |  | Gunner, 3rd (NB) Coast Brigade/Regiment RCA; named on 8 diary pages | Sep 1939–Oct 1941 |  |  | [LAC war diary (machine-read, check the scan): T-16438 p.1805, T-16438 p.1818, T-16439 p.0046, T-16439 p.0074, T-16439 p.0147, T-16439 p.0211 …][s89] |
-| **Marr** | T. |  | Gunner, 3rd (NB) Coast Brigade/Regiment RCA; named on 7 diary pages | Sep 1939–Oct 1941 |  |  | [LAC war diary (machine-read, check the scan): T-16438 p.1790, T-16438 p.1808, T-16438 p.1884, T-16439 p.0023, T-16439 p.0058, T-16439 p.0074 …][s90] |
+| **Marr** | K. |  | Gunner, 3rd (NB) Coast Brigade/Regiment RCA; named on 8 diary pages | Sep 1939–Oct 1941 |  |  | [LAC war diary (machine-read, check the scan): T-16438 p.1805, T-16438 p.1818, T-16439 p.0046, T-16439 p.0074, T-16439 p.0147, T-16439 p.0211 …][s91] |
+| **Marr** | T. |  | Gunner, 3rd (NB) Coast Brigade/Regiment RCA; named on 7 diary pages | Sep 1939–Oct 1941 |  |  | [LAC war diary (machine-read, check the scan): T-16438 p.1790, T-16438 p.1808, T-16438 p.1884, T-16439 p.0023, T-16439 p.0058, T-16439 p.0074 …][s92] |
 | **Martin** | D. |  | Lance-Bombardier, 3rd (NB) Coast Brigade/Regiment RCA; regimental no. G12164; named on 1 diary page | Sep 1939–Oct 1941 |  |  | [LAC war diary (machine-read, check the scan): T-16439 p.0392][s64] |
 | **Martin** | E. |  | Gunner, 3rd (NB) Coast Brigade/Regiment RCA; regimental no. G14075; named on 1 diary page | Sep 1939–Oct 1941 |  |  | [LAC war diary (machine-read, check the scan): T-16438 p.0753][s8] |
-| **Martin** | R. |  | Gunner, 3rd (NB) Coast Brigade/Regiment RCA; regimental no. G14074; named on 1 diary page | Sep 1939–Oct 1941 |  |  | [LAC war diary (machine-read, check the scan): T-16438 p.0888][s91] |
+| **Martin** | R. |  | Gunner, 3rd (NB) Coast Brigade/Regiment RCA; regimental no. G14074; named on 1 diary page | Sep 1939–Oct 1941 |  |  | [LAC war diary (machine-read, check the scan): T-16438 p.0888][s93] |
 | **Martz** | A. |  | Gunner, 3rd (NB) Coast Brigade/Regiment RCA; named on 2 diary pages | Sep 1939–Oct 1941 |  |  | [LAC war diary (machine-read, check the scan): T-16439 p.0115, T-16439 p.0317][s35] |
-| **McAvity** | G. | McA G. (OCR); Mea G. (OCR); Meavity G. (OCR); Moa G. (OCR); Moavity G. (OCR); Moivity G. (OCR) | Second Lieutenant, Lieutenant, 3rd (NB) Coast Brigade/Regiment RCA; named on 47 diary pages | Sep 1939–Oct 1941 |  |  | [LAC war diary (machine-read, check the scan): T-16438 p.0681, T-16438 p.0700, T-16438 p.0709, T-16438 p.0737, T-16438 p.0747, T-16438 p.0766 …][s92] |
-| **McAvity** | J.M. | Meavity J. (OCR); Meavity J.M. (OCR); Moavity J.M. (OCR); Moivity J.M. (OCR); Movity J.M. (OCR) | Lieutenant, 3rd (NB) Coast Brigade/Regiment RCA; named on 33 diary pages | Sep 1939–Oct 1941 |  |  | [LAC war diary (machine-read, check the scan): T-16438 p.0774, T-16438 p.0792, T-16438 p.0807, T-16438 p.0809, T-16438 p.0817, T-16438 p.0828 …][s93] |
-| **McBride** | J.D. | Mebride J.D. (OCR) | Gunner, Lance-Bombardier, 3rd (NB) Coast Brigade/Regiment RCA; regimental no. G14108; named on 2 diary pages | Sep 1939–Oct 1941 |  |  | [LAC war diary (machine-read, check the scan): T-16438 p.0720, T-16438 p.0780][s94] |
+| **McAvity** | G. | McA G. (OCR); Mea G. (OCR); Meavity G. (OCR); Moa G. (OCR); Moavity G. (OCR); Moivity G. (OCR) | Second Lieutenant, Lieutenant, 3rd (NB) Coast Brigade/Regiment RCA; named on 47 diary pages | Sep 1939–Oct 1941 |  |  | [LAC war diary (machine-read, check the scan): T-16438 p.0681, T-16438 p.0700, T-16438 p.0709, T-16438 p.0737, T-16438 p.0747, T-16438 p.0766 …][s94] |
+| **McAvity** | J.M. | Meavity J. (OCR); Meavity J.M. (OCR); Moavity J.M. (OCR); Moivity J.M. (OCR); Movity J.M. (OCR) | Lieutenant, 3rd (NB) Coast Brigade/Regiment RCA; named on 33 diary pages | Sep 1939–Oct 1941 |  |  | [LAC war diary (machine-read, check the scan): T-16438 p.0774, T-16438 p.0792, T-16438 p.0807, T-16438 p.0809, T-16438 p.0817, T-16438 p.0828 …][s95] |
+| **McBride** | J.D. | Mebride J.D. (OCR) | Gunner, Lance-Bombardier, 3rd (NB) Coast Brigade/Regiment RCA; regimental no. G14108; named on 2 diary pages | Sep 1939–Oct 1941 |  |  | [LAC war diary (machine-read, check the scan): T-16438 p.0720, T-16438 p.0780][s96] |
 | **McCarron** | J. | Mecarron J. (OCR); Mecarron J.G. (OCR) | Gunner, 3rd (NB) Coast Brigade/Regiment RCA; regimental no. G12095; named on 2 diary pages | Sep 1939–Oct 1941 |  |  | [LAC war diary (machine-read, check the scan): T-16438 p.0721, T-16438 p.0733][s39] |
 | **McCormack** | J.G. | McComaok J.G. (OCR) | Gunner, 3rd (NB) Coast Brigade/Regiment RCA; regimental no. G13075; named on 1 diary page | Sep 1939–Oct 1941 |  |  | [LAC war diary (machine-read, check the scan): T-16438 p.0749][s53] |
-| **McCrone** | D.R. | Mecrone D.R. (OCR) | Gunner, 3rd (NB) Coast Brigade/Regiment RCA; named on 2 diary pages | Sep 1939–Oct 1941 |  |  | [LAC war diary (machine-read, check the scan): T-16439 p.0043, T-16439 p.0131][s95] |
-| **McGeorge** | H. | Megeorge H. (OCR) | Gunner, 3rd (NB) Coast Brigade/Regiment RCA; named on 3 diary pages | Sep 1939–Oct 1941 |  |  | [LAC war diary (machine-read, check the scan): T-16439 p.0028, T-16439 p.0029, T-16439 p.0081][s96] |
-| **McKee** | C. | Mekee C. (OCR) | Gunner, 3rd (NB) Coast Brigade/Regiment RCA; named on 2 diary pages | Sep 1939–Oct 1941 |  |  | [LAC war diary (machine-read, check the scan): T-16439 p.0058, T-16439 p.0089][s97] |
-| **McKee** | R. | Mekee R. (OCR) | Gunner, 3rd (NB) Coast Brigade/Regiment RCA; named on 6 diary pages | Sep 1939–Oct 1941 |  |  | [LAC war diary (machine-read, check the scan): T-16439 p.0044, T-16439 p.0088, T-16439 p.0091, T-16439 p.0125, T-16439 p.0238, T-16439 p.0260][s98] |
-| **McKiel** | M. | Mekiel M. (OCR) | Lance-Bombardier, 3rd (NB) Coast Brigade/Regiment RCA; regimental no. G12107; named on 1 diary page | Sep 1939–Oct 1941 |  |  | [LAC war diary (machine-read, check the scan): T-16439 p.0391][s99] |
-| **McKinnon** | F.A. | Mekinnon F.A. (OCR) | Lieutenant, 3rd (NB) Coast Brigade/Regiment RCA; named on 7 diary pages | Sep 1939–Oct 1941 |  |  | [LAC war diary (machine-read, check the scan): T-16438 p.0714, T-16438 p.0723, T-16438 p.0725, T-16438 p.0735, T-16438 p.0736, T-16438 p.0744 …][s100] |
-| **McLaughlin** | A. |  | Gunner, 3rd (NB) Coast Brigade/Regiment RCA; regimental no. G4063; named on 1 diary page | Sep 1939–Oct 1941 |  |  | [LAC war diary (machine-read, check the scan): T-16438 p.0771][s101] |
-| **McLean** | D.F. | McLoan D.F. (OCR) | Lieutenant, 3rd (NB) Coast Brigade/Regiment RCA; named on 2 diary pages | Sep 1939–Oct 1941 |  |  | [LAC war diary (machine-read, check the scan): T-16438 p.1131, T-16438 p.1138][s102] |
+| **McCrone** | D.R. | Mecrone D.R. (OCR) | Gunner, 3rd (NB) Coast Brigade/Regiment RCA; named on 2 diary pages | Sep 1939–Oct 1941 |  |  | [LAC war diary (machine-read, check the scan): T-16439 p.0043, T-16439 p.0131][s97] |
+| **McGeorge** | H. | Megeorge H. (OCR) | Gunner, 3rd (NB) Coast Brigade/Regiment RCA; named on 3 diary pages | Sep 1939–Oct 1941 |  |  | [LAC war diary (machine-read, check the scan): T-16439 p.0028, T-16439 p.0029, T-16439 p.0081][s98] |
+| **McKee** | C. | Mekee C. (OCR) | Gunner, 3rd (NB) Coast Brigade/Regiment RCA; named on 2 diary pages | Sep 1939–Oct 1941 |  |  | [LAC war diary (machine-read, check the scan): T-16439 p.0058, T-16439 p.0089][s99] |
+| **McKee** | R. | Mekee R. (OCR) | Gunner, 3rd (NB) Coast Brigade/Regiment RCA; named on 6 diary pages | Sep 1939–Oct 1941 |  |  | [LAC war diary (machine-read, check the scan): T-16439 p.0044, T-16439 p.0088, T-16439 p.0091, T-16439 p.0125, T-16439 p.0238, T-16439 p.0260][s100] |
+| **McKiel** | M. | Mekiel M. (OCR) | Lance-Bombardier, 3rd (NB) Coast Brigade/Regiment RCA; regimental no. G12107; named on 1 diary page | Sep 1939–Oct 1941 |  |  | [LAC war diary (machine-read, check the scan): T-16439 p.0391][s101] |
+| **McKinnon** | F.A. | Mekinnon F.A. (OCR) | Lieutenant, 3rd (NB) Coast Brigade/Regiment RCA; named on 7 diary pages | Sep 1939–Oct 1941 |  |  | [LAC war diary (machine-read, check the scan): T-16438 p.0714, T-16438 p.0723, T-16438 p.0725, T-16438 p.0735, T-16438 p.0736, T-16438 p.0744 …][s102] |
+| **McLaughlin** | A. |  | Gunner, 3rd (NB) Coast Brigade/Regiment RCA; regimental no. G4063; named on 1 diary page | Sep 1939–Oct 1941 |  |  | [LAC war diary (machine-read, check the scan): T-16438 p.0771][s103] |
+| **McLean** | D.F. | McLoan D.F. (OCR) | Lieutenant, 3rd (NB) Coast Brigade/Regiment RCA; named on 2 diary pages | Sep 1939–Oct 1941 |  |  | [LAC war diary (machine-read, check the scan): T-16438 p.1131, T-16438 p.1138][s104] |
 | **McMahon** | G.D. | Mamahon G.D. (OCR) | Gunner, 3rd (NB) Coast Brigade/Regiment RCA; regimental no. G14096; named on 2 diary pages | Sep 1939–Oct 1941 |  |  | [LAC war diary (machine-read, check the scan): T-16438 p.0753, T-16438 p.0816][s8] |
 | **McRitchie** | L. | McRitohio L. (OCR) | Gunner, 3rd (NB) Coast Brigade/Regiment RCA; regimental no. G14142; named on 1 diary page | Sep 1939–Oct 1941 |  |  | [LAC war diary (machine-read, check the scan): T-16438 p.1197][s73] |
 | **Mercer** | J. | Meroer J. (OCR); Meroor J. (OCR); Morocr J. (OCR); Moroor J. (OCR) | Lance-Sergeant, Lieutenant, Sergeant, 3rd (NB) Coast Brigade/Regiment RCA; regimental no. G12003, G12005; named on 19 diary pages | Sep 1939–Oct 1941 |  |  | [LAC war diary (machine-read, check the scan): T-16438 p.0694, T-16438 p.0723, T-16438 p.0724, T-16438 p.0760, T-16438 p.0770, T-16438 p.0812 …][s63] |
 | **Merritt** | C.M. |  | Lieutenant, 3rd (NB) Coast Brigade/Regiment RCA; named on 22 diary pages | Sep 1939–Oct 1941 |  |  | [LAC war diary (machine-read, check the scan): T-16438 p.0679, T-16438 p.0687, T-16438 p.0698, T-16438 p.0714, T-16438 p.0721, T-16438 p.0723 …][s72] |
 | **Miller** | D.L. |  | Gunner, Lance-Sergeant, Sergeant, 3rd (NB) Coast Brigade/Regiment RCA; named on 5 diary pages | Sep 1939–Oct 1941 |  |  | [LAC war diary (machine-read, check the scan): T-16438 p.0743, T-16439 p.0072, T-16439 p.0073, T-16439 p.0087, T-16439 p.0107][s59] |
 | **Montague** | G.V. |  | Gunner, 3rd (NB) Coast Brigade/Regiment RCA; regimental no. G14082; named on 2 diary pages | Sep 1939–Oct 1941 |  |  | [LAC war diary (machine-read, check the scan): T-16438 p.0733, T-16438 p.0742][s3] |
-| **Moore** | A.F. |  | Gunner, 3rd (NB) Coast Brigade/Regiment RCA; regimental no. G13084; named on 1 diary page | Sep 1939–Oct 1941 |  |  | [LAC war diary (machine-read, check the scan): T-16438 p.1324][s103] |
+| **Moore** | A.F. |  | Gunner, 3rd (NB) Coast Brigade/Regiment RCA; regimental no. G13084; named on 1 diary page | Sep 1939–Oct 1941 |  |  | [LAC war diary (machine-read, check the scan): T-16438 p.1324][s105] |
 | **Morrell** | G. |  | Sergeant, 3rd (NB) Coast Brigade/Regiment RCA; named on 5 diary pages | Sep 1939–Oct 1941 |  |  | [LAC war diary (machine-read, check the scan): T-16438 p.0694, T-16438 p.0696, T-16438 p.0735, T-16438 p.0750, T-16438 p.0904][s63] |
 | **Moulden** | G. |  | Gunner, 3rd (NB) Coast Brigade/Regiment RCA; regimental no. G14105; named on 1 diary page | Sep 1939–Oct 1941 |  |  | [LAC war diary (machine-read, check the scan): T-16438 p.0712][s13] |
-| **Murray** | C.H. | Mirray C.H. (OCR) | Gunner, 3rd (NB) Coast Brigade/Regiment RCA; regimental no. G12179; named on 1 diary page | Sep 1939–Oct 1941 |  |  | [LAC war diary (machine-read, check the scan): T-16438 p.1098][s104] |
-| **Murray** | N. |  | Gunner, 3rd (NB) Coast Brigade/Regiment RCA; regimental no. G13094; named on 1 diary page | Sep 1939–Oct 1941 |  |  | [LAC war diary (machine-read, check the scan): T-16438 p.0885][s105] |
+| **Murray** | C.H. | Mirray C.H. (OCR) | Gunner, 3rd (NB) Coast Brigade/Regiment RCA; regimental no. G12179; named on 1 diary page | Sep 1939–Oct 1941 |  |  | [LAC war diary (machine-read, check the scan): T-16438 p.1098][s106] |
+| **Murray** | N. |  | Gunner, 3rd (NB) Coast Brigade/Regiment RCA; regimental no. G13094; named on 1 diary page | Sep 1939–Oct 1941 |  |  | [LAC war diary (machine-read, check the scan): T-16438 p.0885][s107] |
 
 ### N
 
 | Surname | Given names | Variants | Role / details | Date(s) | Ship | Age / origin | Source |
 |---|---|---|---|---|---|---|---|
-| **Nice** | M.F. | Nice N.F. (OCR) | Gunner, 3rd (NB) Coast Brigade/Regiment RCA; regimental no. G12064; named on 2 diary pages | Sep 1939–Oct 1941 |  |  | [LAC war diary (machine-read, check the scan): T-16438 p.0879, T-16438 p.1025][s106] |
+| **Nice** | M.F. | Nice N.F. (OCR) | Gunner, 3rd (NB) Coast Brigade/Regiment RCA; regimental no. G12064; named on 2 diary pages | Sep 1939–Oct 1941 |  |  | [LAC war diary (machine-read, check the scan): T-16438 p.0879, T-16438 p.1025][s108] |
 | **Nice** | R.E. |  | Gunner, 3rd (NB) Coast Brigade/Regiment RCA; regimental no. G12036; named on 1 diary page | Sep 1939–Oct 1941 |  |  | [LAC war diary (machine-read, check the scan): T-16438 p.0729][s76] |
-| **Nicks** | F. |  | Lieutenant, 3rd (NB) Coast Brigade/Regiment RCA; named on 2 diary pages | Sep 1939–Oct 1941 |  |  | [LAC war diary (machine-read, check the scan): T-16438 p.0824, T-16438 p.1507][s107] |
-| **Nixon** | P.W. |  | Gunner, 3rd (NB) Coast Brigade/Regiment RCA; regimental no. G13100; named on 6 diary pages | Sep 1939–Oct 1941 |  |  | [LAC war diary (machine-read, check the scan): T-16438 p.0710, T-16438 p.0730, T-16438 p.0753, T-16438 p.0787, T-16438 p.0788, T-16438 p.0848][s87] |
+| **Nicks** | F. |  | Lieutenant, 3rd (NB) Coast Brigade/Regiment RCA; named on 2 diary pages | Sep 1939–Oct 1941 |  |  | [LAC war diary (machine-read, check the scan): T-16438 p.0824, T-16438 p.1507][s109] |
+| **Nixon** | P.W. |  | Gunner, 3rd (NB) Coast Brigade/Regiment RCA; regimental no. G13100; named on 6 diary pages | Sep 1939–Oct 1941 |  |  | [LAC war diary (machine-read, check the scan): T-16438 p.0710, T-16438 p.0730, T-16438 p.0753, T-16438 p.0787, T-16438 p.0788, T-16438 p.0848][s88] |
 | **Noftell** | G. |  | Lance-Sergeant, Sergeant, 3rd (NB) Coast Brigade/Regiment RCA; named on 10 diary pages | Sep 1939–Oct 1941 |  |  | [LAC war diary (machine-read, check the scan): T-16438 p.0703, T-16438 p.0741, T-16438 p.0757, T-16438 p.0758, T-16438 p.0834, T-16438 p.0878 …][s71] |
-| **Noonan** | D.P. |  | Gunner, 3rd (NB) Coast Brigade/Regiment RCA; named on 3 diary pages | Sep 1939–Oct 1941 |  |  | [LAC war diary (machine-read, check the scan): T-16439 p.0028, T-16439 p.0071, T-16439 p.0075][s96] |
+| **Noonan** | D.P. |  | Gunner, 3rd (NB) Coast Brigade/Regiment RCA; named on 3 diary pages | Sep 1939–Oct 1941 |  |  | [LAC war diary (machine-read, check the scan): T-16439 p.0028, T-16439 p.0071, T-16439 p.0075][s98] |
 
 ### P
 
 | Surname | Given names | Variants | Role / details | Date(s) | Ship | Age / origin | Source |
 |---|---|---|---|---|---|---|---|
-| **Pearson** | W.O. | Poaruon W.O. (OCR) | Gunner, 3rd (NB) Coast Brigade/Regiment RCA; regimental no. G14119; named on 1 diary page | Sep 1939–Oct 1941 |  |  | [LAC war diary (machine-read, check the scan): T-16438 p.1167][s108] |
-| **Petley** | E.V. | Petlcy E.V. (OCR) | Gunner, 3rd (NB) Coast Brigade/Regiment RCA; regimental no. G12151; named on 1 diary page; **surname reading uncertain** | Sep 1939–Oct 1941 |  |  | [LAC war diary (machine-read, check the scan): T-16438 p.1096][s109] |
-| **Poirier** | A. |  | Gunner, 3rd (NB) Coast Brigade/Regiment RCA; named on 2 diary pages | Sep 1939–Oct 1941 |  |  | [LAC war diary (machine-read, check the scan): T-16439 p.0137, T-16439 p.0138][s110] |
-| **Poirier** | L. | Poirior L. (OCR) | Gunner, 3rd (NB) Coast Brigade/Regiment RCA; regimental no. G12234; named on 1 diary page | Sep 1939–Oct 1941 |  |  | [LAC war diary (machine-read, check the scan): T-16438 p.1173][s111] |
+| **Pearson** | W.O. | Poaruon W.O. (OCR) | Gunner, 3rd (NB) Coast Brigade/Regiment RCA; regimental no. G14119; named on 1 diary page | Sep 1939–Oct 1941 |  |  | [LAC war diary (machine-read, check the scan): T-16438 p.1167][s110] |
+| **Petley** | E.V. | Petlcy E.V. (OCR) | Gunner, 3rd (NB) Coast Brigade/Regiment RCA; regimental no. G12151; named on 1 diary page; **surname reading uncertain** | Sep 1939–Oct 1941 |  |  | [LAC war diary (machine-read, check the scan): T-16438 p.1096][s111] |
+| **Poirier** | A. |  | Gunner, 3rd (NB) Coast Brigade/Regiment RCA; named on 2 diary pages | Sep 1939–Oct 1941 |  |  | [LAC war diary (machine-read, check the scan): T-16439 p.0137, T-16439 p.0138][s112] |
+| **Poirier** | L. | Poirior L. (OCR) | Gunner, 3rd (NB) Coast Brigade/Regiment RCA; regimental no. G12234; named on 1 diary page | Sep 1939–Oct 1941 |  |  | [LAC war diary (machine-read, check the scan): T-16438 p.1173][s113] |
 
 ### R
 
 | Surname | Given names | Variants | Role / details | Date(s) | Ship | Age / origin | Source |
 |---|---|---|---|---|---|---|---|
-| **Raddall** | Thomas |  | Nova Scotian novelist, photographed on the island (wireless operator) | c. 1918–20s |  |  | [PANB P116-183][s112] |
-| **Read** | G.B. |  | Captain, 3rd (NB) Coast Brigade/Regiment RCA; named on 40 diary pages | Sep 1939–Oct 1941 |  |  | [LAC war diary (machine-read, check the scan): T-16438 p.1801, T-16438 p.1811, T-16438 p.1822, T-16438 p.1829, T-16438 p.1835, T-16438 p.1838 …][s113] |
-| **Reid** | M.W. |  | Gunner, 3rd (NB) Coast Brigade/Regiment RCA; regimental no. G12040; named on 1 diary page | Sep 1939–Oct 1941 |  |  | [LAC war diary (machine-read, check the scan): T-16438 p.0843][s114] |
+| **Raddall** | Thomas H. | Thomas Head Raddall | Nova Scotian novelist; Marconi wireless operator, apprentice on the island for about a month in April–May 1919; his diary (Dalhousie MS-2-202) records the posting; photographed on the island | Apr–May 1919 |  |  | [Raddall diary, Dalhousie University Archives; PANB P116-183][s114] · **[diary](../16-biographies/diaries-and-journals.md#thomas-h-raddall-1919)** |
+| **Read** | G.B. |  | Captain, 3rd (NB) Coast Brigade/Regiment RCA; named on 40 diary pages | Sep 1939–Oct 1941 |  |  | [LAC war diary (machine-read, check the scan): T-16438 p.1801, T-16438 p.1811, T-16438 p.1822, T-16438 p.1829, T-16438 p.1835, T-16438 p.1838 …][s115] |
+| **Reid** | M.W. |  | Gunner, 3rd (NB) Coast Brigade/Regiment RCA; regimental no. G12040; named on 1 diary page | Sep 1939–Oct 1941 |  |  | [LAC war diary (machine-read, check the scan): T-16438 p.0843][s116] |
 | **Roberts** | W. |  | Gunner, 3rd (NB) Coast Brigade/Regiment RCA; regimental no. G14072; named on 1 diary page | Sep 1939–Oct 1941 |  |  | [LAC war diary (machine-read, check the scan): T-16438 p.0860][s66] |
 | **Romhild** | C.E. |  | Sergeant, 3rd (NB) Coast Brigade/Regiment RCA; named on 2 diary pages | Sep 1939–Oct 1941 |  |  | [LAC war diary (machine-read, check the scan): T-16438 p.0807, T-16438 p.0808][s25] |
 
@@ -247,38 +248,38 @@ This index names the soldiers of the island garrison. Most come from the war dia
 
 | Surname | Given names | Variants | Role / details | Date(s) | Ship | Age / origin | Source |
 |---|---|---|---|---|---|---|---|
-| **Savoy** | V.J. |  | Sergeant, 3rd (NB) Coast Brigade/Regiment RCA; named on 3 diary pages | Sep 1939–Oct 1941 |  |  | [LAC war diary (machine-read, check the scan): T-16438 p.1845, T-16439 p.0072, T-16439 p.0073][s115] |
-| **Sayre** | G.T. |  | Second Lieutenant, Lieutenant, 3rd (NB) Coast Brigade/Regiment RCA; named on 3 diary pages | Sep 1939–Oct 1941 |  |  | [LAC war diary (machine-read, check the scan): T-16438 p.1144, T-16438 p.1258, T-16438 p.1275][s116] |
-| **Schram** | H.E. | Sohram H.E. (OCR) | Gunner, 3rd (NB) Coast Brigade/Regiment RCA; named on 2 diary pages | Sep 1939–Oct 1941 |  |  | [LAC war diary (machine-read, check the scan): T-16438 p.1901, T-16439 p.0115][s117] |
-| **Scott** | W.E. | Soott W.E. (OCR) | Lance-Bombardier, 3rd (NB) Coast Brigade/Regiment RCA; regimental no. G13047; named on 1 diary page | Sep 1939–Oct 1941 |  |  | [LAC war diary (machine-read, check the scan): T-16438 p.0759][s118] |
-| **Sheppard** | G. |  | Gunner, 3rd (NB) Coast Brigade/Regiment RCA; regimental no. G14083; named on 1 diary page | Sep 1939–Oct 1941 |  |  | [LAC war diary (machine-read, check the scan): T-16438 p.0706][s119] |
+| **Savoy** | V.J. |  | Sergeant, 3rd (NB) Coast Brigade/Regiment RCA; named on 3 diary pages | Sep 1939–Oct 1941 |  |  | [LAC war diary (machine-read, check the scan): T-16438 p.1845, T-16439 p.0072, T-16439 p.0073][s117] |
+| **Sayre** | G.T. |  | Second Lieutenant, Lieutenant, 3rd (NB) Coast Brigade/Regiment RCA; named on 3 diary pages | Sep 1939–Oct 1941 |  |  | [LAC war diary (machine-read, check the scan): T-16438 p.1144, T-16438 p.1258, T-16438 p.1275][s118] |
+| **Schram** | H.E. | Sohram H.E. (OCR) | Gunner, 3rd (NB) Coast Brigade/Regiment RCA; named on 2 diary pages | Sep 1939–Oct 1941 |  |  | [LAC war diary (machine-read, check the scan): T-16438 p.1901, T-16439 p.0115][s119] |
+| **Scott** | W.E. | Soott W.E. (OCR) | Lance-Bombardier, 3rd (NB) Coast Brigade/Regiment RCA; regimental no. G13047; named on 1 diary page | Sep 1939–Oct 1941 |  |  | [LAC war diary (machine-read, check the scan): T-16438 p.0759][s120] |
+| **Sheppard** | G. |  | Gunner, 3rd (NB) Coast Brigade/Regiment RCA; regimental no. G14083; named on 1 diary page | Sep 1939–Oct 1941 |  |  | [LAC war diary (machine-read, check the scan): T-16438 p.0706][s121] |
 | **Short** | H.L. |  | Lieutenant, 3rd (NB) Coast Brigade/Regiment RCA; named on 2 diary pages | Sep 1939–Oct 1941 |  |  | [LAC war diary (machine-read, check the scan): T-16438 p.0780, T-16438 p.1136][s31] |
-| **Sinclair** | A.C. | Sinolair A.C. (OCR) | Captain, Major, 3rd (NB) Coast Brigade/Regiment RCA; named on 4 diary pages | Sep 1939–Oct 1941 |  |  | [LAC war diary (machine-read, check the scan): T-16438 p.0892, T-16438 p.0899, T-16438 p.1127, T-16438 p.1898][s120] |
+| **Sinclair** | A.C. | Sinolair A.C. (OCR) | Captain, Major, 3rd (NB) Coast Brigade/Regiment RCA; named on 4 diary pages | Sep 1939–Oct 1941 |  |  | [LAC war diary (machine-read, check the scan): T-16438 p.0892, T-16438 p.0899, T-16438 p.1127, T-16438 p.1898][s122] |
 | **Smith** | A.L. |  | Lance-Bombardier, Lance-Sergeant, Sergeant, 3rd (NB) Coast Brigade/Regiment RCA; named on 4 diary pages | Sep 1939–Oct 1941 |  |  | [LAC war diary (machine-read, check the scan): T-16438 p.0733, T-16439 p.0095, T-16439 p.0117, T-16439 p.0193][s3] |
 | **Snodgrass** | E.E.K. | Snodgrass E.E. (OCR) | Gunner, 3rd (NB) Coast Brigade/Regiment RCA; regimental no. G13086; named on 2 diary pages | Sep 1939–Oct 1941 |  |  | [LAC war diary (machine-read, check the scan): T-16438 p.0754, T-16438 p.0860][s23] |
 | **Snythe** | R. |  | Gunner, 3rd (NB) Coast Brigade/Regiment RCA; regimental no. G13070; named on 1 diary page | Sep 1939–Oct 1941 |  |  | [LAC war diary (machine-read, check the scan): T-16438 p.0887][s4] |
-| **Sparks** | D.R.F. |  | Gunner, 3rd (NB) Coast Brigade/Regiment RCA; named on 2 diary pages | Sep 1939–Oct 1941 |  |  | [LAC war diary (machine-read, check the scan): T-16439 p.0118, T-16439 p.0248][s121] |
+| **Sparks** | D.R.F. |  | Gunner, 3rd (NB) Coast Brigade/Regiment RCA; named on 2 diary pages | Sep 1939–Oct 1941 |  |  | [LAC war diary (machine-read, check the scan): T-16439 p.0118, T-16439 p.0248][s123] |
 | **Spragg** | A.R. |  | Gunner, 3rd (NB) Coast Brigade/Regiment RCA; regimental no. G13024; named on 1 diary page | Sep 1939–Oct 1941 |  |  | [LAC war diary (machine-read, check the scan): T-16438 p.0730][s36] |
 | **Sprague** | G.R. |  | Bombardier, Sergeant, 3rd (NB) Coast Brigade/Regiment RCA; regimental no. G12013; named on 5 diary pages | Sep 1939–Oct 1941 |  |  | [LAC war diary (machine-read, check the scan): T-16438 p.0694, T-16438 p.0711, T-16438 p.0741, T-16438 p.1119, T-16439 p.0121][s63] |
-| **Starke** | D.R.E. |  | Bombardier, 3rd (NB) Coast Brigade/Regiment RCA; named on 2 diary pages | Sep 1939–Oct 1941 |  |  | [LAC war diary (machine-read, check the scan): T-16438 p.1879, T-16439 p.0360][s122] |
-| **Starke** | D.R.F. |  | Bombardier, 3rd (NB) Coast Brigade/Regiment RCA; named on 2 diary pages | Sep 1939–Oct 1941 |  |  | [LAC war diary (machine-read, check the scan): T-16439 p.0069, T-16439 p.0238][s123] |
-| **Starke** | J.B. |  | Bombardier, 3rd (NB) Coast Brigade/Regiment RCA; named on 2 diary pages | Sep 1939–Oct 1941 |  |  | [LAC war diary (machine-read, check the scan): T-16438 p.1808, T-16439 p.0041][s124] |
-| **Starke** | S. |  | Bombardier, 3rd (NB) Coast Brigade/Regiment RCA; named on 2 diary pages | Sep 1939–Oct 1941 |  |  | [LAC war diary (machine-read, check the scan): T-16439 p.0039, T-16439 p.0041][s125] |
-| **Steele** | H. |  | Bombardier, Lance-Bombardier, 3rd (NB) Coast Brigade/Regiment RCA; regimental no. G13025; named on 2 diary pages | Sep 1939–Oct 1941 |  |  | [LAC war diary (machine-read, check the scan): T-16438 p.0892, T-16439 p.0348][s120] |
-| **Steele** | J. |  | Second Lieutenant, Lieutenant, 3rd (NB) Coast Brigade/Regiment RCA; named on 5 diary pages | Sep 1939–Oct 1941 |  |  | [LAC war diary (machine-read, check the scan): T-16438 p.1833, T-16439 p.0021, T-16439 p.0050, T-16439 p.0064, T-16439 p.0137][s126] |
-| **Stephens** | G.R. |  | Gunner, 3rd (NB) Coast Brigade/Regiment RCA; named on 2 diary pages | Sep 1939–Oct 1941 |  |  | [LAC war diary (machine-read, check the scan): T-16438 p.0790, T-16438 p.0798][s127] |
-| **Swannell** | C.F. |  | Lieutenant, 3rd (NB) Coast Brigade/Regiment RCA; named on 5 diary pages | Sep 1939–Oct 1941 |  |  | [LAC war diary (machine-read, check the scan): T-16438 p.1833, T-16439 p.0053, T-16439 p.0068, T-16439 p.0087, T-16439 p.0101][s126] |
-| **Sweet** | D.A. |  | Gunner, Lance-Bombardier, 3rd (NB) Coast Brigade/Regiment RCA; named on 3 diary pages | Sep 1939–Oct 1941 |  |  | [LAC war diary (machine-read, check the scan): T-16438 p.0769, T-16438 p.1830, T-16438 p.1831][s128] |
+| **Starke** | D.R.E. |  | Bombardier, 3rd (NB) Coast Brigade/Regiment RCA; named on 2 diary pages | Sep 1939–Oct 1941 |  |  | [LAC war diary (machine-read, check the scan): T-16438 p.1879, T-16439 p.0360][s124] |
+| **Starke** | D.R.F. |  | Bombardier, 3rd (NB) Coast Brigade/Regiment RCA; named on 2 diary pages | Sep 1939–Oct 1941 |  |  | [LAC war diary (machine-read, check the scan): T-16439 p.0069, T-16439 p.0238][s125] |
+| **Starke** | J.B. |  | Bombardier, 3rd (NB) Coast Brigade/Regiment RCA; named on 2 diary pages | Sep 1939–Oct 1941 |  |  | [LAC war diary (machine-read, check the scan): T-16438 p.1808, T-16439 p.0041][s126] |
+| **Starke** | S. |  | Bombardier, 3rd (NB) Coast Brigade/Regiment RCA; named on 2 diary pages | Sep 1939–Oct 1941 |  |  | [LAC war diary (machine-read, check the scan): T-16439 p.0039, T-16439 p.0041][s127] |
+| **Steele** | H. |  | Bombardier, Lance-Bombardier, 3rd (NB) Coast Brigade/Regiment RCA; regimental no. G13025; named on 2 diary pages | Sep 1939–Oct 1941 |  |  | [LAC war diary (machine-read, check the scan): T-16438 p.0892, T-16439 p.0348][s122] |
+| **Steele** | J. |  | Second Lieutenant, Lieutenant, 3rd (NB) Coast Brigade/Regiment RCA; named on 5 diary pages | Sep 1939–Oct 1941 |  |  | [LAC war diary (machine-read, check the scan): T-16438 p.1833, T-16439 p.0021, T-16439 p.0050, T-16439 p.0064, T-16439 p.0137][s128] |
+| **Stephens** | G.R. |  | Gunner, 3rd (NB) Coast Brigade/Regiment RCA; named on 2 diary pages | Sep 1939–Oct 1941 |  |  | [LAC war diary (machine-read, check the scan): T-16438 p.0790, T-16438 p.0798][s129] |
+| **Swannell** | C.F. |  | Lieutenant, 3rd (NB) Coast Brigade/Regiment RCA; named on 5 diary pages | Sep 1939–Oct 1941 |  |  | [LAC war diary (machine-read, check the scan): T-16438 p.1833, T-16439 p.0053, T-16439 p.0068, T-16439 p.0087, T-16439 p.0101][s128] |
+| **Sweet** | D.A. |  | Gunner, Lance-Bombardier, 3rd (NB) Coast Brigade/Regiment RCA; named on 3 diary pages | Sep 1939–Oct 1941 |  |  | [LAC war diary (machine-read, check the scan): T-16438 p.0769, T-16438 p.1830, T-16438 p.1831][s130] |
 
 ### T
 
 | Surname | Given names | Variants | Role / details | Date(s) | Ship | Age / origin | Source |
 |---|---|---|---|---|---|---|---|
-| **Thompson** | A.P. |  | Lance-Bombardier, 3rd (NB) Coast Brigade/Regiment RCA; regimental no. G14163; named on 1 diary page | Sep 1939–Oct 1941 |  |  | [LAC war diary (machine-read, check the scan): T-16439 p.0316][s129] |
+| **Thompson** | A.P. |  | Lance-Bombardier, 3rd (NB) Coast Brigade/Regiment RCA; regimental no. G14163; named on 1 diary page | Sep 1939–Oct 1941 |  |  | [LAC war diary (machine-read, check the scan): T-16439 p.0316][s131] |
 | **Thompson** | M.K. | Thonpson M.K. (OCR) | Gunner, 3rd (NB) Coast Brigade/Regiment RCA; regimental no. G14084; named on 1 diary page | Sep 1939–Oct 1941 |  |  | [LAC war diary (machine-read, check the scan): T-16438 p.0749][s53] |
-| **Titus** | F.D. |  | Bombardier, 3rd (NB) Coast Brigade/Regiment RCA; named on 2 diary pages | Sep 1939–Oct 1941 |  |  | [LAC war diary (machine-read, check the scan): T-16439 p.0087, T-16439 p.0392][s130] |
-| **Titus** | H.E. |  | Gunner, 3rd (NB) Coast Brigade/Regiment RCA; regimental no. G13026; named on 3 diary pages | Sep 1939–Oct 1941 |  |  | [LAC war diary (machine-read, check the scan): T-16438 p.0716, T-16438 p.0749, T-16438 p.1738][s131] |
-| **Titus** | R.H. |  | Gunner, 3rd (NB) Coast Brigade/Regiment RCA; named on 2 diary pages | Sep 1939–Oct 1941 |  |  | [LAC war diary (machine-read, check the scan): T-16438 p.1812, T-16439 p.0242][s132] |
+| **Titus** | F.D. |  | Bombardier, 3rd (NB) Coast Brigade/Regiment RCA; named on 2 diary pages | Sep 1939–Oct 1941 |  |  | [LAC war diary (machine-read, check the scan): T-16439 p.0087, T-16439 p.0392][s132] |
+| **Titus** | H.E. |  | Gunner, 3rd (NB) Coast Brigade/Regiment RCA; regimental no. G13026; named on 3 diary pages | Sep 1939–Oct 1941 |  |  | [LAC war diary (machine-read, check the scan): T-16438 p.0716, T-16438 p.0749, T-16438 p.1738][s133] |
+| **Titus** | R.H. |  | Gunner, 3rd (NB) Coast Brigade/Regiment RCA; named on 2 diary pages | Sep 1939–Oct 1941 |  |  | [LAC war diary (machine-read, check the scan): T-16438 p.1812, T-16439 p.0242][s134] |
 | **Turner** | C.W. |  | Captain, 3rd (NB) Coast Brigade/Regiment RCA; named on 2 diary pages | Sep 1939–Oct 1941 |  |  | [LAC war diary (machine-read, check the scan): T-16438 p.0904, T-16438 p.0905][s62] |
 
 ### V
@@ -287,34 +288,34 @@ This index names the soldiers of the island garrison. Most come from the war dia
 |---|---|---|---|---|---|---|---|
 | **Vanbuskirk** | G. |  | Lance-Sergeant, Sergeant, 3rd (NB) Coast Brigade/Regiment RCA; named on 4 diary pages | Sep 1939–Oct 1941 |  |  | [LAC war diary (machine-read, check the scan): T-16438 p.0683, T-16438 p.0684, T-16438 p.0758, T-16438 p.0759][s68] |
 | **Vantassel** | J.I. | Vantassell J. (OCR); Vantassell J.I. (OCR) | Gunner, 3rd (NB) Coast Brigade/Regiment RCA; regimental no. G12085; named on 3 diary pages | Sep 1939–Oct 1941 |  |  | [LAC war diary (machine-read, check the scan): T-16438 p.0866, T-16438 p.0892, T-16438 p.0896][s37] |
-| **Vantassel** | R. | Vantasbol R. (OCR) | Gunner, 3rd (NB) Coast Brigade/Regiment RCA; regimental no. G13155; named on 1 diary page | Sep 1939–Oct 1941 |  |  | [LAC war diary (machine-read, check the scan): T-16438 p.1224][s133] |
-| **Vantassel** | R.W. | Vontaesol R.W. (OCR) | Gunner, 3rd (NB) Coast Brigade/Regiment RCA; regimental no. G3155; named on 1 diary page | Sep 1939–Oct 1941 |  |  | [LAC war diary (machine-read, check the scan): T-16438 p.1247][s134] |
+| **Vantassel** | R. | Vantasbol R. (OCR) | Gunner, 3rd (NB) Coast Brigade/Regiment RCA; regimental no. G13155; named on 1 diary page | Sep 1939–Oct 1941 |  |  | [LAC war diary (machine-read, check the scan): T-16438 p.1224][s135] |
+| **Vantassel** | R.W. | Vontaesol R.W. (OCR) | Gunner, 3rd (NB) Coast Brigade/Regiment RCA; regimental no. G3155; named on 1 diary page | Sep 1939–Oct 1941 |  |  | [LAC war diary (machine-read, check the scan): T-16438 p.1247][s136] |
 
 ### W
 
 | Surname | Given names | Variants | Role / details | Date(s) | Ship | Age / origin | Source |
 |---|---|---|---|---|---|---|---|
-| **Walker** | D. | Welkor D. (OCR) | Gunner, 3rd (NB) Coast Brigade/Regiment RCA; regimental no. G12075; named on 1 diary page | Sep 1939–Oct 1941 |  |  | [LAC war diary (machine-read, check the scan): T-16438 p.1173][s111] |
-| **Wall** | Thomas |  | artilleryman of the Partridge Island garrison; drowned falling from a city wharf on the way back to the island | Feb 1858 |  |  | [DFJ, NB Courier 20 and 27 Feb 1858][s135] |
+| **Walker** | D. | Welkor D. (OCR) | Gunner, 3rd (NB) Coast Brigade/Regiment RCA; regimental no. G12075; named on 1 diary page | Sep 1939–Oct 1941 |  |  | [LAC war diary (machine-read, check the scan): T-16438 p.1173][s113] |
+| **Wall** | Thomas |  | artilleryman of the Partridge Island garrison; drowned falling from a city wharf on the way back to the island | Feb 1858 |  |  | [DFJ, NB Courier 20 and 27 Feb 1858][s137] |
 | **Ward** | L.N. |  | Gunner, 3rd (NB) Coast Brigade/Regiment RCA; regimental no. G12083; named on 3 diary pages | Sep 1939–Oct 1941 |  |  | [LAC war diary (machine-read, check the scan): T-16438 p.0754, T-16438 p.0818, T-16438 p.0859][s23] |
 | **Warr** | L.A.S. |  | Gunner, 3rd (NB) Coast Brigade/Regiment RCA; regimental no. G13058; named on 1 diary page | Sep 1939–Oct 1941 |  |  | [LAC war diary (machine-read, check the scan): T-16438 p.0752][s49] |
-| **Watters** | C.E. |  | Lance-Sergeant, 3rd (NB) Coast Brigade/Regiment RCA; named on 2 diary pages | Sep 1939–Oct 1941 |  |  | [LAC war diary (machine-read, check the scan): T-16439 p.0073, T-16439 p.0322][s136] |
-| **Watters** | D.I. | Wettore D.I. (OCR) | Gunner, 3rd (NB) Coast Brigade/Regiment RCA; regimental no. G13131; named on 1 diary page; **surname reading uncertain** | Sep 1939–Oct 1941 |  |  | [LAC war diary (machine-read, check the scan): T-16438 p.1224][s133] |
-| **Watts** | R.H. |  | Gunner, 3rd (NB) Coast Brigade/Regiment RCA; regimental no. G12065; named on 2 diary pages | Sep 1939–Oct 1941 |  |  | [LAC war diary (machine-read, check the scan): T-16438 p.0745, T-16438 p.1626][s137] |
+| **Watters** | C.E. |  | Lance-Sergeant, 3rd (NB) Coast Brigade/Regiment RCA; named on 2 diary pages | Sep 1939–Oct 1941 |  |  | [LAC war diary (machine-read, check the scan): T-16439 p.0073, T-16439 p.0322][s138] |
+| **Watters** | D.I. | Wettore D.I. (OCR) | Gunner, 3rd (NB) Coast Brigade/Regiment RCA; regimental no. G13131; named on 1 diary page; **surname reading uncertain** | Sep 1939–Oct 1941 |  |  | [LAC war diary (machine-read, check the scan): T-16438 p.1224][s135] |
+| **Watts** | R.H. |  | Gunner, 3rd (NB) Coast Brigade/Regiment RCA; regimental no. G12065; named on 2 diary pages | Sep 1939–Oct 1941 |  |  | [LAC war diary (machine-read, check the scan): T-16438 p.0745, T-16438 p.1626][s139] |
 | **Weldon** | S.M. | Woldon S.M. (OCR) | Gunner, 3rd (NB) Coast Brigade/Regiment RCA; regimental no. G13097; named on 2 diary pages | Sep 1939–Oct 1941 |  |  | [LAC war diary (machine-read, check the scan): T-16438 p.0754, T-16438 p.0962][s23] |
 | **Wheaton** | — |  | Lieutenant; led Hierlihy's six soldiers against the privateers on the island | 1780 |  |  | [Military chapter (Wikipedia)][s69] |
 | **Wilson** | C.R. | Wiison C.R. (OCR) | Gunner, 3rd (NB) Coast Brigade/Regiment RCA; regimental no. G14078; named on 1 diary page | Sep 1939–Oct 1941 |  |  | [LAC war diary (machine-read, check the scan): T-16438 p.0749][s53] |
-| **Wilson** | R.B. |  | Gunner, 3rd (NB) Coast Brigade/Regiment RCA; regimental no. G14056; named on 3 diary pages | Sep 1939–Oct 1941 |  |  | [LAC war diary (machine-read, check the scan): T-16439 p.0100, T-16439 p.0300, T-16439 p.0345][s138] |
-| **Wilson** | W.F. |  | Gunner, 3rd (NB) Coast Brigade/Regiment RCA; regimental no. G12050; named on 3 diary pages | Sep 1939–Oct 1941 |  |  | [LAC war diary (machine-read, check the scan): T-16438 p.0722, T-16438 p.0741, T-16438 p.0900][s139] |
-| **Winterbottom** | Lt. |  | Royal Artillery, stationed in the Saint John garrison; disappeared from the deck of the *Sir Robert Peel* lying at the island | 2 Jun 1846 | *Sir Robert Peel* |  | [DFJ, NB Courier 6 Jun 1846][s140] |
+| **Wilson** | R.B. |  | Gunner, 3rd (NB) Coast Brigade/Regiment RCA; regimental no. G14056; named on 3 diary pages | Sep 1939–Oct 1941 |  |  | [LAC war diary (machine-read, check the scan): T-16439 p.0100, T-16439 p.0300, T-16439 p.0345][s140] |
+| **Wilson** | W.F. |  | Gunner, 3rd (NB) Coast Brigade/Regiment RCA; regimental no. G12050; named on 3 diary pages | Sep 1939–Oct 1941 |  |  | [LAC war diary (machine-read, check the scan): T-16438 p.0722, T-16438 p.0741, T-16438 p.0900][s141] |
+| **Winterbottom** | Lt. |  | Royal Artillery, stationed in the Saint John garrison; disappeared from the deck of the *Sir Robert Peel* lying at the island | 2 Jun 1846 | *Sir Robert Peel* |  | [DFJ, NB Courier 6 Jun 1846][s142] |
 | **Wright** | E.S. |  | Major, 3rd (NB) Coast Brigade/Regiment RCA; named on 2 diary pages | Sep 1939–Oct 1941 |  |  | [LAC war diary (machine-read, check the scan): T-16438 p.0899, T-16438 p.0900][s34] |
-| **Wright** | H. |  | Lance-Sergeant, 3rd (NB) Coast Brigade/Regiment RCA; named on 6 diary pages | Sep 1939–Oct 1941 |  |  | [LAC war diary (machine-read, check the scan): T-16438 p.0782, T-16438 p.0841, T-16438 p.0853, T-16438 p.0867, T-16438 p.0899, T-16438 p.0917][s141] |
+| **Wright** | H. |  | Lance-Sergeant, 3rd (NB) Coast Brigade/Regiment RCA; named on 6 diary pages | Sep 1939–Oct 1941 |  |  | [LAC war diary (machine-read, check the scan): T-16438 p.0782, T-16438 p.0841, T-16438 p.0853, T-16438 p.0867, T-16438 p.0899, T-16438 p.0917][s143] |
 
 ### Y
 
 | Surname | Given names | Variants | Role / details | Date(s) | Ship | Age / origin | Source |
 |---|---|---|---|---|---|---|---|
-| **Young** | P.R. |  | Gunner, 3rd (NB) Coast Brigade/Regiment RCA; regimental no. G6019; named on 1 diary page | Sep 1939–Oct 1941 |  |  | [LAC war diary (machine-read, check the scan): T-16438 p.1127][s142] |
+| **Young** | P.R. |  | Gunner, 3rd (NB) Coast Brigade/Regiment RCA; regimental no. G6019; named on 1 diary page | Sep 1939–Oct 1941 |  |  | [LAC war diary (machine-read, check the scan): T-16438 p.1127][s144] |
 
 
 
@@ -398,72 +399,73 @@ This index names the soldiers of the island garrison. Most come from the war dia
 [s78]: https://heritage.canadiana.ca/view/oocihm.lac_reel_t16438/770
 [s79]: https://heritage.canadiana.ca/view/oocihm.lac_reel_t16438/685
 [s80]: https://heritage.canadiana.ca/view/oocihm.lac_reel_t16438/1892
-[s81]: https://heritage.canadiana.ca/view/oocihm.lac_reel_t16438/791
-[s82]: https://heritage.canadiana.ca/view/oocihm.lac_reel_t16438/1140
-[s83]: https://heritage.canadiana.ca/view/oocihm.lac_reel_t16438/669
-[s84]: https://heritage.canadiana.ca/view/oocihm.lac_reel_t16438/1129
-[s85]: https://heritage.canadiana.ca/view/oocihm.lac_reel_t16438/736
-[s86]: https://heritage.canadiana.ca/view/oocihm.lac_reel_t16438/1162
-[s87]: https://heritage.canadiana.ca/view/oocihm.lac_reel_t16438/710
-[s88]: https://heritage.canadiana.ca/view/oocihm.lac_reel_t16439/20
-[s89]: https://heritage.canadiana.ca/view/oocihm.lac_reel_t16438/1805
-[s90]: https://heritage.canadiana.ca/view/oocihm.lac_reel_t16438/1790
-[s91]: https://heritage.canadiana.ca/view/oocihm.lac_reel_t16438/888
-[s92]: https://heritage.canadiana.ca/view/oocihm.lac_reel_t16438/681
-[s93]: https://heritage.canadiana.ca/view/oocihm.lac_reel_t16438/774
-[s94]: https://heritage.canadiana.ca/view/oocihm.lac_reel_t16438/720
-[s95]: https://heritage.canadiana.ca/view/oocihm.lac_reel_t16439/43
-[s96]: https://heritage.canadiana.ca/view/oocihm.lac_reel_t16439/28
-[s97]: https://heritage.canadiana.ca/view/oocihm.lac_reel_t16439/58
-[s98]: https://heritage.canadiana.ca/view/oocihm.lac_reel_t16439/44
-[s99]: https://heritage.canadiana.ca/view/oocihm.lac_reel_t16439/391
-[s100]: https://heritage.canadiana.ca/view/oocihm.lac_reel_t16438/714
-[s101]: https://heritage.canadiana.ca/view/oocihm.lac_reel_t16438/771
-[s102]: https://heritage.canadiana.ca/view/oocihm.lac_reel_t16438/1131
-[s103]: https://heritage.canadiana.ca/view/oocihm.lac_reel_t16438/1324
-[s104]: https://heritage.canadiana.ca/view/oocihm.lac_reel_t16438/1098
-[s105]: https://heritage.canadiana.ca/view/oocihm.lac_reel_t16438/885
-[s106]: https://heritage.canadiana.ca/view/oocihm.lac_reel_t16438/879
-[s107]: https://heritage.canadiana.ca/view/oocihm.lac_reel_t16438/824
-[s108]: https://heritage.canadiana.ca/view/oocihm.lac_reel_t16438/1167
-[s109]: https://heritage.canadiana.ca/view/oocihm.lac_reel_t16438/1096
-[s110]: https://heritage.canadiana.ca/view/oocihm.lac_reel_t16439/137
-[s111]: https://heritage.canadiana.ca/view/oocihm.lac_reel_t16438/1173
-[s112]: ../07-people-and-island-life/README.md#soldiers
-[s113]: https://heritage.canadiana.ca/view/oocihm.lac_reel_t16438/1801
-[s114]: https://heritage.canadiana.ca/view/oocihm.lac_reel_t16438/843
-[s115]: https://heritage.canadiana.ca/view/oocihm.lac_reel_t16438/1845
-[s116]: https://heritage.canadiana.ca/view/oocihm.lac_reel_t16438/1144
-[s117]: https://heritage.canadiana.ca/view/oocihm.lac_reel_t16438/1901
-[s118]: https://heritage.canadiana.ca/view/oocihm.lac_reel_t16438/759
-[s119]: https://heritage.canadiana.ca/view/oocihm.lac_reel_t16438/706
-[s120]: https://heritage.canadiana.ca/view/oocihm.lac_reel_t16438/892
-[s121]: https://heritage.canadiana.ca/view/oocihm.lac_reel_t16439/118
-[s122]: https://heritage.canadiana.ca/view/oocihm.lac_reel_t16438/1879
-[s123]: https://heritage.canadiana.ca/view/oocihm.lac_reel_t16439/69
-[s124]: https://heritage.canadiana.ca/view/oocihm.lac_reel_t16438/1808
-[s125]: https://heritage.canadiana.ca/view/oocihm.lac_reel_t16439/39
-[s126]: https://heritage.canadiana.ca/view/oocihm.lac_reel_t16438/1833
-[s127]: https://heritage.canadiana.ca/view/oocihm.lac_reel_t16438/790
-[s128]: https://heritage.canadiana.ca/view/oocihm.lac_reel_t16438/769
-[s129]: https://heritage.canadiana.ca/view/oocihm.lac_reel_t16439/316
-[s130]: https://heritage.canadiana.ca/view/oocihm.lac_reel_t16439/87
-[s131]: https://heritage.canadiana.ca/view/oocihm.lac_reel_t16438/716
-[s132]: https://heritage.canadiana.ca/view/oocihm.lac_reel_t16438/1812
-[s133]: https://heritage.canadiana.ca/view/oocihm.lac_reel_t16438/1224
-[s134]: https://heritage.canadiana.ca/view/oocihm.lac_reel_t16438/1247
-[s135]: https://archives2.gnb.ca/Search/NewspaperVitalStats/Details.aspx?culture=en-CA&guid=36a7a9d1-84ef-4973-8725-a19a7d9d428c
-[s136]: https://heritage.canadiana.ca/view/oocihm.lac_reel_t16439/73
-[s137]: https://heritage.canadiana.ca/view/oocihm.lac_reel_t16438/745
-[s138]: https://heritage.canadiana.ca/view/oocihm.lac_reel_t16439/100
-[s139]: https://heritage.canadiana.ca/view/oocihm.lac_reel_t16438/722
-[s140]: https://archives2.gnb.ca/Search/NewspaperVitalStats/Details.aspx?culture=en-CA&guid=18bf23ea-5cdd-4534-96b5-26706bf0d791
-[s141]: https://heritage.canadiana.ca/view/oocihm.lac_reel_t16438/782
-[s142]: https://heritage.canadiana.ca/view/oocihm.lac_reel_t16438/1127
-[s143]: ../05-military-defences/README.md#david-laurence-larry-maclaren
+[s81]: https://www.8chassociation.com/blogs/kennedy
+[s82]: https://heritage.canadiana.ca/view/oocihm.lac_reel_t16438/791
+[s83]: https://heritage.canadiana.ca/view/oocihm.lac_reel_t16438/1140
+[s84]: https://heritage.canadiana.ca/view/oocihm.lac_reel_t16438/669
+[s85]: https://heritage.canadiana.ca/view/oocihm.lac_reel_t16438/1129
+[s86]: https://heritage.canadiana.ca/view/oocihm.lac_reel_t16438/736
+[s87]: https://heritage.canadiana.ca/view/oocihm.lac_reel_t16438/1162
+[s88]: https://heritage.canadiana.ca/view/oocihm.lac_reel_t16438/710
+[s89]: ../05-military-defences/README.md#david-laurence-larry-maclaren
+[s90]: https://heritage.canadiana.ca/view/oocihm.lac_reel_t16439/20
+[s91]: https://heritage.canadiana.ca/view/oocihm.lac_reel_t16438/1805
+[s92]: https://heritage.canadiana.ca/view/oocihm.lac_reel_t16438/1790
+[s93]: https://heritage.canadiana.ca/view/oocihm.lac_reel_t16438/888
+[s94]: https://heritage.canadiana.ca/view/oocihm.lac_reel_t16438/681
+[s95]: https://heritage.canadiana.ca/view/oocihm.lac_reel_t16438/774
+[s96]: https://heritage.canadiana.ca/view/oocihm.lac_reel_t16438/720
+[s97]: https://heritage.canadiana.ca/view/oocihm.lac_reel_t16439/43
+[s98]: https://heritage.canadiana.ca/view/oocihm.lac_reel_t16439/28
+[s99]: https://heritage.canadiana.ca/view/oocihm.lac_reel_t16439/58
+[s100]: https://heritage.canadiana.ca/view/oocihm.lac_reel_t16439/44
+[s101]: https://heritage.canadiana.ca/view/oocihm.lac_reel_t16439/391
+[s102]: https://heritage.canadiana.ca/view/oocihm.lac_reel_t16438/714
+[s103]: https://heritage.canadiana.ca/view/oocihm.lac_reel_t16438/771
+[s104]: https://heritage.canadiana.ca/view/oocihm.lac_reel_t16438/1131
+[s105]: https://heritage.canadiana.ca/view/oocihm.lac_reel_t16438/1324
+[s106]: https://heritage.canadiana.ca/view/oocihm.lac_reel_t16438/1098
+[s107]: https://heritage.canadiana.ca/view/oocihm.lac_reel_t16438/885
+[s108]: https://heritage.canadiana.ca/view/oocihm.lac_reel_t16438/879
+[s109]: https://heritage.canadiana.ca/view/oocihm.lac_reel_t16438/824
+[s110]: https://heritage.canadiana.ca/view/oocihm.lac_reel_t16438/1167
+[s111]: https://heritage.canadiana.ca/view/oocihm.lac_reel_t16438/1096
+[s112]: https://heritage.canadiana.ca/view/oocihm.lac_reel_t16439/137
+[s113]: https://heritage.canadiana.ca/view/oocihm.lac_reel_t16438/1173
+[s114]: https://dal.scholaris.ca/items/5c29e506-614b-4adb-b7b6-432d86ab9f91
+[s115]: https://heritage.canadiana.ca/view/oocihm.lac_reel_t16438/1801
+[s116]: https://heritage.canadiana.ca/view/oocihm.lac_reel_t16438/843
+[s117]: https://heritage.canadiana.ca/view/oocihm.lac_reel_t16438/1845
+[s118]: https://heritage.canadiana.ca/view/oocihm.lac_reel_t16438/1144
+[s119]: https://heritage.canadiana.ca/view/oocihm.lac_reel_t16438/1901
+[s120]: https://heritage.canadiana.ca/view/oocihm.lac_reel_t16438/759
+[s121]: https://heritage.canadiana.ca/view/oocihm.lac_reel_t16438/706
+[s122]: https://heritage.canadiana.ca/view/oocihm.lac_reel_t16438/892
+[s123]: https://heritage.canadiana.ca/view/oocihm.lac_reel_t16439/118
+[s124]: https://heritage.canadiana.ca/view/oocihm.lac_reel_t16438/1879
+[s125]: https://heritage.canadiana.ca/view/oocihm.lac_reel_t16439/69
+[s126]: https://heritage.canadiana.ca/view/oocihm.lac_reel_t16438/1808
+[s127]: https://heritage.canadiana.ca/view/oocihm.lac_reel_t16439/39
+[s128]: https://heritage.canadiana.ca/view/oocihm.lac_reel_t16438/1833
+[s129]: https://heritage.canadiana.ca/view/oocihm.lac_reel_t16438/790
+[s130]: https://heritage.canadiana.ca/view/oocihm.lac_reel_t16438/769
+[s131]: https://heritage.canadiana.ca/view/oocihm.lac_reel_t16439/316
+[s132]: https://heritage.canadiana.ca/view/oocihm.lac_reel_t16439/87
+[s133]: https://heritage.canadiana.ca/view/oocihm.lac_reel_t16438/716
+[s134]: https://heritage.canadiana.ca/view/oocihm.lac_reel_t16438/1812
+[s135]: https://heritage.canadiana.ca/view/oocihm.lac_reel_t16438/1224
+[s136]: https://heritage.canadiana.ca/view/oocihm.lac_reel_t16438/1247
+[s137]: https://archives2.gnb.ca/Search/NewspaperVitalStats/Details.aspx?culture=en-CA&guid=36a7a9d1-84ef-4973-8725-a19a7d9d428c
+[s138]: https://heritage.canadiana.ca/view/oocihm.lac_reel_t16439/73
+[s139]: https://heritage.canadiana.ca/view/oocihm.lac_reel_t16438/745
+[s140]: https://heritage.canadiana.ca/view/oocihm.lac_reel_t16439/100
+[s141]: https://heritage.canadiana.ca/view/oocihm.lac_reel_t16438/722
+[s142]: https://archives2.gnb.ca/Search/NewspaperVitalStats/Details.aspx?culture=en-CA&guid=18bf23ea-5cdd-4534-96b5-26706bf0d791
+[s143]: https://heritage.canadiana.ca/view/oocihm.lac_reel_t16438/782
+[s144]: https://heritage.canadiana.ca/view/oocihm.lac_reel_t16438/1127
 
 
 ---
 
-<p align="center"><a href="README.md">↑ Names</a> &nbsp;·&nbsp; <a href="../14-researchers-and-credits/README.md">← 14. Researchers &amp; Credits</a> &nbsp;·&nbsp; <a href="../README.md#contents">Contents</a></p>
+<p align="center"><a href="README.md">↑ Names</a> &nbsp;·&nbsp; <a href="../14-researchers-and-credits/README.md">← 14. Researchers &amp; Credits</a> &nbsp;·&nbsp; <a href="../README.md#contents">Contents</a> &nbsp;·&nbsp; <a href="../16-biographies/README.md">16. Island Biographies →</a></p>
 

@@ -112,6 +112,10 @@ Ships began arriving from Ireland in the spring of 1847, many carrying typhus. O
 - **Dr Mitchell** assisted Harding for some weeks in 1847 and had "a violent attack of the fever with delirium."[^cor47]
 - **Dr Robert Bayard** wrote to Perley on 7 July 1847 that the list of sick emigrants in the almshouse and hospital was "hourly increasing."[^ip10]
 
+### Nursing the sick
+
+Little is recorded about the nurses of 1847. One account survives from 1927. When the Celtic Cross was dedicated, the *Times-Globe* ran a story headed "Helped to Nurse the Sick on Island." The mother of the Saint John musician **Morton L. Harrison** had come out on a fever ship in 1847, caught typhus, recovered, and stayed on the island nursing the sick, working alongside Dr Collins. The paper called her one of "the band of 1847."[^tg13h] It is a son's recollection of his mother, printed eighty years after the event; her first name is not given. She is in the [staff index](../15-names/staff-and-officials.md), and the [dedication page](../04-cemeteries-and-memorials/dedication-1927.md) has the rest of that week's coverage.
+
 ## After 1847: rebuilding plans
 
 <p align="center"><a href="images/ip-62.jpg"><img src="images/ip-62.jpg" width="640" alt="John Cunningham, plan no. 1 for a new quarantine station, 26 January 1848"></a><br>
@@ -201,6 +205,8 @@ The [RS555 page](rs555-records.md#what-the-records-say) has transcriptions and s
 [^ip735]: *New Brunswick Courier*, 6 November 1847, as transcribed by PANB, Irish Portal newspaper database, item 735: https://archives2.gnb.ca/Irish/Databases/Newspapers/ArticleViewer.aspx?culture=en-CA&file=735
 [^ip717]: *New Brunswick Courier*, 11 September 1847, PANB Irish Portal newspaper database, item 717: https://archives2.gnb.ca/Irish/Databases/Newspapers/ArticleViewer.aspx?culture=en-CA&file=717
 [^acc47]: Mayor J. R. Partelow to F. P. Robinson, 22 November 1847 (copy), PANB RS555 B1c2b, F16226 frames 0132–0134. See [The doctors of 1847](rs555-records.md#the-doctors-of-1847).
+
+[^tg13h]: *Saint John Evening Times-Globe*, 13 Oct 1927, p. 20, "Helped to Nurse the Sick on Island / Mother of M. L. Harrison One of the Band of 1847": <https://www.newspapers.com/image/1111917840/> (Newspapers.com opens for subscribers).
 
 
 ---
