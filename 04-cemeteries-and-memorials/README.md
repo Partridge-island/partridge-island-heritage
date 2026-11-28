@@ -96,6 +96,9 @@ The Cross was the scene of yearly pilgrimages. In 1930, for example, the Ancient
 
 An earlier memorial to the Irish dead, put up in the 1890s, had decayed by the First World War.[^wiki] In the early and mid-1980s, memorials were placed by the Saint John Jewish community, the Loyal Orange Lodge, the Partridge Island Research Project and Partridge Island & Harbour Heritage Inc. They honour the Protestant, Catholic and Jewish immigrants buried in the island's graveyards, and all the Irish dead from 1830 to the 1920s.[^wiki] PANB holds a 1950 photograph of men standing behind the gravestone dedicated to Jewish immigrants (P211\2\12519) and burial-site plans from 1983 and 1985.[^cat]
 
+
+The Saint John Jewish community's own history links the Jewish graves to a later migration than the Irish. From about 1900, hundreds of Jewish immigrants from Eastern Europe came through the port of Saint John, escaping religious persecution and poverty. According to the Atlantic Jewish Council's history of the Saint John community, "those who fell ill were quarantined on Partridge Island and some are buried there." Their names have not yet been found.[^ajc]
+
 <p align="center"><a href="images/p116-243.jpg"><img src="images/p116-243.jpg" width="640" alt="A group looking at a stone with a cross mounted on it, 1963"></a><br>
 <sub><b>A group looking at a stone with a cross mounted on it, 1963.</b> Provincial Archives of New Brunswick, P116-243. <a href="https://github.com/Partridge-island/partridge-island-media/blob/main/archives/panb-images/PANB_P116-243.jpg">Full resolution</a></sub></p>
 
@@ -119,6 +122,8 @@ The full report is on its own page: **[WWII construction and the 19th-century ce
 [^wiki]: "Partridge Island (Saint John County)," Wikipedia. To be checked against primary sources.
 [^cat]: [Archives catalogue](../12-archive-and-sources/archives-catalogue.md): PANB P211\2\12519, P211\2\13531, P211\1\4612.
 [^ww2]: [WWII construction and the 19th-century cemetery](wwii-and-the-cemetery.md); LAC war diary T-16438 ([chapter 5](../05-military-defences/war-diary-1939-1941.md)); McDonald 1978, Parks Canada MRS 388 (cited only).
+
+[^ajc]: Atlantic Jewish Council, "The History of the Jewish Community in Saint John," historical background edited by Katherine Biggs-Craft, Curator of the Saint John Jewish Historical Museum: https://theajc.ca/history/the-jewish-community-of-saint-john/ (read 28 November 2026).
 
 
 ---

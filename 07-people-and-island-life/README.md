@@ -72,9 +72,7 @@ Soldiers were on the island from 1800 to 1947. Photographs in the Heritage Resou
 
 The island had its own school for the children of keepers, stewards and soldiers. **Jean MacCallum** taught there for eight years, ending in 1930, and wrote a history of the light station in 1931. Up to a dozen pupils sometimes attended, in vacant hospital rooms, homes, or the blockhouse beside the lighthouse. In 1909 the school reopened under the teacher **Eliza Hargreaves**, "in a room in the assistant lightkeeper's house."[^keepers] **Forbes Elliott** also taught on the island.[^wiki]
 
-<p align="center"><a href="images/p194-2213.jpg"><img src="images/p194-2213.jpg" width="640" alt="Students at the Partridge Island School"></a><br>
-<sub><b>Students at the Partridge Island School.</b> Provincial Archives of New Brunswick, P194-2213. <a href="https://github.com/Partridge-island/partridge-island-media/blob/main/archives/panb-images/PANB_P194-2213.jpg">Full resolution</a></sub></p>
-
+A 1923 photograph of the island school, shared with the UMass Boston "Mass. Memories Road Show," names the teacher as "Jean McCollum," taken here to be Jean MacCallum, and the pupils **Terrance and Charlie Cochrane**, **Margaret and Allen Hargrove**, **Margaret Kennedy** and **Vera Rutherford**. The photograph itself is not copied here (copyright restrictions).[^umass] The students in the photograph at the top of this chapter are from the Provincial Archives (P194-2213).
 
 ## Everyday life
 
@@ -141,6 +139,8 @@ The full research on outings and folklore, decade by decade: **[Picnics, excursi
 [^panb]: PANB P116 (Partridge Island, Heritage Resources Saint John collection), items 183–192.
 [^wiki]: "Partridge Island (Saint John County)," Wikipedia. To verify.
 [^outings]: [Picnics, excursions and folklore](picnics-excursions-and-folklore.md), parts A, D and E, with the newspaper sources for each item.
+
+[^umass]: "Partridge Island School 1923," Margaret Kennedy Desmond photographs, Mass. Memories Road Show, UMass Boston, on Digital Commonwealth: https://www.digitalcommonwealth.org/search/commonwealth-oai:v118tw59b. Names as recorded from the online caption in November 2026; the page now sits behind a bot check, so the wording still needs re-checking in a browser.
 
 
 ---

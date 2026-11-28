@@ -69,12 +69,13 @@ Many more historic maps of the harbour are known, from about 1813 onward. They a
 
 <table>
 <tr>
-<td align="center" valign="top" width="33%"><a href="images/aer41n.jpg"><img src="images/aer41n.jpg" width="250" alt="The island from the air, 1941, looking north"></a><br><sub>The island from the air, 1941, looking north<br><i>Directorate of History and Heritage (DND), 112.3A4 (D2), 1941; copy as reproduced in McDonald 1978 (use to be confirmed)</i></sub></td>
-<td align="center" valign="top" width="33%"><a href="images/aer41s.jpg"><img src="images/aer41s.jpg" width="250" alt="The island from the air, 1941, looking south"></a><br><sub>The island from the air, 1941, looking south<br><i>Directorate of History and Heritage (DND), 112.3A4 (D2), 1941; copy as reproduced in McDonald 1978 (use to be confirmed)</i></sub></td>
-<td align="center" valign="top" width="33%"><a href="images/aer43.jpg"><img src="images/aer43.jpg" width="250" alt="Vertical air photograph of the island, 21 May 1943"></a><br><sub>Vertical air photograph of the island, 21 May 1943<br><i>Library and Archives Canada, SJ1 CAC V952 (as reproduced in McDonald 1978; use to be confirmed)</i></sub></td>
+<td align="center" valign="top" width="50%"><a href="images/aer41s.jpg"><img src="images/aer41s.jpg" width="380" alt="The island from the air, 1941, looking south"></a><br><sub>The island from the air, 1941, looking south<br><i>Directorate of History and Heritage (DND), 112.3A4 (D2), 1941; copy as reproduced in McDonald 1978 (use to be confirmed)</i></sub></td>
+<td align="center" valign="top" width="50%"><a href="images/aer43.jpg"><img src="images/aer43.jpg" width="380" alt="Vertical air photograph of the island, 21 May 1943"></a><br><sub>Vertical air photograph of the island, 21 May 1943<br><i>Library and Archives Canada, SJ1 CAC V952 (as reproduced in McDonald 1978; use to be confirmed)</i></sub></td>
 </tr>
 </table>
 
+
+The 1941 photograph looking north is at the top of this page.
 
 These copies were scanned from their reproduction in McDonald 1978. Originals are held by the Directorate of History and Heritage and Library and Archives Canada.
 

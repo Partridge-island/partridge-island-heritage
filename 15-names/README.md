@@ -6,19 +6,19 @@
 
 **Every person named in the Collection's sources, in one place.** These master indexes gather the names from the quarantine records of 1846–48, the keepers' and hospital records, the 1939–41 war diary, newspaper notices from 1799 onwards, and the research behind every chapter. Each index has its own page, with a note on its sources, an A–Z table and a link from every name to the record or scan it comes from.
 
-**2,344 entries** in eight indexes, plus 27 vessels. Some people appear in more than one index (an emigrant who died on the island is in both *Patients* and *Deaths & burials*).
+**2,382 entries** in eight indexes, plus 27 vessels. Some people appear in more than one index (an emigrant who died on the island is in both *Patients* and *Deaths & burials*).
 
 | Index | Entries | What it covers |
 |---|---|---|
 | [Light keepers and assistants](keepers.md) | 48 | Keepers, assistants, fog-alarm men and their families |
-| [Doctors, quarantine and hospital staff, and officials](staff-and-officials.md) | 54 | Physicians, stewards, nurses, emigration officers and officials |
+| [Doctors, quarantine and hospital staff, and officials](staff-and-officials.md) | 62 | Physicians, stewards, nurses, emigration officers and officials |
 | [Soldiers and garrison](soldiers.md) | 201 | The 1939–41 war diary, and soldiers named in earlier records |
 | [Patients and immigrants](patients-and-immigrants.md) | 1,146 | The 1846–48 death returns, the 1848 hospital register, ship passengers |
 | [Deaths on the island, burials and memorials](burials-and-memorials.md) | 658 | Everyone known to have died on the island, and those it commemorates |
 | [Drownings](drownings.md) | 95 | Lives lost in the water at and near the island, with survivors and rescuers |
 | [Wrecks: vessels and crews](wrecks.md) | 61 | Vessels wrecked or in distress, their masters, crews and rescuers |
-| [Residents, families, workers and visitors](others.md) | 81 | Everyone else named in the sources: residents, teachers, pilots, picnickers |
-| [Every surname](every-surname.md) | 857 surnames | One A–Z list of every surname, showing which indexes it is in |
+| [Residents, families, workers and visitors](others.md) | 111 | Everyone else named in the sources: residents, teachers, pilots, tradesmen, picnickers |
+| [Every surname](every-surname.md) | 875 surnames | One A–Z list of every surname, showing which indexes it is in |
 
 ## How to use the indexes
 
@@ -41,8 +41,8 @@
 
 ## What is not here yet
 
-- The RS555 series A files, *Money and effects of deceased immigrants, 1847–55* (F16224), are scanned but not yet transcribed. They name many more of the 1847 dead.
-- No names have been found for deaths on the island from **1 to 5 August 1847**, or after **1 November 1847**. The arrivals of 1846 (the *Envoy*, *Pons Aelii*, *Racer* and others) are known only as ships.
+- The RS555 series A files, *Money and effects of deceased immigrants, 1847–55* (F16224), have been read: they hold only the manuscript of Perley's 1847 return (the seven names already here) and an 1855 letter about one more emigrant, Ellen White. They do not name more of the 1847 dead.
+- The 1847 lists run without a break from 7 May to 1 November. The *Courier* of 7 August printed the deaths "since 31st July" (18 names, included here). The station was broken up in the first week of November 1847 (*Courier*, 6 Nov). A very few patients too ill to be moved stayed on the island with the steward, McGowan, and his wife. No list of deaths after **1 November 1847** has been found. The arrivals of 1846 (the *Envoy*, *Pons Aelii*, *Racer* and others) are known only as ships.
 - The war diary for November 1941 to August 1944 (reels T-15471 to T-15474) has not been read. No garrison rolls for the First World War or the nineteenth century have been found.
 - Most assistant keepers before 1948 are still unnamed.
 - If you can help, see [open questions](../13-open-questions/README.md).

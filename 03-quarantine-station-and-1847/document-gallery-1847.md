@@ -317,6 +317,9 @@ New Brunswick Courier 20th October 1847 Return of Money and Effects of Deceased 
 
 </details>
 
+> [!NOTE]
+> **The manuscript differs from the printed list.** Perley's handwritten return (PANB RS555 series A, microfilm F16224 frame 0280) gives Michael Foley's money as **£4.1.0**, not £4.4.0. It also lists the chest of carpenter's tools as a separate "Also" item, to be delivered to an emigrant in Nova Scotia, so the chest was not William Pine's. The printed version runs the two together. See [Money and effects of deceased emigrants](rs555-records.md#money-and-effects-of-deceased-emigrants-series-a).
+
 ## Rebuilding the station, 1848
 
 ### 43. New Quarantine Station Plans

@@ -2,7 +2,7 @@
 
 Every surname in the eight name indexes, with links to the page and letter where it appears. Spellings are as the sources give them, so check neighbouring spellings too (for example **McCarthy**, **McCarty** and **Carty**, or **Reed** and **Reid**).
 
-**857 surnames.**
+**875 surnames.**
 
 **Jump to:** [A](#a) · [B](#b) · [C](#c) · [D](#d) · [E](#e) · [F](#f) · [G](#g) · [H](#h) · [I](#i) · [J](#j) · [K](#k) · [L](#l) · [M](#m) · [N](#n) · [O](#o) · [P](#p) · [Q](#q) · [R](#r) · [S](#s) · [T](#t) · [V](#v) · [W](#w) · [Y](#y)
 
@@ -21,7 +21,7 @@ Every surname in the eight name indexes, with links to the page and letter where
 | **Andrews** | [Keepers](keepers.md#a) (1) |
 | **Anningson** | [Soldiers](soldiers.md#a) (1) |
 | **Anthony** | [Drownings](drownings.md#a) (1), [Others](others.md#a) (1) |
-| **Armstrong** | [Soldiers](soldiers.md#a) (3) |
+| **Armstrong** | [Soldiers](soldiers.md#a) (3), [Others](others.md#a) (1) |
 | **Ashfield** | [Patients](patients-and-immigrants.md#a) (1) |
 | **Ashley** | [Staff](staff-and-officials.md#a) (1) |
 
@@ -51,10 +51,13 @@ Every surname in the eight name indexes, with links to the page and letter where
 | **Beattie** | [Soldiers](soldiers.md#b) (1) |
 | **Beatty** | [Patients](patients-and-immigrants.md#b) (2), [Deaths & burials](burials-and-memorials.md#b) (2) |
 | **Beck** | [Soldiers](soldiers.md#b) (1) |
+| **Beckwith** | [Others](others.md#b) (1) |
 | **Begley** | [Patients](patients-and-immigrants.md#b) (1), [Deaths & burials](burials-and-memorials.md#b) (1) |
+| **Bell** | [Others](others.md#b) (1) |
 | **Belyea** | [Others](others.md#b) (2) |
 | **Benson** | [Keepers](keepers.md#b) (1) |
 | **Bentley** | [Patients](patients-and-immigrants.md#b) (3) |
+| **Bernier** | [Soldiers](soldiers.md#b) (1) |
 | **Berryman** | [Drownings](drownings.md#b) (1) |
 | **Bisson** | [Soldiers](soldiers.md#b) (1), [Others](others.md#b) (3) |
 | **Blackson** | [Patients](patients-and-immigrants.md#b) (1), [Deaths & burials](burials-and-memorials.md#b) (1) |
@@ -64,13 +67,13 @@ Every surname in the eight name indexes, with links to the page and letter where
 | **Blizzard** | [Soldiers](soldiers.md#b) (1) |
 | **Boohan** | [Patients](patients-and-immigrants.md#b) (6) |
 | **Booker** | [Soldiers](soldiers.md#b) (1) |
-| **Bornior** | [Soldiers](soldiers.md#b) (1) |
 | **Boudreault** | [Soldiers](soldiers.md#b) (1) |
 | **Bourke** | [Patients](patients-and-immigrants.md#b) (5), [Deaths & burials](burials-and-memorials.md#b) (5) |
 | **Boyce** | [Patients](patients-and-immigrants.md#b) (4), [Deaths & burials](burials-and-memorials.md#b) (3), [Others](others.md#b) (1) |
 | **Boyd** | [Staff](staff-and-officials.md#b) (1) |
 | **Boyer** | [Soldiers](soldiers.md#b) (1), [Patients](patients-and-immigrants.md#b) (2), [Deaths & burials](burials-and-memorials.md#b) (2) |
 | **Brady** | [Patients](patients-and-immigrants.md#b) (1) |
+| **Brakay** | [Others](others.md#b) (1) |
 | **Bramley** | [Patients](patients-and-immigrants.md#b) (1) |
 | **Brannan** | [Patients](patients-and-immigrants.md#b) (1), [Deaths & burials](burials-and-memorials.md#b) (1) |
 | **Brannen** | [Patients](patients-and-immigrants.md#b) (2), [Deaths & burials](burials-and-memorials.md#b) (1) |
@@ -102,8 +105,8 @@ Every surname in the eight name indexes, with links to the page and letter where
 | Surname | Found in |
 |---|---|
 | **Cahill** | [Patients](patients-and-immigrants.md#c) (1) |
-| **Caima** | [Soldiers](soldiers.md#c) (1) |
 | **Cain** | [Patients](patients-and-immigrants.md#c) (1), [Deaths & burials](burials-and-memorials.md#c) (1) |
+| **Cairns** | [Soldiers](soldiers.md#c) (1) |
 | **Caithness** | [Soldiers](soldiers.md#c) (1) |
 | **Calder** | [Staff](staff-and-officials.md#c) (1) |
 | **Callaghan** | [Patients](patients-and-immigrants.md#c) (2), [Deaths & burials](burials-and-memorials.md#c) (2) |
@@ -138,6 +141,7 @@ Every surname in the eight name indexes, with links to the page and letter where
 | **Chestnut** | [Soldiers](soldiers.md#c) (1) |
 | **Chisholm** | [Soldiers](soldiers.md#c) (2) |
 | **Christy** | [Patients](patients-and-immigrants.md#c) (1), [Deaths & burials](burials-and-memorials.md#c) (1) |
+| **Chubb** | [Staff](staff-and-officials.md#c) (1) |
 | **Chute** | [Drownings](drownings.md#c) (1) |
 | **Claes** | [Soldiers](soldiers.md#c) (1) |
 | **Clance** | [Patients](patients-and-immigrants.md#c) (1), [Deaths & burials](burials-and-memorials.md#c) (1) |
@@ -151,7 +155,7 @@ Every surname in the eight name indexes, with links to the page and letter where
 | **Coates** | [Soldiers](soldiers.md#c) (1) |
 | **Cobain** | [Patients](patients-and-immigrants.md#c) (1) |
 | **Cochran** | [Patients](patients-and-immigrants.md#c) (1), [Deaths & burials](burials-and-memorials.md#c) (1) |
-| **Cochrane** | [Patients](patients-and-immigrants.md#c) (1), [Deaths & burials](burials-and-memorials.md#c) (1) |
+| **Cochrane** | [Patients](patients-and-immigrants.md#c) (1), [Deaths & burials](burials-and-memorials.md#c) (1), [Others](others.md#c) (2) |
 | **Coff** | [Patients](patients-and-immigrants.md#c) (1), [Deaths & burials](burials-and-memorials.md#c) (1) |
 | **Coffe** | [Patients](patients-and-immigrants.md#c) (1), [Deaths & burials](burials-and-memorials.md#c) (1) |
 | **Coffee** | [Patients](patients-and-immigrants.md#c) (2), [Deaths & burials](burials-and-memorials.md#c) (1) |
@@ -211,7 +215,7 @@ Every surname in the eight name indexes, with links to the page and letter where
 | **Crowley** | [Soldiers](soldiers.md#c) (1), [Patients](patients-and-immigrants.md#c) (9), [Deaths & burials](burials-and-memorials.md#c) (8) |
 | **Crozier** | [Soldiers](soldiers.md#c) (1) |
 | **Crummins** | [Patients](patients-and-immigrants.md#c) (2), [Deaths & burials](burials-and-memorials.md#c) (2) |
-| **Cuff** | [Patients](patients-and-immigrants.md#c) (1) |
+| **Cuff** | [Patients](patients-and-immigrants.md#c) (1), [Others](others.md#c) (1) |
 | **Culgin** | [Patients](patients-and-immigrants.md#c) (1), [Deaths & burials](burials-and-memorials.md#c) (1) |
 | **Cummidy** | [Patients](patients-and-immigrants.md#c) (1), [Deaths & burials](burials-and-memorials.md#c) (1) |
 | **Cummins** | [Patients](patients-and-immigrants.md#c) (1), [Deaths & burials](burials-and-memorials.md#c) (1) |
@@ -389,9 +393,9 @@ Every surname in the eight name indexes, with links to the page and letter where
 | **Hannah** | [Patients](patients-and-immigrants.md#h) (1), [Deaths & burials](burials-and-memorials.md#h) (1) |
 | **Hannigan** | [Patients](patients-and-immigrants.md#h) (1), [Deaths & burials](burials-and-memorials.md#h) (1) |
 | **Harden** | [Patients](patients-and-immigrants.md#h) (3) |
-| **Harding** | [Staff](staff-and-officials.md#h) (2), [Deaths & burials](burials-and-memorials.md#h) (1), [Others](others.md#h) (1) |
+| **Harding** | [Staff](staff-and-officials.md#h) (3), [Deaths & burials](burials-and-memorials.md#h) (1), [Others](others.md#h) (1) |
 | **Hargreaves** | [Others](others.md#h) (1) |
-| **Hargrove** | [Staff](staff-and-officials.md#h) (2) |
+| **Hargrove** | [Staff](staff-and-officials.md#h) (2), [Others](others.md#h) (2) |
 | **Harkins** | [Patients](patients-and-immigrants.md#h) (4) |
 | **Harlow** | [Soldiers](soldiers.md#h) (2) |
 | **Harper** | [Patients](patients-and-immigrants.md#h) (1) |
@@ -405,6 +409,7 @@ Every surname in the eight name indexes, with links to the page and letter where
 | **Haslett** | [Others](others.md#h) (1) |
 | **Hatfield** | [Soldiers](soldiers.md#h) (1), [Others](others.md#h) (1) |
 | **Haughn** | [Soldiers](soldiers.md#h) (1), [Drownings](drownings.md#h) (1), [Wrecks](wrecks.md#h) (1) |
+| **Haughney** | [Others](others.md#h) (1) |
 | **Hautagan** | [Patients](patients-and-immigrants.md#h) (1), [Deaths & burials](burials-and-memorials.md#h) (1) |
 | **Haynes** | [Patients](patients-and-immigrants.md#h) (1), [Deaths & burials](burials-and-memorials.md#h) (1) |
 | **Hazelwood** | [Keepers](keepers.md#h) (1) |
@@ -441,6 +446,7 @@ Every surname in the eight name indexes, with links to the page and letter where
 | **Hues** | [Patients](patients-and-immigrants.md#h) (1), [Deaths & burials](burials-and-memorials.md#h) (1) |
 | **Huestis** | [Keepers](keepers.md#h) (3), [Deaths & burials](burials-and-memorials.md#h) (2) |
 | **Hughes** | [Soldiers](soldiers.md#h) (1) |
+| **Hume** | [Others](others.md#h) (1) |
 | **Hunter** | [Drownings](drownings.md#h) (1) |
 | **Hurley** | [Patients](patients-and-immigrants.md#h) (2), [Deaths & burials](burials-and-memorials.md#h) (2), [Drownings](drownings.md#h) (1), [Wrecks](wrecks.md#h) (1) |
 | **Hurly** | [Patients](patients-and-immigrants.md#h) (1), [Deaths & burials](burials-and-memorials.md#h) (1) |
@@ -450,8 +456,8 @@ Every surname in the eight name indexes, with links to the page and letter where
 
 | Surname | Found in |
 |---|---|
+| **Iceton** | [Soldiers](soldiers.md#i) (1) |
 | **Inch** | [Drownings](drownings.md#i) (1) |
-| **Iooton** | [Soldiers](soldiers.md#i) (1) |
 | **Irvine** | [Others](others.md#i) (1) |
 | **Irving** | [Patients](patients-and-immigrants.md#i) (1), [Deaths & burials](burials-and-memorials.md#i) (1) |
 | **Irwin** | [Wrecks](wrecks.md#i) (1) |
@@ -462,6 +468,7 @@ Every surname in the eight name indexes, with links to the page and letter where
 |---|---|
 | **Jack** | [Keepers](keepers.md#j) (1) |
 | **Jackson** | [Patients](patients-and-immigrants.md#j) (2), [Deaths & burials](burials-and-memorials.md#j) (2) |
+| **James** | [Others](others.md#j) (1) |
 | **Jasper** | [Drownings](drownings.md#j) (1), [Wrecks](wrecks.md#j) (1) |
 | **Jennings** | [Patients](patients-and-immigrants.md#j) (2), [Deaths & burials](burials-and-memorials.md#j) (2) |
 | **Johnson** | [Soldiers](soldiers.md#j) (2), [Drownings](drownings.md#j) (1), [Wrecks](wrecks.md#j) (1) |
@@ -494,7 +501,7 @@ Every surname in the eight name indexes, with links to the page and letter where
 | **Keith** | [Soldiers](soldiers.md#k) (1) |
 | **Kelley** | [Soldiers](soldiers.md#k) (1), [Patients](patients-and-immigrants.md#k) (1), [Deaths & burials](burials-and-memorials.md#k) (1) |
 | **Kelly** | [Staff](staff-and-officials.md#k) (2), [Patients](patients-and-immigrants.md#k) (11), [Deaths & burials](burials-and-memorials.md#k) (8) |
-| **Kennedy** | [Patients](patients-and-immigrants.md#k) (14), [Deaths & burials](burials-and-memorials.md#k) (9) |
+| **Kennedy** | [Patients](patients-and-immigrants.md#k) (14), [Deaths & burials](burials-and-memorials.md#k) (9), [Others](others.md#k) (1) |
 | **Kennon** | [Patients](patients-and-immigrants.md#k) (1), [Deaths & burials](burials-and-memorials.md#k) (1) |
 | **Kenny** | [Patients](patients-and-immigrants.md#k) (2), [Deaths & burials](burials-and-memorials.md#k) (2) |
 | **Kerigan** | [Patients](patients-and-immigrants.md#k) (1), [Deaths & burials](burials-and-memorials.md#k) (1) |
@@ -507,7 +514,7 @@ Every surname in the eight name indexes, with links to the page and letter where
 | **Killady** | [Patients](patients-and-immigrants.md#k) (1), [Deaths & burials](burials-and-memorials.md#k) (1) |
 | **Killigan** | [Patients](patients-and-immigrants.md#k) (1), [Deaths & burials](burials-and-memorials.md#k) (1) |
 | **Kilmartin** | [Patients](patients-and-immigrants.md#k) (13), [Deaths & burials](burials-and-memorials.md#k) (1) |
-| **King** | [Patients](patients-and-immigrants.md#k) (6), [Deaths & burials](burials-and-memorials.md#k) (1) |
+| **King** | [Patients](patients-and-immigrants.md#k) (6), [Deaths & burials](burials-and-memorials.md#k) (1), [Others](others.md#k) (1) |
 | **Kingston** | [Patients](patients-and-immigrants.md#k) (1), [Deaths & burials](burials-and-memorials.md#k) (1) |
 | **Kinney** | [Patients](patients-and-immigrants.md#k) (1), [Deaths & burials](burials-and-memorials.md#k) (1) |
 | **Kirby** | [Patients](patients-and-immigrants.md#k) (1), [Deaths & burials](burials-and-memorials.md#k) (1) |
@@ -559,6 +566,7 @@ Every surname in the eight name indexes, with links to the page and letter where
 | **Lowrey** | [Patients](patients-and-immigrants.md#l) (1), [Deaths & burials](burials-and-memorials.md#l) (1) |
 | **Lunney** | [Patients](patients-and-immigrants.md#l) (1), [Deaths & burials](burials-and-memorials.md#l) (1) |
 | **Lunny** | [Others](others.md#l) (1) |
+| **Lunt** | [Others](others.md#l) (1) |
 | **Lynch** | [Patients](patients-and-immigrants.md#l) (4), [Deaths & burials](burials-and-memorials.md#l) (3), [Others](others.md#l) (3) |
 | **Lyons** | [Patients](patients-and-immigrants.md#l) (2) |
 
@@ -643,13 +651,13 @@ Every surname in the eight name indexes, with links to the page and letter where
 | **McGin** | [Patients](patients-and-immigrants.md#m) (1), [Deaths & burials](burials-and-memorials.md#m) (1) |
 | **McGiness** | [Patients](patients-and-immigrants.md#m) (1), [Deaths & burials](burials-and-memorials.md#m) (1) |
 | **McGinn** | [Patients](patients-and-immigrants.md#m) (2) |
-| **McGinnis** | [Patients](patients-and-immigrants.md#m) (1), [Deaths & burials](burials-and-memorials.md#m) (1), [Drownings](drownings.md#m) (1) |
+| **McGinnis** | [Patients](patients-and-immigrants.md#m) (1), [Deaths & burials](burials-and-memorials.md#m) (1), [Drownings](drownings.md#m) (1), [Others](others.md#m) (1) |
 | **McGitnely** | [Patients](patients-and-immigrants.md#m) (1), [Deaths & burials](burials-and-memorials.md#m) (1) |
 | **McGloan** | [Patients](patients-and-immigrants.md#m) (1), [Deaths & burials](burials-and-memorials.md#m) (1) |
 | **McGlone** | [Patients](patients-and-immigrants.md#m) (1) |
 | **McGoldrick** | [Patients](patients-and-immigrants.md#m) (3) |
 | **McGoldrief** | [Patients](patients-and-immigrants.md#m) (1), [Deaths & burials](burials-and-memorials.md#m) (1) |
-| **McGowan** | [Keepers](keepers.md#m) (1), [Staff](staff-and-officials.md#m) (1), [Patients](patients-and-immigrants.md#m) (11), [Deaths & burials](burials-and-memorials.md#m) (5), [Others](others.md#m) (6) |
+| **McGowan** | [Keepers](keepers.md#m) (1), [Staff](staff-and-officials.md#m) (2), [Patients](patients-and-immigrants.md#m) (11), [Deaths & burials](burials-and-memorials.md#m) (5), [Others](others.md#m) (6) |
 | **McGrath** | [Patients](patients-and-immigrants.md#m) (3), [Deaths & burials](burials-and-memorials.md#m) (2) |
 | **McGraugh** | [Patients](patients-and-immigrants.md#m) (1), [Deaths & burials](burials-and-memorials.md#m) (1) |
 | **McGuire** | [Patients](patients-and-immigrants.md#m) (5), [Deaths & burials](burials-and-memorials.md#m) (1) |
@@ -661,6 +669,7 @@ Every surname in the eight name indexes, with links to the page and letter where
 | **McKiel** | [Soldiers](soldiers.md#m) (1) |
 | **McKinnon** | [Soldiers](soldiers.md#m) (1) |
 | **McLaine** | [Patients](patients-and-immigrants.md#m) (1), [Deaths & burials](burials-and-memorials.md#m) (1) |
+| **McLardy** | [Others](others.md#m) (2) |
 | **McLaughlan** | [Patients](patients-and-immigrants.md#m) (1), [Deaths & burials](burials-and-memorials.md#m) (1) |
 | **McLaughlin** | [Soldiers](soldiers.md#m) (1), [Patients](patients-and-immigrants.md#m) (3), [Deaths & burials](burials-and-memorials.md#m) (2) |
 | **McLean** | [Soldiers](soldiers.md#m) (1), [Patients](patients-and-immigrants.md#m) (1), [Deaths & burials](burials-and-memorials.md#m) (1) |
@@ -672,11 +681,14 @@ Every surname in the eight name indexes, with links to the page and letter where
 | **McMullan** | [Patients](patients-and-immigrants.md#m) (1), [Deaths & burials](burials-and-memorials.md#m) (1) |
 | **McMurray** | [Patients](patients-and-immigrants.md#m) (1) |
 | **McNamara** | [Patients](patients-and-immigrants.md#m) (2) |
+| **McNaughton** | [Others](others.md#m) (1) |
 | **McNeely** | [Patients](patients-and-immigrants.md#m) (1), [Deaths & burials](burials-and-memorials.md#m) (1) |
 | **McNutt** | [Others](others.md#m) (1) |
+| **McPherson** | [Others](others.md#m) (1) |
 | **McRitchie** | [Soldiers](soldiers.md#m) (1) |
 | **McShannon** | [Patients](patients-and-immigrants.md#m) (1), [Deaths & burials](burials-and-memorials.md#m) (1) |
 | **McSharry** | [Patients](patients-and-immigrants.md#m) (3) |
+| **McSweeney** | [Others](others.md#m) (1) |
 | **Meehan** | [Patients](patients-and-immigrants.md#m) (1) |
 | **Meeney** | [Patients](patients-and-immigrants.md#m) (2) |
 | **Meloy** | [Patients](patients-and-immigrants.md#m) (1) |
@@ -685,6 +697,7 @@ Every surname in the eight name indexes, with links to the page and letter where
 | **Merritt** | [Soldiers](soldiers.md#m) (1) |
 | **Millar** | [Patients](patients-and-immigrants.md#m) (1) |
 | **Miller** | [Keepers](keepers.md#m) (1), [Soldiers](soldiers.md#m) (1) |
+| **Milliken** | [Others](others.md#m) (1) |
 | **Mills** | [Others](others.md#m) (2) |
 | **Milroy** | [Drownings](drownings.md#m) (1) |
 | **Milton** | [Drownings](drownings.md#m) (1), [Wrecks](wrecks.md#m) (1) |
@@ -719,7 +732,7 @@ Every surname in the eight name indexes, with links to the page and letter where
 | **Mulloy** | [Patients](patients-and-immigrants.md#m) (2) |
 | **Mulroon** | [Patients](patients-and-immigrants.md#m) (1), [Deaths & burials](burials-and-memorials.md#m) (1) |
 | **Murdock** | [Patients](patients-and-immigrants.md#m) (2) |
-| **Murphy** | [Patients](patients-and-immigrants.md#m) (5), [Deaths & burials](burials-and-memorials.md#m) (2), [Others](others.md#m) (1) |
+| **Murphy** | [Staff](staff-and-officials.md#m) (1), [Patients](patients-and-immigrants.md#m) (5), [Deaths & burials](burials-and-memorials.md#m) (2), [Others](others.md#m) (1) |
 | **Murray** | [Soldiers](soldiers.md#m) (2), [Patients](patients-and-immigrants.md#m) (9), [Deaths & burials](burials-and-memorials.md#m) (8), [Drownings](drownings.md#m) (1), [Wrecks](wrecks.md#m) (1), [Others](others.md#m) (2) |
 
 ### N
@@ -795,8 +808,9 @@ Every surname in the eight name indexes, with links to the page and letter where
 | **Potter** | [Patients](patients-and-immigrants.md#p) (1) |
 | **Powell** | [Wrecks](wrecks.md#p) (1) |
 | **Power** | [Patients](patients-and-immigrants.md#p) (1), [Deaths & burials](burials-and-memorials.md#p) (1) |
+| **Powers** | [Others](others.md#p) (1) |
 | **Preston** | [Patients](patients-and-immigrants.md#p) (2), [Deaths & burials](burials-and-memorials.md#p) (2) |
-| **Price** | [Patients](patients-and-immigrants.md#p) (1) |
+| **Price** | [Patients](patients-and-immigrants.md#p) (1), [Others](others.md#p) (1) |
 | **Priest** | [Drownings](drownings.md#p) (1), [Wrecks](wrecks.md#p) (1) |
 | **Punch** | [Patients](patients-and-immigrants.md#p) (1), [Deaths & burials](burials-and-memorials.md#p) (1) |
 | **Pye** | [Patients](patients-and-immigrants.md#p) (8) |
@@ -821,7 +835,7 @@ Every surname in the eight name indexes, with links to the page and letter where
 | **Read** | [Soldiers](soldiers.md#r) (1) |
 | **Real** | [Patients](patients-and-immigrants.md#r) (1), [Deaths & burials](burials-and-memorials.md#r) (1) |
 | **Reardon** | [Patients](patients-and-immigrants.md#r) (2), [Deaths & burials](burials-and-memorials.md#r) (2) |
-| **Reed** | [Keepers](keepers.md#r) (5), [Deaths & burials](burials-and-memorials.md#r) (2), [Drownings](drownings.md#r) (2), [Wrecks](wrecks.md#r) (1), [Others](others.md#r) (2) |
+| **Reed** | [Keepers](keepers.md#r) (5), [Deaths & burials](burials-and-memorials.md#r) (2), [Drownings](drownings.md#r) (2), [Wrecks](wrecks.md#r) (1), [Others](others.md#r) (3) |
 | **Regan** | [Patients](patients-and-immigrants.md#r) (1) |
 | **Reid** | [Staff](staff-and-officials.md#r) (1), [Soldiers](soldiers.md#r) (1) |
 | **Reiley** | [Patients](patients-and-immigrants.md#r) (1) |
@@ -832,6 +846,8 @@ Every surname in the eight name indexes, with links to the page and letter where
 | **Ritch** | [Drownings](drownings.md#r) (1) |
 | **Roach** | [Patients](patients-and-immigrants.md#r) (1), [Deaths & burials](burials-and-memorials.md#r) (1) |
 | **Roberts** | [Soldiers](soldiers.md#r) (1) |
+| **Robertson** | [Others](others.md#r) (2) |
+| **Robinson** | [Staff](staff-and-officials.md#r) (1) |
 | **Romhild** | [Soldiers](soldiers.md#r) (1) |
 | **Rooney** | [Patients](patients-and-immigrants.md#r) (5), [Deaths & burials](burials-and-memorials.md#r) (4) |
 | **Ross** | [Others](others.md#r) (1) |
@@ -839,7 +855,7 @@ Every surname in the eight name indexes, with links to the page and letter where
 | **Rourke** | [Patients](patients-and-immigrants.md#r) (1), [Drownings](drownings.md#r) (1), [Wrecks](wrecks.md#r) (1) |
 | **Ruddock** | [Staff](staff-and-officials.md#r) (1) |
 | **Russell** | [Drownings](drownings.md#r) (1), [Wrecks](wrecks.md#r) (1) |
-| **Rutherford** | [Staff](staff-and-officials.md#r) (1) |
+| **Rutherford** | [Staff](staff-and-officials.md#r) (1), [Others](others.md#r) (1) |
 | **Ryan** | [Patients](patients-and-immigrants.md#r) (9), [Deaths & burials](burials-and-memorials.md#r) (6), [Wrecks](wrecks.md#r) (1) |
 
 ### S
@@ -870,7 +886,8 @@ Every surname in the eight name indexes, with links to the page and letter where
 | **Sleran** | [Patients](patients-and-immigrants.md#s) (1), [Deaths & burials](burials-and-memorials.md#s) (1) |
 | **Small** | [Wrecks](wrecks.md#s) (1) |
 | **Smellie** | [Patients](patients-and-immigrants.md#s) (1), [Deaths & burials](burials-and-memorials.md#s) (1) |
-| **Smith** | [Keepers](keepers.md#s) (2), [Staff](staff-and-officials.md#s) (1), [Soldiers](soldiers.md#s) (1), [Patients](patients-and-immigrants.md#s) (1), [Deaths & burials](burials-and-memorials.md#s) (2), [Drownings](drownings.md#s) (1), [Wrecks](wrecks.md#s) (1) |
+| **Smith** | [Keepers](keepers.md#s) (2), [Staff](staff-and-officials.md#s) (2), [Soldiers](soldiers.md#s) (1), [Patients](patients-and-immigrants.md#s) (1), [Deaths & burials](burials-and-memorials.md#s) (2), [Drownings](drownings.md#s) (1), [Wrecks](wrecks.md#s) (1) |
+| **Smithson** | [Others](others.md#s) (1) |
 | **Snodgrass** | [Soldiers](soldiers.md#s) (1) |
 | **Snythe** | [Soldiers](soldiers.md#s) (1) |
 | **Soley** | [Drownings](drownings.md#s) (1), [Wrecks](wrecks.md#s) (1) |
@@ -949,17 +966,18 @@ Every surname in the eight name indexes, with links to the page and letter where
 | **Warner** | [Drownings](drownings.md#w) (1) |
 | **Warr** | [Soldiers](soldiers.md#w) (1) |
 | **Warwick** | [Staff](staff-and-officials.md#w) (1) |
-| **Watters** | [Soldiers](soldiers.md#w) (1), [Wrecks](wrecks.md#w) (1) |
+| **Waters** | [Staff](staff-and-officials.md#w) (1) |
+| **Watters** | [Soldiers](soldiers.md#w) (2), [Wrecks](wrecks.md#w) (1) |
 | **Watts** | [Soldiers](soldiers.md#w) (1) |
 | **Wedderburn** | [Staff](staff-and-officials.md#w) (1) |
 | **Welch** | [Patients](patients-and-immigrants.md#w) (4) |
 | **Weldon** | [Soldiers](soldiers.md#w) (1) |
 | **Welsh** | [Patients](patients-and-immigrants.md#w) (4), [Deaths & burials](burials-and-memorials.md#w) (3) |
-| **Wettore** | [Soldiers](soldiers.md#w) (1) |
+| **Wetmore** | [Staff](staff-and-officials.md#w) (1) |
 | **Wheaton** | [Soldiers](soldiers.md#w) (1) |
 | **Wheelan** | [Patients](patients-and-immigrants.md#w) (1), [Deaths & burials](burials-and-memorials.md#w) (1) |
 | **Whelpley** | [Drownings](drownings.md#w) (1) |
-| **White** | [Patients](patients-and-immigrants.md#w) (2), [Deaths & burials](burials-and-memorials.md#w) (1) |
+| **White** | [Patients](patients-and-immigrants.md#w) (2), [Deaths & burials](burials-and-memorials.md#w) (1), [Others](others.md#w) (1) |
 | **Whiting** | [Drownings](drownings.md#w) (1) |
 | **Wholeby** | [Patients](patients-and-immigrants.md#w) (1), [Deaths & burials](burials-and-memorials.md#w) (1) |
 | **Williams** | [Patients](patients-and-immigrants.md#w) (1) |

@@ -106,6 +106,8 @@ The **Provincial Archives of New Brunswick** built the **Irish Portal**, includi
 
 **Koral Lavorgna** wrote the introductory essay ["New Brunswick as a Home for Immigrants"](https://archives2.gnb.ca/Irish/Databases/ImmigrationRecords/text/en-CA/Immigrants.pdf) that accompanies the Irish Portal's presentation of the Provincial Secretary immigration records (RS555), the same series this Collection is now reading in full.
 
+PANB also issued a leaflet by **Jennifer Allaby**, *Bron Bron, mo bron / Sorrow sorrow, my sorrow: the Irish experience on Partridge Island* (undated). It is known here only from its entry in the National Library of Ireland catalogue (searched 28 November 2026) and has not yet been read.
+
 PANB also published a searchable name index to the [Saint John Almshouse admission registers](https://archives2.gnb.ca/Irish/Databases/Almshouse/) (including the Alms and Work House, the Emigrant Infirmary, and the Emigrant Orphan Asylum). Used together with Johnson's 1985 volume and Murphy's work on the orphan-asylum ledger, it is the main published route into the city's poor-relief records for the famine years.
 
 Other archives whose holdings underpin this Collection are listed in [chapter 14](README.md#archives-and-institutions) and in the [archives catalogue](../12-archive-and-sources/archives-catalogue.md): Library and Archives Canada and Canadiana Héritage, the New Brunswick Museum, the Directorate of History and Heritage (DND), the Saint John Free Public Library, and the diocesan archives.

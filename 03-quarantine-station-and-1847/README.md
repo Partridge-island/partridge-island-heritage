@@ -69,6 +69,7 @@ Ships began arriving from Ireland in the spring of 1847, many carrying typhus. O
 - Perley's return for **13–20 July** counted 223 sick, 375 healthy people held for observation, 26 deaths and 181 discharges. The *British Merchant* arrived from Cork on 5 August; 33 of her 338 passengers had died at sea.[^cor47]
 - On **26 August 1847** the Health Officer reported **800 emigrants on the island, about 600 of them sick**. 716 had been discharged since 1 August, and 46 had died in the past week.[^aug47]
 - The last ships were among the worst. When the *Aeolus* arrived in October, Perley found its passengers "in the most abject state of poverty and destitution."[^dp05]
+- In the first week of November 1847, "the Quarantine Establishment on Partridge Island was broken up," and the emigrants were moved to the Alms House Hospital in the city, "except a very few, who were too ill to be removed with safety." They stayed under a doctor's care, looked after by **McGowan, the Steward**, "who with his wife, remains on the Island."[^ip735]
 
 <table>
 <tr>
@@ -107,6 +108,7 @@ Ships began arriving from Ireland in the spring of 1847, many carrying typhus. O
 - **Dr George J. Harding**, Health Officer, signed the 1846 return of deaths. In 1847 he caught the fever and, "under great protest," was taken off the island.[^dp05][^staff]
 - **Dr William Stenning Harding**, his brother, became gravely ill with typhus in 1847, recovered, and took over. He served the station into the 1890s.[^staff]
 - **Dr James Patrick Collins**, born in County Cork about 1824, volunteered in June 1847. He caught typhus and died on **2 July 1847**, aged 23, in the light keeper's house. Nearly 4,000 people attended his funeral in Saint John. He is named on the Celtic Cross.[^dp05][^dcb] On 28 June the acting emigration agent wrote that both doctors sent to help Harding were ill with fever: "Doctor W. Harding was improving, but … Doctor Collins … would not survive his attack."[^cor47]
+- **Dr Wetmore** was sworn in to help on the island after Dr G. J. Harding fell ill in early August 1847, then declined. That left Dr W. S. Harding to do the Health Officer's work alone for three months, at £75 a month. In September Dr Wetmore was visiting the city's Alms House Hospital while Dr Paddock was ill with fever.[^acc47][^ip717]
 - **Dr Mitchell** assisted Harding for some weeks in 1847 and had "a violent attack of the fever with delirium."[^cor47]
 - **Dr Robert Bayard** wrote to Perley on 7 July 1847 that the list of sick emigrants in the almshouse and hospital was "hourly increasing."[^ip10]
 
@@ -169,6 +171,7 @@ Two gallery pages let you read the 1847 records on screen, and a third gathers t
 |---|---|
 | [**The 1847 document gallery**](document-gallery-1847.md) | 68 items from the PANB exhibition "In the Wake of Dark Passage": letters, quarantine lists, newspaper reports, the Board of Physicians report, the 1848 plans, with transcripts |
 | [**RS555 immigration record scans**](rs555-records.md) | 244 page images of provincial immigration records, 1846–55: the island's correspondence and accounts, the 1846 return of deaths, the Emigrants' Hospital register |
+| [**The Emigrant Hospital register, 1848**](emigrant-hospital-register-1848.md) | All 470 people in the Saint John city Emigrant Hospital, April 1848 to January 1849: where they were born, their ships, and who died |
 | [**Famine & Quarantine in Pictures**](famine-and-quarantine-in-pictures.md) | Paintings, prints, charts and photographs of the island from 1776 to the 1930s, with the 1847 pictures and the memorials, plus links to modern artworks that cannot be shown |
 
 The [RS555 page](rs555-records.md#what-the-records-say) has transcriptions and summaries of the 1846 return of deaths, the 1847–48 Emigrant Hospital returns, the 1854 cholera reports and the island's accounts. The 470 names in the 1848 city hospital register are now transcribed, and the key letters of 1846–54 are summarised by date. The accounts still need a full reading ([open questions 16–18](../13-open-questions/README.md#quarantine-station-and-1847)).
@@ -195,6 +198,9 @@ The [RS555 page](rs555-records.md#what-the-records-say) has transcriptions and s
 [^plans]: [Site records and plans](../06-buildings-and-foundations/site-records-and-plans.md), section 3.3 (R. C. John Dunn and the 1899 hospital).
 [^tj1924]: *Telegraph-Journal*, 19 July 1924, p. 14.
 [^dnd]: LAC war diary, 3rd (NB) Coast Brigade, Sept 1939 (T-16438, image 660). See [the war diary](../05-military-defences/war-diary-1939-1941.md).
+[^ip735]: *New Brunswick Courier*, 6 November 1847, as transcribed by PANB, Irish Portal newspaper database, item 735: https://archives2.gnb.ca/Irish/Databases/Newspapers/ArticleViewer.aspx?culture=en-CA&file=735
+[^ip717]: *New Brunswick Courier*, 11 September 1847, PANB Irish Portal newspaper database, item 717: https://archives2.gnb.ca/Irish/Databases/Newspapers/ArticleViewer.aspx?culture=en-CA&file=717
+[^acc47]: Mayor J. R. Partelow to F. P. Robinson, 22 November 1847 (copy), PANB RS555 B1c2b, F16226 frames 0132–0134. See [The doctors of 1847](rs555-records.md#the-doctors-of-1847).
 
 
 ---
