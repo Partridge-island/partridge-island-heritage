@@ -578,7 +578,7 @@ Every surname in the eight name indexes, with links to the page and letter where
 | **MacBeath** | [Soldiers](soldiers.md#m) (1) |
 | **MacCallum** | [Others](others.md#m) (1) |
 | **Mack** | [Patients](patients-and-immigrants.md#m) (1), [Deaths & burials](burials-and-memorials.md#m) (1) |
-| **MacLaren** | [Soldiers](soldiers.md#m) (1) |
+| **MacLaren** | [Soldiers](soldiers.md#m) (2) |
 | **Macmahon** | [Patients](patients-and-immigrants.md#m) (1) |
 | **Madden** | [Patients](patients-and-immigrants.md#m) (4), [Deaths & burials](burials-and-memorials.md#m) (2) |
 | **Madigan** | [Patients](patients-and-immigrants.md#m) (3) |

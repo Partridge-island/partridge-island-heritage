@@ -320,6 +320,23 @@ Permission from Parks Canada to show MRS 388 fig. 3 (Gasparac plan) before 2029.
 
 </details>
 
+### Other
+
+| # | Question | Status | Tags |
+|---|---|---|---|
+| Q27 | Is MacLaren Boulevard in Saint John named for David Laurence (Larry) MacLaren? | open | `needs-source` `good-first-task` |
+
+<details>
+<summary>Q27 in detail</summary>
+
+MacLaren Boulevard, in the east end of Saint John near Churchill Boulevard and Vimy Court, is probably named for David Laurence (Larry) MacLaren (1893–1960), lieutenant of the 6th Canadian Siege Battery, later Lieutenant-Governor of New Brunswick. This is not yet confirmed by a source.
+
+**To verify:** City of Saint John street-name records (and any contemporary newspaper notice of the naming).
+
+The question is about the street name only. A 1923 photograph titled "Larry MacLaren's Dugout" (PANB P116-52) has been identified as a dugout-style room in the basement of his house at 101 Coburg Street, Saint John, not a structure on Partridge Island; that point is closed and is recorded in the military chapter.
+
+</details>
+
 
 
 ## Smaller questions raised in the chapters
@@ -334,6 +351,7 @@ Permission from Parks Canada to show MRS 388 fig. 3 (Gasparac plan) before 2029.
 | When and where did the SS *Beaverhill* go aground? | ✅ answered: off the island Feb 1939; Hillyard's Reef Nov 1944 | [9](../09-wrecks-and-rescues/README.md#wrecks-and-groundings) |
 | What does the undated photograph of a lighthouse under construction (PANB P116-185) show? | open | [2](../02-light-station-and-fog-alarm/README.md#the-towers) |
 | What happened to the wartime buildings after the military left in 1947? | open | [5](../05-military-defences/README.md#after-the-war) |
+| Is MacLaren Boulevard in the east end of Saint John (near Churchill Boulevard and Vimy Court) named for David Laurence (Larry) MacLaren? Probably, but unconfirmed; to verify with City of Saint John street-name records. | open | [5](../05-military-defences/README.md#david-laurence-larry-maclaren) |
 
 
 ---

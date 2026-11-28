@@ -59,14 +59,13 @@ The light-station families are described in [Keepers of the light](../02-light-s
 
 <table>
 <tr>
-<td align="center" valign="top" width="33%"><a href="images/p116-189.jpg"><img src="images/p116-189.jpg" width="250" alt="A large group of men in uniform, Partridge Island"></a><br><sub>A large group of men in uniform, Partridge Island<br><i>Provincial Archives of New Brunswick, P116-189</i></sub></td>
-<td align="center" valign="top" width="33%"><a href="images/p116-184.jpg"><img src="images/p116-184.jpg" width="250" alt="Five signalmen at Partridge Island holding flags"></a><br><sub>Five signalmen at Partridge Island holding flags<br><i>Provincial Archives of New Brunswick, P116-184</i></sub></td>
-<td align="center" valign="top" width="33%"><a href="images/p116-52.jpg"><img src="images/p116-52.jpg" width="250" alt="&quot;Larry MacLaren&#x27;s Dugout,&quot; 1923"></a><br><sub>&quot;Larry MacLaren&#x27;s Dugout,&quot; 1923<br><i>Provincial Archives of New Brunswick, P116-52</i></sub></td>
+<td align="center" valign="top" width="50%"><a href="images/p116-189.jpg"><img src="images/p116-189.jpg" width="380" alt="A large group of men in uniform, Partridge Island"></a><br><sub>A large group of men in uniform, Partridge Island<br><i>Provincial Archives of New Brunswick, P116-189</i></sub></td>
+<td align="center" valign="top" width="50%"><a href="images/p116-184.jpg"><img src="images/p116-184.jpg" width="380" alt="Five signalmen at Partridge Island holding flags"></a><br><sub>Five signalmen at Partridge Island holding flags<br><i>Provincial Archives of New Brunswick, P116-184</i></sub></td>
 </tr>
 </table>
 
 
-Soldiers were on the island from 1800 to 1947. Photographs in the Heritage Resources collection show gun crews, signalmen and large groups in uniform, most undated. Among the men photographed on the island is the Nova Scotian novelist **Thomas Raddall**, who at one time worked there (PANB P116-183; caption incomplete in the catalogue).[^panb] The [military chapter](../05-military-defences/README.md) tells the soldiers' story.
+Soldiers were on the island from 1800 to 1947. Photographs in the Heritage Resources collection show gun crews, signalmen and large groups in uniform, most undated. Among the men photographed on the island is the Nova Scotian novelist **Thomas Raddall**, who at one time worked there (PANB P116-183; caption incomplete in the catalogue).[^panb] **David Laurence (Larry) MacLaren**, a lieutenant of the 6th Canadian Siege Battery, which formed on the island in March 1916, is profiled in [chapter 5](../05-military-defences/README.md#david-laurence-larry-maclaren). A 1923 photograph titled "Larry MacLaren's Dugout" (PANB P116-52) shows a dugout-style room in the basement of his house at 101 Coburg Street, Saint John, not a structure on the island. The [military chapter](../05-military-defences/README.md) tells the soldiers' story.
 
 ## The island school
 

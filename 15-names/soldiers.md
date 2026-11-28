@@ -2,7 +2,7 @@
 
 This index names the soldiers of the island garrison. Most come from the war diary of the 3rd (New Brunswick) Coast Brigade, Royal Canadian Artillery, September 1939 to October 1941, which records postings, promotions, courses and duties at the Partridge Island battery. A few earlier soldiers come from newspapers and the military chapter. See [chapter 5](../05-military-defences/README.md) and [the war diary](../05-military-defences/war-diary-1939-1941.md).
 
-**201 entries.** Download or search the full table as a spreadsheet: [`soldiers_and_garrison.csv`](https://github.com/Partridge-island/partridge-island-data/blob/main/data/names/soldiers_and_garrison.csv) in the data repository.
+**202 entries.** Download or search the full table as a spreadsheet: [`soldiers_and_garrison.csv`](https://github.com/Partridge-island/partridge-island-data/blob/main/data/names/soldiers_and_garrison.csv) in the data repository.
 
 > [!NOTE]
 > **Sources and how reliable they are.**
@@ -179,6 +179,7 @@ This index names the soldiers of the island garrison. Most come from the war dia
 | Surname | Given names | Variants | Role / details | Date(s) | Ship | Age / origin | Source |
 |---|---|---|---|---|---|---|---|
 | **MacBeath** | S.L. | Mabeath S.L. (OCR); Mebeath S.L. (OCR) | Gunner, 3rd (NB) Coast Brigade/Regiment RCA; regimental no. G13095; named on 2 diary pages | Sep 1939–Oct 1941 |  |  | [LAC war diary (machine-read, check the scan): T-16438 p.0710, T-16438 p.0745][s87] |
+| **MacLaren** | David Laurence (Larry) | D. L. MacLaren; D.L. MacLaren; Larry MacLaren | Lieutenant, 6th Canadian Siege Battery (formed on Partridge Island, Mar 1916); CEF artillery 1916–17; wounded at Vimy Ridge; founded the Byng Boys' Club, 1919; 52nd Mayor of Saint John, 1936–40; Minister of National Revenue, Apr 1945; 20th Lieutenant-Governor of New Brunswick, 1945–58; 60th Mayor of Saint John, 1958–60. The 1923 photograph titled "Larry MacLaren's Dugout" (PANB P116-52) shows a dugout-style room in the basement of his house at 101 Coburg Street, Saint John, not a structure on the island. Fuller profile in [chapter 5](../05-military-defences/README.md#david-laurence-larry-maclaren). | 1893–1960; on the island 1916; reunion 1953 |  |  | [Telegraph-Journal, 27 Jul 1953, p. 14; PANB P116-52, P116-108, P116-139; Wikipedia; Find a Grave memorial 203369591; oral account from the child of a former member of MacLaren's household staff, communicated to the heritage group, Nov 2026][s143] |
 | **MacLaren** | J.A. | Maolaren J.A. (OCR) | Lieutenant, 3rd (NB) Coast Brigade/Regiment RCA; named on 3 diary pages | Sep 1939–Oct 1941 |  |  | [LAC war diary (machine-read, check the scan): T-16439 p.0020, T-16439 p.0103, T-16439 p.0237][s88] |
 | **Marchbank** | B.L. | Marohbank B.L. (OCR) | Gunner, 3rd (NB) Coast Brigade/Regiment RCA; regimental no. G12225; named on 1 diary page | Sep 1939–Oct 1941 |  |  | [LAC war diary (machine-read, check the scan): T-16438 p.1116][s40] |
 | **Marr** | K. |  | Gunner, 3rd (NB) Coast Brigade/Regiment RCA; named on 8 diary pages | Sep 1939–Oct 1941 |  |  | [LAC war diary (machine-read, check the scan): T-16438 p.1805, T-16438 p.1818, T-16439 p.0046, T-16439 p.0074, T-16439 p.0147, T-16439 p.0211 …][s89] |
@@ -459,6 +460,7 @@ This index names the soldiers of the island garrison. Most come from the war dia
 [s140]: https://archives2.gnb.ca/Search/NewspaperVitalStats/Details.aspx?culture=en-CA&guid=18bf23ea-5cdd-4534-96b5-26706bf0d791
 [s141]: https://heritage.canadiana.ca/view/oocihm.lac_reel_t16438/782
 [s142]: https://heritage.canadiana.ca/view/oocihm.lac_reel_t16438/1127
+[s143]: ../05-military-defences/README.md#david-laurence-larry-maclaren
 
 
 ---

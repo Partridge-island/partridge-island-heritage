@@ -9,6 +9,9 @@
 > [!NOTE]
 > Titles are the archive's own. Some are incomplete or uncertain, and a few photographs were scanned sideways from album pages. Many 20th-century photographs need a rights check before publication.
 
+> [!NOTE]
+> One correction of place: **PANB P116-52**, titled "Larry MacLaren's Dugout" and dated 1923, is not a structure on the island. It shows a dugout-style room in the basement of David Laurence (Larry) MacLaren's house at 101 Coburg Street, Saint John. The fuller caption and sources are in [chapter 5](../05-military-defences/README.md#david-laurence-larry-maclaren).
+
 ## Photographs
 
 61 items. Click any picture to open it at full resolution.
