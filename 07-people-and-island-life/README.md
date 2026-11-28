@@ -50,8 +50,8 @@ Sources: PANB RS555 and Irish Portal; newspapers; PANB catalogue.[^staff]
 
 The light-station families are described in [Keepers of the light](../02-light-station-and-fog-alarm/keepers.md). A few glimpses:
 
-- **The Wilsons** are the best documented. James Woodburn Wilson, born in Dunfermline, Scotland, in 1832, came to run the fog alarm in 1859–60 and kept the light from 1873 to 1900. He and his wife Janet ("Jessie") raised ten children, several born or raised on the island.[^keepers]
-- **The McGowans.** Nellie McGowan's diary of 1902 is the best everyday record of island life. Harold Wright published it as *The Diary of Nellie McGowan* (1984).[^keepers]
+- **The Wilsons** are the best documented ([biography of James Wilson](../16-biographies/james-wilson.md)). James Woodburn Wilson, born in Dunfermline, Scotland, in 1832, came to run the fog alarm in 1859–60 and kept the light from 1873 to 1900. He and his wife Janet ("Jessie") raised ten children, several born or raised on the island.[^keepers]
+- **The McGowans.** Nellie McGowan's diary of 1902 is the best everyday record of island life. Harold Wright published it as *The Diary of Nellie McGowan* (1984); see [her biography](../16-biographies/nellie-mcgowan.md).[^keepers]
 - **The Days.** On 11 November 1918 Hazel Day, the keeper's daughter, raised the signal flags announcing the Armistice.[^keepers]
 - **The Furnesses** lived on the island from 1950 to 1966. A daughter's published memoir describes rowing, pranks on the assistant keepers, the "old Hargrove house," the old hospital and the fog-alarm office.[^keepers]
 
@@ -67,9 +67,24 @@ The light-station families are described in [Keepers of the light](../02-light-s
 
 Soldiers were on the island from 1800 to 1947. Photographs in the Heritage Resources collection show gun crews, signalmen and large groups in uniform, most undated. Among the men photographed on the island is the Nova Scotian novelist **Thomas Raddall**, who at one time worked there (PANB P116-183; caption incomplete in the catalogue).[^panb] **David Laurence (Larry) MacLaren**, a lieutenant of the 6th Canadian Siege Battery, which formed on the island in March 1916, is profiled in [chapter 5](../05-military-defences/README.md#david-laurence-larry-maclaren). A 1923 photograph titled "Larry MacLaren's Dugout" (PANB P116-52) shows a dugout-style room in the basement of his house at 101 Coburg Street, Saint John, not a structure on the island. The [military chapter](../05-military-defences/README.md) tells the soldiers' story.
 
+## People with a page of their own
+
+A few islanders have a biography page of their own. Groups stay on this page; individuals are in [chapter 16, Island Biographies](../16-biographies/README.md):
+
+- **[Jean A. MacCallum (Jean Sweet)](../16-biographies/jean-maccallum.md)**: island teacher, about 1922 to 1930; later writer and broadcaster.
+- **[James Woodburn Wilson](../16-biographies/james-wilson.md)**: 1832 to 1911; keeper of the light 1873 to 1900.
+- **[Nellie McGowan](../16-biographies/nellie-mcgowan.md)**: steward's daughter; kept a diary on the island in 1902.
+- **[David Laurence (Larry) MacLaren](../16-biographies/david-laurence-maclaren.md)**: 1893 to 1960; officer of the 6th Siege Battery, mayor, minister, Lieutenant-Governor.
+- **[Harold E. Wright](../16-biographies/harold-e-wright.md)**: historian; founder of the Partridge Island Research Project (1977).
+
+
+Also in that chapter: [Diaries & Journals](../16-biographies/diaries-and-journals.md), every diary and logbook found that was written on the island.
+
 ## The island school
 
-The island had its own school for the children of keepers, stewards and soldiers. **Jean MacCallum** taught there for eight years, ending in 1930, and wrote a history of the light station in 1931. Up to a dozen pupils sometimes attended, in vacant hospital rooms, homes, or the blockhouse beside the lighthouse. In 1909 the school reopened under the teacher **Eliza Hargreaves**, "in a room in the assistant lightkeeper's house."[^keepers] **Forbes Elliott** also taught on the island.[^wiki]
+The island had its own school for the children of keepers, stewards and soldiers. **Jean MacCallum** taught there, probably from about 1922 to 1930 (the sources say six or eight years), and wrote the island's first newspaper histories ([her biography](../16-biographies/jean-maccallum.md)). Up to a dozen pupils sometimes attended, in vacant hospital rooms, homes, or the blockhouse beside the lighthouse. In 1909 the school reopened under the teacher **Eliza Hargreaves**, "in a room in the assistant lightkeeper's house."[^keepers] **Forbes Elliott** also taught on the island.[^wiki]
+
+**The schoolhouse was a fort.** MacCallum described the school in 1931 as "a sturdy little building, clapboarded without, and sheathed inside, but between these, are strong brick walls," with the old earthworks for a fence and "the remains of old cannon" for playground equipment. The brick had been so well mortared that when the porch was enlarged "it was found almost impossible to separate enough of the bricks." Below it she found a cellar divided into "three or four sections or rooms" and concluded that the school was "a brick building in disguise" over an older foundation (see [military defences](../05-military-defences/README.md#early-defences-17801900)). She also recorded a local tale: "long ago a little Harding girl found an old boot, the sole of which was lined with gold sovereigns!"[^mac1931]
 
 A 1923 photograph of the island school, shared with the UMass Boston "Mass. Memories Road Show," names the teacher as "Jean McCollum," taken here to be Jean MacCallum, and the pupils **Terrance and Charlie Cochrane**, **Margaret and Allen Hargrove**, **Margaret Kennedy** and **Vera Rutherford**. The photograph itself is not copied here (copyright restrictions).[^umass] The students in the photograph at the top of this chapter are from the Provincial Archives (P194-2213).
 
@@ -134,6 +149,7 @@ The full research on outings and folklore, decade by decade: **[Picnics, excursi
 ## Sources
 
 [^wright]: Harold E. Wright, quoted in "Partridge Island history not all doom and gloom," *Your Saint John*. https://yoursaintjohn.ca/partridge-island-history-not-all-doom-gloom/
+[^mac1931]: Jean A. MacCallum, "Partridge Island Kiddies' School Is One-Time Fort," *Evening Times-Globe*, 25 November 1931, p. 5: <https://www.newspapers.com/image/1111473544/>. Quoted briefly; in copyright (status unverified).
 [^keepers]: [Keepers of the light](../02-light-station-and-fog-alarm/keepers.md), sections on families and other island families, citing *Telegraph-Journal* 16 Oct 1948, 13 Sep 1950; *Times-Globe* 11 Jul 1931; *Daily Telegraph* 22 Aug 1903; *St. John Standard* 13 Dec 1913; Find a Grave; Wright 1984.
 [^staff]: Working files: `people/quarantine-staff-doctors-and-chaplains.md`; PANB catalogue (`panb_items.csv`) for Dr Warwick, P107\1\13.
 [^panb]: PANB P116 (Partridge Island, Heritage Resources Saint John collection), items 183–192.

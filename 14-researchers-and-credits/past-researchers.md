@@ -14,9 +14,9 @@ Works still in copyright are cited and linked, not copied. Living people's conta
 
 The island's first historians were often people who lived or worked there, or who recorded what they were told.
 
-**Jean A. MacCallum** (later **Jean Sweet**) taught at the island school for eight years, until 1930. In 1931 she wrote a history of the light station from the memories of **Mary Wilson**, daughter of keeper James Wilson. Mary recalled that her grandmother had been quarantined on the island in 1836, and later gave Sweet the names of two keepers who served before Wilson; Sweet did not print those names. A 1968 column by Sweet is one of the trails still worth following for those missing names.[^maccallum]
+**Jean A. MacCallum** (later **Jean Sweet**; [full biography](../16-biographies/jean-maccallum.md)) taught at the island school for eight years, until 1930. In 1931 she wrote a history of the light station from the memories of **Mary Wilson**, daughter of keeper James Wilson. Mary recalled that her grandmother had been quarantined on the island in 1836, and later gave Sweet the names of two keepers who served before Wilson; Sweet did not print those names. A 1968 column by Sweet is one of the trails still worth following for those missing names.[^maccallum]
 
-**Nellie McGowan** kept a diary of island life in 1902, while her family was at the quarantine station. It is the best first-hand record of everyday life on the island. Harold E. Wright edited and published it in 1984 as *The Diary of Nellie McGowan, Partridge Island Quarantine Station, 1902*.[^wright-pubs]
+**Nellie McGowan** ([biography](../16-biographies/nellie-mcgowan.md)) kept a diary of island life in 1902, while her family was at the quarantine station. It is the best first-hand record of everyday life on the island. Harold E. Wright edited and published it in 1984 as *The Diary of Nellie McGowan, Partridge Island Quarantine Station, 1902*.[^wright-pubs]
 
 **William Francis Ganong** (1864–1941), the New Brunswick botanist, cartographer and historian, recorded the island's Wolastoqey name (written in later sources as Quak-m'kagan'ik or Quakm'kay'ganik), usually glossed as "a piece cut out." Later writers have relied on his record. The spelling, meaning and which Nation's name it is still need to be confirmed with Wolastoqey knowledge-keepers before any public use.[^ganong]
 
@@ -29,6 +29,8 @@ Behind these writers stand the people who made the original records later resear
 ## The Partridge Island Research Project and twentieth-century researchers
 
 ### Harold E. Wright and the Partridge Island Research Project
+
+*A biography page is at [Harold E. Wright](../16-biographies/harold-e-wright.md).*
 
 **Harold E. Wright** of Saint John has researched and written about the island since the mid-1970s. He has said the work began informally in 1974 and was put on a formal footing on 4 November 1977, as the **Partridge Island Research Project**. Without that work, much of what is now known about the quarantine station, the keepers and the island families would have been scattered or lost.[^wright-podcast]
 

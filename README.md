@@ -42,6 +42,9 @@ The Partridge Island Heritage Collection gathers what is known about the island,
 <td align="center" valign="top" width="33%"><a href="14-researchers-and-credits/README.md"><img src="images/cards/14.jpg" width="240" alt="Researchers &amp; Credits"></a><br><a href="14-researchers-and-credits/README.md"><b>14. Researchers &amp; Credits</b></a><br><sub>Harold Wright, the Research Project, and all who helped</sub></td>
 <td align="center" valign="top" width="33%"><a href="15-names/README.md"><img src="images/cards/15.jpg" width="240" alt="Names"></a><br><a href="15-names/README.md"><b>15. Names</b></a><br><sub>Master name indexes: keepers, staff, soldiers, patients, the dead, drownings, wrecks</sub></td>
 </tr>
+<tr>
+<td align="center" valign="top" width="33%"><a href="16-biographies/README.md"><img src="images/cards/16.jpg" width="240" alt="Island Biographies"></a><br><a href="16-biographies/README.md"><b>16. Island Biographies</b></a><br><sub>People with a story of their own, and the diaries they left</sub></td>
+</tr>
 </table>
 
 

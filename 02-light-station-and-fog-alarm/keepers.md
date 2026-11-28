@@ -8,6 +8,9 @@
 
 **On this page:** [The list](#the-list) · [What the early records show](#what-the-early-records-show) · [Obituaries and later career records](#obituaries-and-later-career-records) · [Detailed research tables](#detailed-research-tables) · [Light-station families](#light-station-families) · [Often confused with keepers](#often-confused-with-keepers) · [Sources](#sources)
 
+> [!TIP]
+> **Biographies:** [James Woodburn Wilson](../16-biographies/james-wilson.md), keeper 1873 to 1900. For the diaries and logbooks found for the island (and the keepers' diaries looked for and not found), see [Diaries & Journals](../16-biographies/diaries-and-journals.md).
+
 > [!NOTE]
 > Harold E. Wright counted "over two dozen light keepers and their assistants" over almost two hundred years, eight of them of Irish background. Other accounts say about three dozen. The list below has about sixteen head keepers; finding the rest is [open questions 5 and 6](../13-open-questions/README.md).
 

@@ -12,17 +12,11 @@ A fuller list of past researchers, with their works and what each contributed to
 
 ## Harold E. Wright and the Partridge Island Research Project
 
-**Harold E. Wright** of Saint John has researched and written about the island since the early 1980s, through the **Partridge Island Research Project**. Among the things this Collection owes to that work:
+**Harold E. Wright** of Saint John has researched and written about the island since the mid-1970s, through the **Partridge Island Research Project**. Among the things this Collection owes to that work are the count of "over two dozen light keepers and their assistants," the Day Collection, **The Diary of Nellie McGowan** (1984), much of the history of the quarantine station, the first public picnic on the island in August 1984, and the exhibition material now in PANB's P110 file, from which many images in the Collection come.
 
-- the count of "over two dozen light keepers and their assistants," eight of them of Irish background;
-- the **Day Collection**, including the story of Hazel Day and the Armistice flags of 1918;
-- the publication of **The Diary of Nellie McGowan** (1984), the best record of everyday island life;
-- much of the history of the quarantine station, used in the Provincial Archives' exhibition;
-- the first public picnic on the island in August 1984, and many talks and broadcasts about it (PANB holds recordings of some, such as Fundy Cable programmes of 1986 and 1993–96).[^cat]
+**His full profile, with his publications and where to read them, is on his biography page: [Harold E. Wright](../16-biographies/harold-e-wright.md).** See also [Past Researchers](past-researchers.md#harold-e-wright-and-the-partridge-island-research-project).
 
-Exhibition material produced by the Project is in PANB's P110 file, from which many images in the Collection come. The Society credits the Project wherever its work is used and does not reuse its name.
-
-In the 1980s, the Project, the Saint John Jewish community, the Loyal Orange Lodge and **Partridge Island & Harbour Heritage Inc.** placed memorials on the island ([chapter 4](../04-cemeteries-and-memorials/README.md#later-memorials)).
+In the 1980s, the Project, the Saint John Jewish community, the Loyal Orange Lodge and **Partridge Island & Harbour Heritage Inc.** placed memorials on the island ([chapter 4](../04-cemeteries-and-memorials/README.md#later-memorials)). Exhibition material produced by the Project is in PANB's P110 file. The Society credits the Project wherever its work is used and does not reuse its name.
 
 ## Earlier writers and keepers of memory
 
