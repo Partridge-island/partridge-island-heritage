@@ -38,7 +38,7 @@
 
 Keeper gap 1827-1830 between Lewis Huestis and James Reed. (NB House of Assembly Journals)
 
-## Notes
+**Notes**
 - **Nov 2026:** Lewis Huestis died in office on 19 June 1828 (*NB Courier* 21 Jun 1828, DFJ). So the gap runs from **June 1828**, not 1827.
 - James Reed was keeper at his death on 20 Sep 1835 (*Royal Gazette* 30 Sep 1835, DFJ).
 - **Nov 2026 (later):** *The Saint John Almanack* for 1831 lists "Keeper of Light on Partridge Island — James Reed" (Canadiana oocihm.8_02229_1, p. 38 of the scan), and so does the *NB Almanack* for 1832 (oocihm.38416, p. 79). So James Reed was keeper by late 1830, and the gap is June 1828 to late 1830.
@@ -51,7 +51,7 @@ Keeper gap 1827-1830 between Lewis Huestis and James Reed. (NB House of Assembly
 
 Huestis start date, 1810 or 1812.
 
-## Notes
+**Notes**
 - **Nov 2026:** Huestis "resided 19 years on Partridge Island, Superintendant of Light House" at his death on 19 June 1828, which puts his arrival about 1809–10.
 - His wife Sarah had "resided nearly 20 years" on the island at her death in Feb 1827.
 - Samuel Duffy was "formerly light house keeper" at his own death in Dec 1811.
@@ -71,7 +71,7 @@ S. W. Herrington, 1927: on one list only.
 
 Edward Richard named lightkeeper Sept 1950 vs Thomas Furness 1950-1966.
 
-## Notes
+**Notes**
 - **Nov 2026:** TJ 13 Sep 1950 calls Edward Richard "lightkeeper." His family had spent the previous school year on the island, and he spoke of giving up the job.
 - Most likely he served briefly, about 1949–50, between Harold Lauder and Thomas Furness, and Furness followed late in 1950.
 - Still needed: a Department of Transport appointment record or a 1949–51 newspaper notice.
@@ -97,7 +97,7 @@ Assistant keepers: work through Marine and Fisheries annual reports and Sessiona
 
 Destaffing date, 1986 or 1989.
 
-## Notes
+**Notes**
 - **Nov 2026:** No record from the time found yet.
 - 1986: Lighthouse Friends, whose keeper list ends with Ralph Eldridge "until 1986, the year Partridge Island Lighthouse was de-staffed."
 - 1989: FHBRO, and TJ 3 Jul 1997 / TG 2 Jul 1997 ("last lighthouse keeper left the island in 1989, after the lighthouse was automated").
@@ -125,7 +125,7 @@ The Lighthouse Act of 1788 (28 Geo. III c. 4) only funds the *support* of a ligh
 
 His father James Reed died in office in Sept 1835, and a keeper's journal quoted in 1875 already shows Alexander rescuing a pilot in 1840. The usual list starts him in 1843. Who kept the light between 1835 and 1843, and who was the "Mr. Holmes" of 1836?
 
-## Notes
+**Notes**
 - **Nov 2026:** **Answered: 1835.** The *New-Brunswick Almanack* for 1835 names James Reed as keeper; the almanacs for 1836, 1837 and 1840 name "Alexander Reed, Keeper of the Partridge Island Light House" (Canadiana oocihm.38419 p.52; 38420 p.50; 38421 p.13; 32341 p.43). The *NB Courier* of 7 Mar 1840 also calls him keeper (DFJ guid 4ccbc52c-ebba-4000-a282-cd99ea727612). There was no 1835–43 gap.
 - **"Mr. Holmes":** not the head keeper in 1836. Edward G. Holmes, 85, died "at residence of Alexander REED, Partridge Island" (*Morning Telegraph*, 2 Nov 1867; DFJ guid c981a659-2f31-4877-b075-3dd3f7d620a3). He is probably the Holmes remembered in 1931, as a member of the household or an assistant; still unconfirmed.
 - **Almanacs 1838–43, checked Nov 2026:** the NB Almanack for 1838 (oocihm.38422 p.6), 1839 (38423 p.22), 1841 (39607 p.26), 1842 (38425 p.24) and 1843 (39608 p.23) all name "Alexander Reed, Keeper of the Partridge Island Light House". The run 1836–43 is now unbroken.
@@ -147,7 +147,7 @@ His father James Reed died in office in Sept 1835, and a keeper's journal quoted
 
 Transcribe RS555 B1c3, Emigrants' Hospital patients 1847-49 (35 pages, unread).
 
-## Notes
+**Notes**
 - **Nov 2026:** Series read in outline.
 - Frame 0173 is the Emigrant Hospital (Saint John city) return for 8 May–30 Aug 1847: 1,148 admitted, 377 discharged, 213 died, 558 remaining (signed William Craig, Keeper).
 - Frames 0174–0206 are the 1848 register: 470 people (224 male, 246 female), 30 Apr 1848–1 Jan 1849, with name, age, place of birth, disability and deaths.
@@ -163,7 +163,7 @@ Transcribe RS555 B1c3, Emigrants' Hospital patients 1847-49 (35 pages, unread).
 
 Read RS555 B1c2c, return of deaths at the PI hospital, 1846.
 
-## Notes
+**Notes**
 - **Nov 2026:** Transcribed in the Collection (chapter 3, RS555 page). Eight deaths, 19 May–16 June 1846, from the *Envoy* (Londonderry), *Albion*, *Martha* and *Coxon* (Cork) and *Sir James McDonnell* (Tralee). Signed G. J. Harding, 24 June 1846.
 
 </details>
@@ -173,7 +173,7 @@ Read RS555 B1c2c, return of deaths at the PI hospital, 1846.
 
 Read RS555 B1c2a correspondence (93 pp.) and B1c2b accounts (48 pp.).
 
-## Notes
+**Notes**
 - **Nov 2026:** Skimmed. Key items read so far:
   - Harding's report of 26 Aug 1847 (800 on the island, about 600 sick, 46 deaths in a week)
   - the 1854 cholera ship *Blanche*: daily reports 24 Apr–9 May, and the mayor's telegram of 20 Apr ("34 deaths")
@@ -210,7 +210,7 @@ Read RS555 B1c2a correspondence (93 pp.) and B1c2b accounts (48 pp.).
 
 Identify the *Blanche* and her voyage: her port of departure and line (the mayor's telegram says "Black Ball Line, 34 deaths"), the number of passengers, the names of those who died at sea and on the island, and where they were buried. Sources to try: Saint John papers for April–May 1854, Lloyd's List, and the rest of RS555 B1c2a.
 
-## Notes
+**Notes**
 - **Nov 2026:** Harding's letter of about 21 April 1854 (RS555 B1c2a frame 0103) says that he inspected the *Blanche* **from Liverpool** on the 20th. "Asiatic Cholera" and choleric diarrhoea had carried off **35 passengers during the passage**, so the telegram's "34 deaths" were at sea. Seven adults and a child were on the sick list at landing.
 - On 28 April 1854 the Board of Health for Saint John and Portland had Harding's recommendation to release the ship from quarantine (frame 0118).
 - Still open: the line (Black Ball?), the passenger total, and the names of the dead.
@@ -236,7 +236,7 @@ Where the 1940 contract works (fog-alarm building, gun emplacements) sat relativ
 
 Check the ~52 unchecked newspaper "cemetery" hits.
 
-## Notes
+**Notes**
 - **Nov 2026:** Not done. The hits are on Newspapers.com, which needs a subscriber's browser session. The search list was not saved with the project.
 - Next step: re-run the searches listed in the WWII cemetery report and record each hit's page ID and a one-line verdict.
 
