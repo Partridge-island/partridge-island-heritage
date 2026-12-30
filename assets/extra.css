@@ -1,0 +1,189 @@
+/* Mobile-first enhancements for Partridge Island Heritage Collection */
+
+/* Responsive chapter card grid on Home page */
+.chapter-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1rem;
+  margin: 1.25rem 0;
+}
+
+.chapter-card {
+  display: flex;
+  flex-direction: column;
+  text-decoration: none !important;
+  color: inherit !important;
+  border: 1px solid var(--md-default-fg-color--lightest);
+  border-radius: 8px;
+  overflow: hidden;
+  background: var(--md-default-bg-color);
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.chapter-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+}
+
+.chapter-card img {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  display: block;
+}
+
+.chapter-title {
+  font-weight: 700;
+  font-size: 0.92rem;
+  padding: 0.6rem 0.75rem 0.2rem;
+  color: var(--md-primary-fg-color);
+}
+
+.chapter-desc {
+  font-size: 0.78rem;
+  line-height: 1.35;
+  padding: 0 0.75rem 0.7rem;
+  color: var(--md-default-fg-color--light);
+}
+
+/* Biography cards */
+.bio-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 0.9rem;
+  margin: 1.25rem 0;
+}
+
+.bio-card {
+  display: flex;
+  gap: 0.9rem;
+  align-items: flex-start;
+  text-decoration: none !important;
+  color: inherit !important;
+  border: 1px solid var(--md-default-fg-color--lightest);
+  border-radius: 8px;
+  padding: 0.75rem;
+  background: var(--md-default-bg-color);
+}
+
+.bio-card img {
+  width: 96px;
+  height: 96px;
+  object-fit: cover;
+  border-radius: 6px;
+  flex-shrink: 0;
+}
+
+.bio-sub {
+  font-size: 0.8rem;
+  color: var(--md-default-fg-color--light);
+}
+
+.bio-desc {
+  font-size: 0.85rem;
+  line-height: 1.4;
+}
+
+/* Make archive images crisp and tappable */
+.md-typeset img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 4px;
+}
+
+.md-typeset .glightbox img {
+  cursor: zoom-in;
+}
+
+/* Ensure data tables scroll sideways smoothly on phones */
+.md-typeset__scrollwrap {
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+}
+
+.md-typeset table:not([class]) {
+  display: table;
+  width: 100%;
+}
+
+/* Stack legacy HTML photo-gallery tables (tables without thead) cleanly on narrow phones */
+@media (max-width: 680px) {
+  .chapter-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .bio-card {
+    flex-direction: column;
+  }
+
+  .bio-card img {
+    width: 100%;
+    height: 180px;
+  }
+
+  .md-typeset table:not(:has(thead)) {
+    display: block;
+    border: none !important;
+    box-shadow: none !important;
+    background: transparent !important;
+  }
+
+  .md-typeset table:not(:has(thead)) tbody,
+  .md-typeset table:not(:has(thead)) tr {
+    display: block;
+    width: 100%;
+  }
+
+  .md-typeset table:not(:has(thead)) td {
+    display: block !important;
+    width: 100% !important;
+    padding: 0.6rem 0 !important;
+    border: none !important;
+    text-align: center !important;
+  }
+
+  .md-typeset table:not(:has(thead)) td img {
+    width: 100% !important;
+    max-width: 100% !important;
+    height: auto !important;
+  }
+}
+
+@media (min-width: 681px) and (max-width: 960px) {
+  .chapter-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+/* Interactive Leaflet map controls */
+#pi-map {
+  width: 100%;
+  height: 70vh;
+  min-height: 420px;
+  border-radius: 8px;
+  border: 1px solid var(--md-default-fg-color--lightest);
+  z-index: 1;
+}
+
+.map-filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+  margin: 0.75rem 0 1rem;
+}
+
+.map-filter-btn {
+  border: 1px solid var(--md-default-fg-color--lighter);
+  background: var(--md-default-bg-color);
+  color: var(--md-default-fg-color);
+  border-radius: 999px;
+  padding: 0.3rem 0.75rem;
+  font-size: 0.78rem;
+  cursor: pointer;
+}
+
+.map-filter-btn.active {
+  background: var(--md-primary-fg-color);
+  color: var(--md-primary-bg-color);
+  border-color: var(--md-primary-fg-color);
+}

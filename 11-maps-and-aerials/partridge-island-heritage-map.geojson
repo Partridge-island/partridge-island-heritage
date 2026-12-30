@@ -1,0 +1,2403 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "title": "1. Lighthouse (present concrete tower)",
+    "theme": "Lights, fog alarms & signals",
+    "dates": "Lit 7 Jul 1960 (temporary head); automated 1989, last keeper left 1989; Recognized Federal Heritage Building (14 Dec 2006; FHBRO report 05-191); flashes every 7.5 s (HR; OSM)",
+    "location": "Confirmed (surviving trace in 2025 LiDAR / mapped)",
+    "search radius (m)": "",
+    "sources": "TG 8 Jul 1960 p11; TJ 3 Jul 1997; FHBRO 05-191; GeoNB 2025 LiDAR (class 2 ground DTM 0.5 m + class 6 building points); OpenStreetMap (mapped feature); Heritage Resources Saint John \"Where on Partridge Island\" West/East sheets (J. Marriott, c.2000-11; Wayback), georeferenced ±30 m #4",
+    "notes": "LiDAR roof points to 40.8 m CGVD2013.",
+    "marker-color": "#f1c40f",
+    "marker-symbol": "lighthouse",
+    "marker-size": "medium"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -66.053874,
+     45.239216
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "title": "2. Site of the old lighthouse (tower put out and demolished 7 Jul 1960)",
+    "theme": "Lights, fog alarms & signals",
+    "dates": "Light authorized 1788, lit 1791; first tower burned 1832, rebuilt 1833 (TJ 20 Oct 1875); gas-lit 1857; dioptric 1887; raised 9 ft 1911; new flashing light 21 Jul 1915; put out and demolished 7 Jul 1960",
+    "location": "Documented on the undated WWII plan, c.1941-44 (georeferenced ±5 m; no surviving trace confirmed)",
+    "search radius (m)": "",
+    "sources": "TJ 20 Oct 1875 p2; TG 11 Jul 1931; TJ 22 Jul 1915; TG 8 Jul 1960 p11 (new tower \"15 or 20 feet south-east\" of the old); WWII site plan drawn by J. Gasparac (McDonald 1978, Parks Canada MRS 388 fig. 3; undated, c.1941-44)",
+    "notes": "The plan lighthouse symbol was used as a georeferencing control point, constrained to lie ~5.5 m NW of the 1960 tower from the 1960 article, so its agreement with \"15-20 ft SE\" is NOT independent confirmation. The tower demolished in 1960 was not the 1791 tower: TJ 1875 says the first tower burned in 1832.",
+    "marker-color": "#f1c40f",
+    "marker-symbol": "lighthouse",
+    "marker-size": "medium"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -66.053946,
+     45.239229
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "title": "3. Fog Alarm Building (\"whistle house\"), concrete",
+    "theme": "Lights, fog alarms & signals",
+    "dates": "Built under the DND contract (tender 31 Jan 1940; Eastern Contractors Ltd., 28 Mar 1940; works in full use by Feb 1941, McDonald 1978); HR site text says 1942; diaphone plant (\"25-year-old horn\") razed by fire Feb 1954, new diesel diaphone c.20 May 1954; electronic automatic horn by Aug 1972; burned concrete shell today (CBC 2017)",
+    "location": "Confirmed (surviving trace in 2025 LiDAR / mapped)",
+    "search radius (m)": "",
+    "sources": "McDonald 1978 MRS 388; TJ 27 May 1954; TG 21 Aug 1972; Heritage Resources Saint John site text #28 (\"1942 concrete whistle house\": fog alarm, diesel generators, beacon and radio until 1989); CBC 28 Jul 2017; WWII site plan drawn by J. Gasparac (McDonald 1978, Parks Canada MRS 388 fig. 3; undated, c.1941-44); GeoNB 2025 LiDAR (class 2 ground DTM 0.5 m + class 6 building points); Heritage Resources Saint John \"Where on Partridge Island\" West/East sheets (J. Marriott, c.2000-11; Wayback), georeferenced ±30 m #28",
+    "notes": "Plan building and a 125 m2 LiDAR class-6 structure coincide (control point; residual 0.8 m). HR #28 drawn ~10 m from the LiDAR shell. TJ 1954 says the horn system was \"razed by fire\"; it does not say whether the concrete building itself burned in 1954.",
+    "marker-color": "#f1c40f",
+    "marker-symbol": "lighthouse",
+    "marker-size": "medium"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -66.054992,
+     45.236332
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "title": "4. First steam fog alarm / 19th-c. fog-alarm engine house (site area)",
+    "theme": "Lights, fog alarms & signals",
+    "dates": "First steam fog alarm in NB: 1859 (TG 1949, T. Vroom Smith using Foulis's plans), 1 Apr 1860 (TG 1931) or 1861 (TJ 1894: \"stands on the southwestern corner of the island\"); brick engine house photographed 14 Aug 1898; old fog-alarm building still used as B.O.P. Sept 1939 (McDonald); 5-in diaphone 1913",
+    "location": "Placed from Heritage Resources schematic sheets, c.2000-11 (±30 m)",
+    "search radius (m)": "",
+    "sources": "TG 31 May 1949; TG 11 Jul 1931; TJ 9 Jun 1894 (\"southwestern corner\"); McDonald 1978 p.14; Std 13 Dec 1913; 1898 photo PR2004-001.42.3-177; Heritage Resources Saint John site text #25 (\"world's first steam fog alarm c.1865\", J.C. Miles watercolour); Heritage Resources Saint John \"Where on Partridge Island\" West/East sheets (J. Marriott, c.2000-11; Wayback), georeferenced ±30 m #25 (dashed = foundation only)",
+    "notes": "Exact footprint unknown. HR #25 is drawn as a dashed (foundation) rectangle ~25 m N of the 1940-41 fog-alarm building (HR placement ±30 m). LiDAR anomaly L5 lies ~16 m W of the HR position: possible match, unverified.",
+    "marker-color": "#f1c40f",
+    "marker-symbol": "lighthouse",
+    "marker-size": "medium"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -66.055119,
+     45.236553
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "title": "5. Royal Artillery Battery ring around the lighthouse hill (HR #3)",
+    "theme": "Lights, fog alarms & signals",
+    "dates": "Date not given by HR",
+    "location": "Confirmed (surviving trace in 2025 LiDAR / mapped)",
+    "search radius (m)": "",
+    "sources": "Heritage Resources Saint John \"Where on Partridge Island\" West/East sheets (J. Marriott, c.2000-11; Wayback), georeferenced ±30 m; TG 8 Jul 1960 photo caption (\"overgrown mound of the ancient earthworks behind which the two lighthouses stand\")",
+    "notes": "Ring of six gun positions drawn around the lighthouse, DRF building and helipad; the LiDAR shows the oval levelled hilltop with surrounding pits and banks here.",
+    "marker-color": "#f1c40f",
+    "marker-symbol": "lighthouse",
+    "marker-size": "medium"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -66.05395,
+     45.239397
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "title": "7. Naval Signals station",
+    "theme": "Lights, fog alarms & signals",
+    "dates": "Shown on undated WWII plan (c.1941-44)",
+    "location": "Documented on the undated WWII plan, c.1941-44 (georeferenced ±5 m; no surviving trace confirmed)",
+    "search radius (m)": "",
+    "sources": "WWII site plan drawn by J. Gasparac (McDonald 1978, Parks Canada MRS 388 fig. 3; undated, c.1941-44)",
+    "notes": "",
+    "marker-color": "#f1c40f",
+    "marker-symbol": "lighthouse",
+    "marker-size": "medium"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -66.053779,
+     45.239152
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "title": "8. D/F (direction-finding) Station, Bldg 17 (Dept of Transport)",
+    "theme": "Lights, fog alarms & signals",
+    "dates": "Shown on undated WWII plan as \"17 D/F Station\", Dept of Transport (c.1941-44); a \"steel direction-finder tower\" still stood in 1984",
+    "location": "Documented on the undated WWII plan, c.1941-44 (georeferenced ±5 m; no surviving trace confirmed)",
+    "search radius (m)": "",
+    "sources": "WWII site plan drawn by J. Gasparac (McDonald 1978, Parks Canada MRS 388 fig. 3; undated, c.1941-44); TJ 16 Oct 1948; TJ 18 Aug 1984; Heritage Resources Saint John \"Where on Partridge Island\" West/East sheets (J. Marriott, c.2000-11; Wayback), georeferenced ±30 m #5 (Direction Range Finding Building)",
+    "notes": "HR #5 (\"Direction Range Finding Building (DRF)\") drawn ~14 m away; probably the same building. An OSM-mapped ruin lies ~3 m from the plan position. v1 tied the 1948 radio-beacon operator to this building; the 1948 article does not say where he worked.",
+    "marker-color": "#f1c40f",
+    "marker-symbol": "lighthouse",
+    "marker-size": "medium"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -66.053829,
+     45.239377
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "title": "9. Signal staff (flag signals) near the lighthouse",
+    "theme": "Lights, fog alarms & signals",
+    "dates": "19th c.; 18 flags; replaced by telephone by 1913",
+    "location": "Approximate / inferred from text",
+    "search radius (m)": "25",
+    "sources": "Std 13 Dec 1913; TG 11 Jul 1931",
+    "notes": "TG 1931: \"The signal staff was near the lighthouse.\" Std 1913 says the flag line ran between the Custom House and \"the fog horn building\", so the signalling point in 1913 may have been elsewhere.",
+    "marker-color": "#f1c40f",
+    "marker-symbol": "lighthouse",
+    "marker-size": "medium"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -66.053875,
+     45.239126
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "title": "10. Gas house and engineer's apartment, \"west of the lighthouse\"",
+    "theme": "Lights, fog alarms & signals",
+    "dates": "Gas works by 1854-57 (James Wilson, gas engineer); gas house \"stood near the marine hospital\" and was torn down in 1894; Health Dept gas house on the same site 1931; HR #11 Acetylene Gas Plant",
+    "location": "Approximate / inferred from text",
+    "search radius (m)": "45",
+    "sources": "TJ 9 Jun 1894; TG 11 Jul 1931; Heritage Resources Saint John \"Where on Partridge Island\" West/East sheets (J. Marriott, c.2000-11; Wayback), georeferenced ±30 m #11 (Acetylene Gas Plant)",
+    "notes": "TG 1931: \"west of the lighthouse\"; HR #11 drawn ~65 m W of the light. Search zone widened (v1 r=25 m) to cover both.",
+    "marker-color": "#f1c40f",
+    "marker-symbol": "lighthouse",
+    "marker-size": "medium"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -66.054448,
+     45.239155
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "title": "12. Keeper Holmes's house, \"east side of the island\"",
+    "theme": "Lights, fog alarms & signals",
+    "dates": "c.1836",
+    "location": "Approximate / inferred from text",
+    "search radius (m)": "120",
+    "sources": "TG 11 Jul 1931",
+    "notes": "TG 1931 (from Mary Wilson): in 1836 Holmes \"lived on the east side of the Island, and a road led through a beautiful birch grove, from his home to the hospital, near the present whistle-house.\" \"East side\" spans ~400 m, so the zone was widened (v1 r=60 m).",
+    "marker-color": "#f1c40f",
+    "marker-symbol": "lighthouse",
+    "marker-size": "medium"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -66.052346,
+     45.23912
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "title": "13. Lightkeeper's Home (HR #13)",
+    "theme": "Lights, fog alarms & signals",
+    "dates": "Drawn dashed = foundation only, c.2000 (HR)",
+    "location": "Placed from Heritage Resources schematic sheets, c.2000-11 (±30 m)",
+    "search radius (m)": "",
+    "sources": "Heritage Resources Saint John \"Where on Partridge Island\" West/East sheets (J. Marriott, c.2000-11; Wayback), georeferenced ±30 m",
+    "notes": "",
+    "marker-color": "#f1c40f",
+    "marker-symbol": "lighthouse",
+    "marker-size": "medium"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -66.055004,
+     45.238692
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "title": "14. Lightkeeper's Home (HR #15)",
+    "theme": "Lights, fog alarms & signals",
+    "dates": "Drawn dashed = foundation only, c.2000 (HR)",
+    "location": "Placed from Heritage Resources schematic sheets, c.2000-11 (±30 m)",
+    "search radius (m)": "",
+    "sources": "Heritage Resources Saint John \"Where on Partridge Island\" West/East sheets (J. Marriott, c.2000-11; Wayback), georeferenced ±30 m",
+    "notes": "",
+    "marker-color": "#f1c40f",
+    "marker-symbol": "lighthouse",
+    "marker-size": "medium"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -66.054807,
+     45.238304
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "title": "15. Bldg 19, \"Hospital\" (WWII plan; legend row 19 left blank)",
+    "theme": "Quarantine station",
+    "dates": "Dashed outline on undated WWII plan (c.1941-44); quarantine station moved to West Saint John and its buildings \"torn down in 1938\" (TJ 16 Oct 1948; TG 1960 says 1939)",
+    "location": "Confirmed (surviving trace in 2025 LiDAR / mapped)",
+    "search radius (m)": "",
+    "sources": "WWII site plan drawn by J. Gasparac (McDonald 1978, Parks Canada MRS 388 fig. 3; undated, c.1941-44); GeoNB 2025 LiDAR (class 2 ground DTM 0.5 m + class 6 building points)",
+    "notes": "A 6-7 m sunken cellar in the LiDAR sits on the plan position (within ~3 m).",
+    "marker-color": "#2e86c1",
+    "marker-symbol": "hospital",
+    "marker-size": "medium"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -66.052673,
+     45.238448
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "title": "16. Bldg 18, vacant (D.P.&N.H. drawing; allotted D.P.&N.H.)",
+    "theme": "Quarantine station",
+    "dates": "Shown on undated WWII plan (c.1941-44) (quarantine era)",
+    "location": "Documented on the undated WWII plan, c.1941-44 (georeferenced ±5 m; no surviving trace confirmed)",
+    "search radius (m)": "",
+    "sources": "WWII site plan drawn by J. Gasparac (McDonald 1978, Parks Canada MRS 388 fig. 3; undated, c.1941-44)",
+    "notes": "",
+    "marker-color": "#2e86c1",
+    "marker-symbol": "hospital",
+    "marker-size": "medium"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -66.053077,
+     45.239116
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "title": "17. \"D.P.H. Dwellings\" (three dashed outlines on WWII plan)",
+    "theme": "Quarantine station",
+    "dates": "Dashed outlines on undated WWII plan (c.1941-44; the plan legend does not explain dashed outlines); \"weed-grown cellars\" 1984",
+    "location": "Confirmed (surviving trace in 2025 LiDAR / mapped)",
+    "search radius (m)": "",
+    "sources": "WWII site plan drawn by J. Gasparac (McDonald 1978, Parks Canada MRS 388 fig. 3; undated, c.1941-44); TJ 18 Aug 1984; OpenStreetMap (mapped feature); GeoNB 2025 LiDAR (class 2 ground DTM 0.5 m + class 6 building points)",
+    "notes": "Square cellar depressions at OSM-mapped ruins (also at 2535169,7359966).",
+    "marker-color": "#2e86c1",
+    "marker-symbol": "hospital",
+    "marker-size": "medium"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -66.052613,
+     45.239184
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "title": "18. Bldg 20, Officers' Quarters & Mess (D.P.&N.H. drawing; 15 officers; allotted 3rd N.B. Coast Bde)",
+    "theme": "Quarantine station",
+    "dates": "Shown on undated WWII plan (c.1941-44)",
+    "location": "Documented on the undated WWII plan, c.1941-44 (georeferenced ±5 m; no surviving trace confirmed)",
+    "search radius (m)": "",
+    "sources": "WWII site plan drawn by J. Gasparac (McDonald 1978, Parks Canada MRS 388 fig. 3; undated, c.1941-44)",
+    "notes": "A rectangular sunken area in the LiDAR lies on the plan outline: possible cellar, unverified (field check).",
+    "marker-color": "#2e86c1",
+    "marker-symbol": "hospital",
+    "marker-size": "medium"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -66.052441,
+     45.240001
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "title": "19. Bldg 21, Power Station (D.P.&N.H. drawing) by the wharves",
+    "theme": "Quarantine station",
+    "dates": "Power house 1924 (L.H. Danielson); brick powerhouse and fumigation plant in the 1930s; chimney building in the 21 May 1943 aerial",
+    "location": "Documented on the undated WWII plan, c.1941-44 (georeferenced ±5 m; no surviving trace confirmed)",
+    "search radius (m)": "",
+    "sources": "TJ 19 Jul 1924; TG 8 Jul 1960; WWII site plan drawn by J. Gasparac (McDonald 1978, Parks Canada MRS 388 fig. 3; undated, c.1941-44); 1943 aerial LAC SJ1 V952; Heritage Resources Saint John \"Where on Partridge Island\" West/East sheets (J. Marriott, c.2000-11; Wayback), georeferenced ±30 m #1 / #1A (Disinfecting Plant/Wharf; kerosene shower)",
+    "notes": "HR #1 falls ~20 m from plan Bldg 21.",
+    "marker-color": "#2e86c1",
+    "marker-symbol": "hospital",
+    "marker-size": "medium"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -66.052933,
+     45.240669
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "title": "20. Incinerator (brick, on a bluff)",
+    "theme": "Quarantine station",
+    "dates": "1933",
+    "location": "Documented on the undated WWII plan, c.1941-44 (georeferenced ±5 m; no surviving trace confirmed)",
+    "search radius (m)": "",
+    "sources": "TG 25 Aug 1933; WWII site plan drawn by J. Gasparac (McDonald 1978, Parks Canada MRS 388 fig. 3; undated, c.1941-44)",
+    "notes": "",
+    "marker-color": "#2e86c1",
+    "marker-symbol": "hospital",
+    "marker-size": "medium"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -66.055425,
+     45.238206
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "title": "21. 1st Class Hospital (HR #2); probably WWII-plan Bldg 15 (vacant, D.P.&N.H. drawing)",
+    "theme": "Quarantine station",
+    "dates": "Built 1914; artillery officers' quarters in WWI; capacity 150 patients; demolished 1955 (HR site text); vacant on undated WWII plan (c.1941-44)",
+    "location": "Documented on the undated WWII plan, c.1941-44 (georeferenced ±5 m; no surviving trace confirmed)",
+    "search radius (m)": "",
+    "sources": "Heritage Resources Saint John site text #2; Heritage Resources Saint John \"Where on Partridge Island\" East sheet (J. Marriott, c.2000-11; Wayback), georeferenced ±30 m; WWII site plan drawn by J. Gasparac (McDonald 1978, Parks Canada MRS 388 fig. 3; undated, c.1941-44) Bldg 15",
+    "notes": "Marker at the plan position of Bldg 15 (±5 m). HR #2 (dashed = foundation) is drawn ~6 m away, but the HR sheet is only good to ~±30 m, so the identification is probable, not proven. TJ 1913 says a third detention building for first class was planned.",
+    "marker-color": "#2e86c1",
+    "marker-symbol": "hospital",
+    "marker-size": "medium"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -66.052876,
+     45.239597
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "title": "22. Marine Officer's Hospital (HR #7)",
+    "theme": "Quarantine station",
+    "dates": "Built 1900; closed 1938; demolished 1955",
+    "location": "Placed from Heritage Resources schematic sheets, c.2000-11 (±30 m)",
+    "search radius (m)": "",
+    "sources": "Heritage Resources Saint John site text #7; Heritage Resources Saint John \"Where on Partridge Island\" East sheet (J. Marriott, c.2000-11; Wayback), georeferenced ±30 m",
+    "notes": "HR #7 (dashed) falls ~14 m from plan Bldg 16 (Recreation & Barber Shop, c.1941), which may be the same building reused after 1938 (unconfirmed).",
+    "marker-color": "#2e86c1",
+    "marker-symbol": "hospital",
+    "marker-size": "medium"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -66.053501,
+     45.239985
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "title": "23. Hospital Steward's Home (HR #6)",
+    "theme": "Quarantine station",
+    "dates": "Quarantine era; foundation per HR",
+    "location": "Placed from Heritage Resources schematic sheets, c.2000-11 (±30 m)",
+    "search radius (m)": "",
+    "sources": "Heritage Resources Saint John \"Where on Partridge Island\" West/East sheets (J. Marriott, c.2000-11; Wayback), georeferenced ±30 m",
+    "notes": "",
+    "marker-color": "#2e86c1",
+    "marker-symbol": "hospital",
+    "marker-size": "medium"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -66.05337,
+     45.239701
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "title": "24. 2nd Class Hospital (HR #8)",
+    "theme": "Quarantine station",
+    "dates": "Quarantine era; foundation per HR",
+    "location": "Placed from Heritage Resources schematic sheets, c.2000-11 (±30 m)",
+    "search radius (m)": "",
+    "sources": "Heritage Resources Saint John \"Where on Partridge Island\" West/East sheets (J. Marriott, c.2000-11; Wayback), georeferenced ±30 m",
+    "notes": "",
+    "marker-color": "#2e86c1",
+    "marker-symbol": "hospital",
+    "marker-size": "medium"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -66.053048,
+     45.240265
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "title": "27. Smallpox hospital (HR #16 \"Smallpox...\"; 1902: \"a small house on the end of the island opposite to the section where the other people reside\"; 20 beds in 1924)",
+    "theme": "Quarantine station",
+    "dates": "1902; 1924; \"the long low small-pox hospital\" unused for years by the 1930s (TG 1960)",
+    "location": "Placed from Heritage Resources schematic sheets, c.2000-11 (±30 m)",
+    "search radius (m)": "",
+    "sources": "TJ 27 Dec 1902; TJ 19 Jul 1924; TG 8 Jul 1960",
+    "notes": "HR #16 \"Smallpox ...\" (legend text cut off) drawn as a dashed foundation on the West sheet.",
+    "marker-color": "#2e86c1",
+    "marker-symbol": "hospital",
+    "marker-size": "medium"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -66.054196,
+     45.238071
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "title": "32. Disinfecting Plant / Wharf (HR #1A): new disinfecting plant c.1922 (\"most modern in the world\"); kerosene shower",
+    "theme": "Quarantine station",
+    "dates": "Plant completed c.1922 (TJ 19 Jul 1924: \"completed but two years ago\", first building seen after the ~30 steps from the wharf); kerosene then hot-water shower, belongings steam-cleaned (HR)",
+    "location": "Placed from Heritage Resources schematic sheets, c.2000-11 (±30 m)",
+    "search radius (m)": "",
+    "sources": "Heritage Resources Saint John site text #1A; TJ 19 Jul 1924 (disinfecting plant)",
+    "notes": "HR shows a single \"1\" (dashed) at the wharf for items 1A-1C. Probably the same building as plan Bldg 21 (Power Station) ~20 m away; TJ 1924 says electricity was generated in the disinfecting plant.",
+    "marker-color": "#2e86c1",
+    "marker-symbol": "hospital",
+    "marker-size": "medium"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -66.052843,
+     45.240837
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "title": "33. Celtic Cross (memorial to the Irish of 1847 and Dr J.P. Collins)",
+    "theme": "Burials & memorials",
+    "dates": "Erected summer 1927 (\"now erected\", TG 22 Jun 1927); unveiled 10 Oct 1927 (TG 7 & 11 Oct 1927); TJ 1976: \"rests on the crest of a knoll where it overlooks the graves\"; George McArthur buried at its base 1932 (HR)",
+    "location": "Confirmed (surviving trace in 2025 LiDAR / mapped)",
+    "search radius (m)": "",
+    "sources": "Times Globe 7 & 11 Oct 1927; TJ 11 Dec 1976; TJ 28 Jul 1979; OpenStreetMap (mapped feature); Heritage Resources Saint John site text #19 (West sheet); Heritage Resources Saint John \"Where on Partridge Island\" West/East sheets (J. Marriott, c.2000-11; Wayback), georeferenced ±30 m #19",
+    "notes": "HR #19 drawn ~6 m from the OSM point. Credited to a committee headed by George McArthur (TJ 1976), St. John the Baptist Parish (TJ 1979), the Irish people of Saint John (TJ 1984); \"large cement cross\" (TG 1929), \"slender stone cross\" (TG 1933).",
+    "marker-color": "#7d3c98",
+    "marker-symbol": "religious-christian",
+    "marker-size": "large"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -66.055047,
+     45.237484
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "title": "34. Fenced cemetery plot (Catholic / Protestant / Jewish sections; OSM: Jewish cemetery)",
+    "theme": "Burials & memorials",
+    "dates": "Described 1997: SW corner, behind a signal-light emplacement, white picket fence; 1933: two small fenced graveyards, three marked graves",
+    "location": "Confirmed (surviving trace in 2025 LiDAR / mapped)",
+    "search radius (m)": "",
+    "sources": "TJ 3 Jul 1997; TG 25 Aug 1933; TJ 19 Jul 1924 (three cemeteries side by side); OpenStreetMap (mapped feature); Heritage Resources Saint John \"Where on Partridge Island\" West/East sheets (J. Marriott, c.2000-11; Wayback), georeferenced ±30 m #31 (dashed plots with crosses = \"six graveyards\" item)",
+    "notes": "Mapped polygon; the No. 2 searchlight emplacement is beside it, matching \"behind a signal-light emplacement\". LiDAR shows a smooth, levelled interior and no clear grave rows. HR #31 plots drawn 10-20 m from the OSM polygon, on the south shore.",
+    "marker-color": "#7d3c98",
+    "marker-symbol": "religious-christian",
+    "marker-size": "large"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -66.053973,
+     45.236373
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "title": "35. \"Little graveyard at the western end\" (1875)",
+    "theme": "Burials & memorials",
+    "dates": "Described 1875; immigrants who died of ship fever",
+    "location": "Approximate / inferred from text",
+    "search radius (m)": "70",
+    "sources": "Daily Telegraph 3 Nov 1875",
+    "notes": "\"West end\" in 19th-c. usage = the SSW end. Probably the same ground as the fenced plot and the 1997 \"SW corner\".",
+    "marker-color": "#7d3c98",
+    "marker-symbol": "religious-christian",
+    "marker-size": "large"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -66.054405,
+     45.236474
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "title": "36. Irish burial area \"thought to be at the southeast corner\" (1924 belief)",
+    "theme": "Burials & memorials",
+    "dates": "1924 belief; 1847 typhus: about 600 buried (TJ 1894 \"over 600\"; TJ 1924; TG 1933); TJ 1875: \"close upon fifteen hundred\" died of 3,000 landed",
+    "location": "Approximate / inferred from text",
+    "search radius (m)": "45",
+    "sources": "TJ 19 Jul 1924; TS 31 Aug 1926; TG 2 Jul 1997",
+    "notes": "",
+    "marker-color": "#7d3c98",
+    "marker-symbol": "religious-christian",
+    "marker-size": "large"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -66.053384,
+     45.236695
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "title": "37. \"Six graveyards\" (HR #31): dashed fenced plots with crosses on the south shore, West sheet",
+    "theme": "Burials & memorials",
+    "dates": "Burials of quarantine dead: 1847 typhus; cholera victims (TJ 1924); others",
+    "location": "Placed from Heritage Resources schematic sheets, c.2000-11 (±30 m)",
+    "search radius (m)": "",
+    "sources": "Heritage Resources Saint John site text #31; TJ 19 Jul 1924 (three cemeteries); TJ 3 Jul 1997 (WWII works built on 1800s graveyards)",
+    "notes": "HR #31 marks fenced plots on the south shore (= the fenced cemetery). The West sheet also prints \"Cemetery - Cimetière\" at the WSW tip by the whistle house (#28) and on the SSE shore by #33, so there are at least three cemetery areas; the other three of the six are not located.",
+    "marker-color": "#7d3c98",
+    "marker-symbol": "religious-christian",
+    "marker-size": "large"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -66.0537,
+     45.236455
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "title": "38. \"Cemetery – Cimetière\" label, WSW tip (HR West sheet)",
+    "theme": "Burials & memorials",
+    "dates": "Burial ground marked at the west tip",
+    "location": "Placed from Heritage Resources schematic sheets, c.2000-11 (±30 m)",
+    "search radius (m)": "",
+    "sources": "Heritage Resources Saint John \"Where on Partridge Island\" West/East sheets (J. Marriott, c.2000-11; Wayback), georeferenced ±30 m",
+    "notes": "Text label printed W of #25 and N of #28/#29 at the WSW tip. A label only: the extent of this burial ground is not drawn. Consistent with TJ 1997 that some WWII works (bunkers, munitions stores, gun emplacements, searchlight posts) were built on 1800s graveyards; the 1997 article does not mention the fog-alarm building.",
+    "marker-color": "#7d3c98",
+    "marker-symbol": "religious-christian",
+    "marker-size": "large"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -66.055279,
+     45.236244
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "title": "39. \"Cemetery – Cimetière\" label, SSE shore near #33 (HR West sheet)",
+    "theme": "Burials & memorials",
+    "dates": "Burial ground marked on the SSE shore",
+    "location": "Placed from Heritage Resources schematic sheets, c.2000-11 (±30 m)",
+    "search radius (m)": "",
+    "sources": "Heritage Resources Saint John \"Where on Partridge Island\" West/East sheets (J. Marriott, c.2000-11; Wayback), georeferenced ±30 m",
+    "notes": "Matches the 1924 belief that the Irish burial area is at the \"southeast corner\".",
+    "marker-color": "#7d3c98",
+    "marker-symbol": "religious-christian",
+    "marker-size": "large"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -66.053151,
+     45.237069
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "title": "41. Unmarked Irish graves \"below ... the sad little beach\"; south-facing burial ground with white wild roses",
+    "theme": "Burials & memorials",
+    "dates": "1984; 2017",
+    "location": "Approximate / inferred from text",
+    "search radius (m)": "40",
+    "sources": "TJ 18 Aug 1984; CBC 28 Jul 2017; Derek Grant aerial (SW corner plots)",
+    "notes": "",
+    "marker-color": "#7d3c98",
+    "marker-symbol": "religious-christian",
+    "marker-size": "large"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -66.054088,
+     45.236248
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "title": "42. Naval Quarters",
+    "theme": "Fortifications & military",
+    "dates": "Shown on undated WWII plan (c.1941-44)",
+    "location": "Documented on the undated WWII plan, c.1941-44 (georeferenced ±5 m; no surviving trace confirmed)",
+    "search radius (m)": "",
+    "sources": "WWII site plan drawn by J. Gasparac (McDonald 1978, Parks Canada MRS 388 fig. 3; undated, c.1941-44)",
+    "notes": "",
+    "marker-color": "#c0392b",
+    "marker-symbol": "danger",
+    "marker-size": "medium"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -66.052507,
+     45.238592
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "title": "43. Gun No. 1 (HR #22b), west 6-inch emplacement",
+    "theme": "Fortifications & military",
+    "dates": "Two QF 6-in naval guns (ex-HMCS Niobe) in improvised emplacements Oct 1939, permanent emplacements Feb 1941 (McDonald 1978); battery sited \"about 350 feet from the south end\" (CDCC minutes 27 Jun 1939)",
+    "location": "Documented on the undated WWII plan, c.1941-44 (georeferenced ±5 m; no surviving trace confirmed)",
+    "search radius (m)": "",
+    "sources": "WWII site plan drawn by J. Gasparac (McDonald 1978, Parks Canada MRS 388 fig. 3; undated, c.1941-44); DHH 112.3A4(D2) 1941 aerials; LAC RG24; GeoNB 2025 LiDAR (class 2 ground DTM 0.5 m + class 6 building points); Heritage Resources Saint John site text #22b; Heritage Resources Saint John \"Where on Partridge Island\" West/East sheets (J. Marriott, c.2000-11; Wayback), georeferenced ±30 m #22",
+    "notes": "No distinct pit at the plan position in the 2025 LiDAR (the ground rises slightly; partial raised arcs nearby). The strongest hollow within 15 m is the battery trench. HR #22 gun circle drawn ~14 m away.",
+    "marker-color": "#c0392b",
+    "marker-symbol": "danger",
+    "marker-size": "medium"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -66.055368,
+     45.236941
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "title": "44. 6-inch gun emplacement (centre; plan \"Gun\"; HR #17 gun circle)",
+    "theme": "Fortifications & military",
+    "dates": "1940-41 (permanent emplacements Feb 1941)",
+    "location": "Documented on the undated WWII plan, c.1941-44 (georeferenced ±5 m; no surviving trace confirmed)",
+    "search radius (m)": "",
+    "sources": "WWII site plan drawn by J. Gasparac (McDonald 1978, Parks Canada MRS 388 fig. 3; undated, c.1941-44); GeoNB 2025 LiDAR (class 2 ground DTM 0.5 m + class 6 building points); Heritage Resources Saint John \"Where on Partridge Island\" West/East sheets (J. Marriott, c.2000-11; Wayback), georeferenced ±30 m #17 (gun circle)",
+    "notes": "Plan position is flat in the 2025 LiDAR; a deep hollow ~10 m W at the end of the battery trench may be related (unverified). Battery armament per McDonald: two 6-in guns, an 18-pdr bring-to gun, an 18-pdr beach gun; two twin 4-in guns 1944.",
+    "marker-color": "#c0392b",
+    "marker-symbol": "danger",
+    "marker-size": "medium"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -66.054579,
+     45.237359
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "title": "45. Third emplacement, \"Emplacement Only\" on WWII plan (HR #21 gun circle)",
+    "theme": "Fortifications & military",
+    "dates": "1940-41 (tender of 31 Jan 1940 called for three gun emplacements)",
+    "location": "Confirmed (surviving trace in 2025 LiDAR / mapped)",
+    "search radius (m)": "",
+    "sources": "WWII site plan drawn by J. Gasparac (McDonald 1978, Parks Canada MRS 388 fig. 3; undated, c.1941-44); GeoNB 2025 LiDAR (class 2 ground DTM 0.5 m + class 6 building points); Heritage Resources Saint John \"Where on Partridge Island\" West/East sheets (J. Marriott, c.2000-11; Wayback), georeferenced ±30 m #21",
+    "notes": "Circular hollow ~0.8 m deep at the plan position in the 2025 LiDAR (confirmed).",
+    "marker-color": "#c0392b",
+    "marker-symbol": "danger",
+    "marker-size": "medium"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -66.054815,
+     45.236994
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "title": "46. Battery works linking the emplacements (magazines, trench; OSM \"fort\")",
+    "theme": "Fortifications & military",
+    "dates": "1940-41; TJ 1997: \"some built on old graveyards dating from the 1800s\"",
+    "location": "Confirmed (surviving trace in 2025 LiDAR / mapped)",
+    "search radius (m)": "",
+    "sources": "OpenStreetMap (mapped feature); GeoNB 2025 LiDAR (class 2 ground DTM 0.5 m + class 6 building points); TJ 3 Jul 1997; Heritage Resources Saint John \"Where on Partridge Island\" West/East sheets (J. Marriott, c.2000-11; Wayback), georeferenced ±30 m (magazines B/C/D between guns #22, #21, #17)",
+    "notes": "",
+    "marker-color": "#c0392b",
+    "marker-symbol": "danger",
+    "marker-size": "medium"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -66.054909,
+     45.237151
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "title": "47. Bldg 24, B.O.P. (Battery Observation Post); probably HR #20 \"observation post designed to appear like a summer cottage\"",
+    "theme": "Fortifications & military",
+    "dates": "New B.O.P. occupied Feb 1941; second storey added Nov 1944 (McDonald 1978)",
+    "location": "Confirmed (surviving trace in 2025 LiDAR / mapped)",
+    "search radius (m)": "",
+    "sources": "WWII site plan drawn by J. Gasparac (McDonald 1978, Parks Canada MRS 388 fig. 3; undated, c.1941-44); GeoNB 2025 LiDAR (class 2 ground DTM 0.5 m + class 6 building points); Heritage Resources Saint John \"Where on Partridge Island\" West/East sheets (J. Marriott, c.2000-11; Wayback), georeferenced ±30 m #20",
+    "notes": "LiDAR class-6 structure (77 m2) ~5 m from the plan position. HR #20 drawn ~10 m away; identification probable, not proven.",
+    "marker-color": "#c0392b",
+    "marker-symbol": "danger",
+    "marker-size": "medium"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -66.055114,
+     45.237292
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "title": "48. Bldg 22, B.O.P. Shelter",
+    "theme": "Fortifications & military",
+    "dates": "1940-41",
+    "location": "Confirmed (surviving trace in 2025 LiDAR / mapped)",
+    "search radius (m)": "",
+    "sources": "WWII site plan drawn by J. Gasparac (McDonald 1978, Parks Canada MRS 388 fig. 3; undated, c.1941-44); OpenStreetMap (ruins)",
+    "notes": "OSM-mapped ruin ~6 m from the plan position.",
+    "marker-color": "#c0392b",
+    "marker-symbol": "danger",
+    "marker-size": "medium"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -66.05544,
+     45.23762
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "title": "49. No. 1 C.A.S.L. (coast artillery searchlight), west tip",
+    "theme": "Fortifications & military",
+    "dates": "1940-41 (three 60-in searchlights by spring 1940, McDonald 1978)",
+    "location": "Confirmed (surviving trace in 2025 LiDAR / mapped)",
+    "search radius (m)": "",
+    "sources": "WWII site plan drawn by J. Gasparac (McDonald 1978, Parks Canada MRS 388 fig. 3; undated, c.1941-44); GeoNB 2025 LiDAR (class 2 ground DTM 0.5 m + class 6 building points)",
+    "notes": "Control point.",
+    "marker-color": "#c0392b",
+    "marker-symbol": "danger",
+    "marker-size": "medium"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -66.055047,
+     45.236081
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "title": "50. No. 2 C.A.S.L. searchlight",
+    "theme": "Fortifications & military",
+    "dates": "1940-41 (three 60-in searchlights by spring 1940, McDonald 1978)",
+    "location": "Confirmed (surviving trace in 2025 LiDAR / mapped)",
+    "search radius (m)": "",
+    "sources": "WWII site plan drawn by J. Gasparac (McDonald 1978, Parks Canada MRS 388 fig. 3; undated, c.1941-44); GeoNB 2025 LiDAR (class 2 ground DTM 0.5 m + class 6 building points)",
+    "notes": "Independent check: LiDAR structure 2 m from plan position.",
+    "marker-color": "#c0392b",
+    "marker-symbol": "danger",
+    "marker-size": "medium"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -66.053705,
+     45.236238
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "title": "51. No. 3 C.A.S.L. searchlight",
+    "theme": "Fortifications & military",
+    "dates": "1940-41 (three 60-in searchlights by spring 1940, McDonald 1978)",
+    "location": "Confirmed (surviving trace in 2025 LiDAR / mapped)",
+    "search radius (m)": "",
+    "sources": "WWII site plan drawn by J. Gasparac (McDonald 1978, Parks Canada MRS 388 fig. 3; undated, c.1941-44); GeoNB 2025 LiDAR (class 2 ground DTM 0.5 m + class 6 building points)",
+    "notes": "Independent check: LiDAR structure 2 m from plan position.",
+    "marker-color": "#c0392b",
+    "marker-symbol": "danger",
+    "marker-size": "medium"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -66.05327,
+     45.236972
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "title": "52. Bldg 25, D.E.L. Power House (searchlight power)",
+    "theme": "Fortifications & military",
+    "dates": "1940-41",
+    "location": "Confirmed (surviving trace in 2025 LiDAR / mapped)",
+    "search radius (m)": "",
+    "sources": "WWII site plan drawn by J. Gasparac (McDonald 1978, Parks Canada MRS 388 fig. 3; undated, c.1941-44); GeoNB 2025 LiDAR (class 2 ground DTM 0.5 m + class 6 building points); OpenStreetMap (mapped feature)",
+    "notes": "Standing structure ~3 m from plan position.",
+    "marker-color": "#c0392b",
+    "marker-symbol": "danger",
+    "marker-size": "medium"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -66.05396,
+     45.23656
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "title": "53. Radar building",
+    "theme": "Fortifications & military",
+    "dates": "Shown on undated WWII plan (c.1941-44)-42",
+    "location": "Confirmed (surviving trace in 2025 LiDAR / mapped)",
+    "search radius (m)": "",
+    "sources": "WWII site plan drawn by J. Gasparac (McDonald 1978, Parks Canada MRS 388 fig. 3; undated, c.1941-44); GeoNB 2025 LiDAR (class 2 ground DTM 0.5 m + class 6 building points)",
+    "notes": "LiDAR structure ~4.5 m from plan position.",
+    "marker-color": "#c0392b",
+    "marker-symbol": "danger",
+    "marker-size": "medium"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -66.054267,
+     45.238343
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "title": "54. Old Magazine (pre-WWII powder magazine)",
+    "theme": "Fortifications & military",
+    "dates": "19th c.?; still standing c.1941",
+    "location": "Confirmed (surviving trace in 2025 LiDAR / mapped)",
+    "search radius (m)": "",
+    "sources": "WWII site plan drawn by J. Gasparac (McDonald 1978, Parks Canada MRS 388 fig. 3; undated, c.1941-44); OpenStreetMap (ruins); GeoNB 2025 LiDAR",
+    "notes": "OSM-mapped ruin and a LiDAR linear hollow coincide with the plan position.",
+    "marker-color": "#c0392b",
+    "marker-symbol": "danger",
+    "marker-size": "medium"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -66.054956,
+     45.23802
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "title": "55. Bldg 1, Master Gunner's Stores",
+    "theme": "Fortifications & military",
+    "dates": "Shown on undated WWII plan (c.1941-44)",
+    "location": "Documented on the undated WWII plan, c.1941-44 (georeferenced ±5 m; no surviving trace confirmed)",
+    "search radius (m)": "",
+    "sources": "WWII site plan drawn by J. Gasparac (McDonald 1978, Parks Canada MRS 388 fig. 3; undated, c.1941-44)",
+    "notes": "",
+    "marker-color": "#c0392b",
+    "marker-symbol": "danger",
+    "marker-size": "medium"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -66.055198,
+     45.238024
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "title": "56. Bldg 23, Artificers' Workshop",
+    "theme": "Fortifications & military",
+    "dates": "Shown on undated WWII plan (c.1941-44)",
+    "location": "Documented on the undated WWII plan, c.1941-44 (georeferenced ±5 m; no surviving trace confirmed)",
+    "search radius (m)": "",
+    "sources": "WWII site plan drawn by J. Gasparac (McDonald 1978, Parks Canada MRS 388 fig. 3; undated, c.1941-44)",
+    "notes": "",
+    "marker-color": "#c0392b",
+    "marker-symbol": "danger",
+    "marker-size": "medium"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -66.055212,
+     45.237815
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "title": "57. Coal Shed (west)",
+    "theme": "Fortifications & military",
+    "dates": "Shown on undated WWII plan (c.1941-44)",
+    "location": "Documented on the undated WWII plan, c.1941-44 (georeferenced ±5 m; no surviving trace confirmed)",
+    "search radius (m)": "",
+    "sources": "WWII site plan drawn by J. Gasparac (McDonald 1978, Parks Canada MRS 388 fig. 3; undated, c.1941-44)",
+    "notes": "",
+    "marker-color": "#c0392b",
+    "marker-symbol": "danger",
+    "marker-size": "medium"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -66.0554,
+     45.237716
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "title": "58. Bldg 2, Other Ranks Quarters (96 men)",
+    "theme": "Fortifications & military",
+    "dates": "Shown on undated WWII plan (c.1941-44)",
+    "location": "Documented on the undated WWII plan, c.1941-44 (georeferenced ±5 m; no surviving trace confirmed)",
+    "search radius (m)": "",
+    "sources": "WWII site plan drawn by J. Gasparac (McDonald 1978, Parks Canada MRS 388 fig. 3; undated, c.1941-44)",
+    "notes": "",
+    "marker-color": "#c0392b",
+    "marker-symbol": "danger",
+    "marker-size": "medium"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -66.054807,
+     45.238494
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "title": "59. Bldg 3, Other Ranks Mess",
+    "theme": "Fortifications & military",
+    "dates": "Shown on undated WWII plan (c.1941-44)",
+    "location": "Documented on the undated WWII plan, c.1941-44 (georeferenced ±5 m; no surviving trace confirmed)",
+    "search radius (m)": "",
+    "sources": "WWII site plan drawn by J. Gasparac (McDonald 1978, Parks Canada MRS 388 fig. 3; undated, c.1941-44)",
+    "notes": "",
+    "marker-color": "#c0392b",
+    "marker-symbol": "danger",
+    "marker-size": "medium"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -66.054786,
+     45.239055
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "title": "60. Bldg 4, Canteen",
+    "theme": "Fortifications & military",
+    "dates": "Shown on undated WWII plan (c.1941-44)",
+    "location": "Documented on the undated WWII plan, c.1941-44 (georeferenced ±5 m; no surviving trace confirmed)",
+    "search radius (m)": "",
+    "sources": "WWII site plan drawn by J. Gasparac (McDonald 1978, Parks Canada MRS 388 fig. 3; undated, c.1941-44)",
+    "notes": "",
+    "marker-color": "#c0392b",
+    "marker-symbol": "danger",
+    "marker-size": "medium"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -66.054593,
+     45.238962
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "title": "61. Bldg 5, Other Ranks Quarters (96 men)",
+    "theme": "Fortifications & military",
+    "dates": "Shown on undated WWII plan (c.1941-44)",
+    "location": "Documented on the undated WWII plan, c.1941-44 (georeferenced ±5 m; no surviving trace confirmed)",
+    "search radius (m)": "",
+    "sources": "WWII site plan drawn by J. Gasparac (McDonald 1978, Parks Canada MRS 388 fig. 3; undated, c.1941-44)",
+    "notes": "",
+    "marker-color": "#c0392b",
+    "marker-symbol": "danger",
+    "marker-size": "medium"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -66.054411,
+     45.238893
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "title": "62. Bldg 26, R.C.E. Stores",
+    "theme": "Fortifications & military",
+    "dates": "Shown on undated WWII plan (c.1941-44)",
+    "location": "Documented on the undated WWII plan, c.1941-44 (georeferenced ±5 m; no surviving trace confirmed)",
+    "search radius (m)": "",
+    "sources": "WWII site plan drawn by J. Gasparac (McDonald 1978, Parks Canada MRS 388 fig. 3; undated, c.1941-44)",
+    "notes": "",
+    "marker-color": "#c0392b",
+    "marker-symbol": "danger",
+    "marker-size": "medium"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -66.054614,
+     45.239166
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "title": "63. Bldg 6, Engineer Workshop",
+    "theme": "Fortifications & military",
+    "dates": "Shown on undated WWII plan (c.1941-44)",
+    "location": "Documented on the undated WWII plan, c.1941-44 (georeferenced ±5 m; no surviving trace confirmed)",
+    "search radius (m)": "",
+    "sources": "WWII site plan drawn by J. Gasparac (McDonald 1978, Parks Canada MRS 388 fig. 3; undated, c.1941-44)",
+    "notes": "",
+    "marker-color": "#c0392b",
+    "marker-symbol": "danger",
+    "marker-size": "medium"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -66.054382,
+     45.238641
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "title": "64. Bldg 7, Administration & Lecture",
+    "theme": "Fortifications & military",
+    "dates": "Shown on undated WWII plan (c.1941-44)",
+    "location": "Documented on the undated WWII plan, c.1941-44 (georeferenced ±5 m; no surviving trace confirmed)",
+    "search radius (m)": "",
+    "sources": "WWII site plan drawn by J. Gasparac (McDonald 1978, Parks Canada MRS 388 fig. 3; undated, c.1941-44)",
+    "notes": "",
+    "marker-color": "#c0392b",
+    "marker-symbol": "danger",
+    "marker-size": "medium"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -66.054031,
+     45.238545
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "title": "65. Bldg 8, Guard Room (gate)",
+    "theme": "Fortifications & military",
+    "dates": "Shown on undated WWII plan (c.1941-44)",
+    "location": "Documented on the undated WWII plan, c.1941-44 (georeferenced ±5 m; no surviving trace confirmed)",
+    "search radius (m)": "",
+    "sources": "WWII site plan drawn by J. Gasparac (McDonald 1978, Parks Canada MRS 388 fig. 3; undated, c.1941-44)",
+    "notes": "",
+    "marker-color": "#c0392b",
+    "marker-symbol": "danger",
+    "marker-size": "medium"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -66.053857,
+     45.238737
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "title": "66. Bldg 9, Q.M. Stores",
+    "theme": "Fortifications & military",
+    "dates": "Shown on undated WWII plan (c.1941-44)",
+    "location": "Documented on the undated WWII plan, c.1941-44 (georeferenced ±5 m; no surviving trace confirmed)",
+    "search radius (m)": "",
+    "sources": "WWII site plan drawn by J. Gasparac (McDonald 1978, Parks Canada MRS 388 fig. 3; undated, c.1941-44)",
+    "notes": "",
+    "marker-color": "#c0392b",
+    "marker-symbol": "danger",
+    "marker-size": "medium"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -66.053394,
+     45.239296
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "title": "67. Bldg 16, Recreation & Barber Shop",
+    "theme": "Fortifications & military",
+    "dates": "Shown on undated WWII plan (c.1941-44)",
+    "location": "Documented on the undated WWII plan, c.1941-44 (georeferenced ±5 m; no surviving trace confirmed)",
+    "search radius (m)": "",
+    "sources": "WWII site plan drawn by J. Gasparac (McDonald 1978, Parks Canada MRS 388 fig. 3; undated, c.1941-44)",
+    "notes": "",
+    "marker-color": "#c0392b",
+    "marker-symbol": "danger",
+    "marker-size": "medium"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -66.053409,
+     45.239879
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "title": "68. Bldgs 10-14, W.O.'s & Sergeants' ablution, quarters and mess",
+    "theme": "Fortifications & military",
+    "dates": "Shown on undated WWII plan (c.1941-44)",
+    "location": "Documented on the undated WWII plan, c.1941-44 (georeferenced ±5 m; no surviving trace confirmed)",
+    "search radius (m)": "",
+    "sources": "WWII site plan drawn by J. Gasparac (McDonald 1978, Parks Canada MRS 388 fig. 3; undated, c.1941-44)",
+    "notes": "",
+    "marker-color": "#c0392b",
+    "marker-symbol": "danger",
+    "marker-size": "medium"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -66.053031,
+     45.239954
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "title": "69. Stable",
+    "theme": "Fortifications & military",
+    "dates": "Shown on undated WWII plan (c.1941-44)",
+    "location": "Documented on the undated WWII plan, c.1941-44 (georeferenced ±5 m; no surviving trace confirmed)",
+    "search radius (m)": "",
+    "sources": "WWII site plan drawn by J. Gasparac (McDonald 1978, Parks Canada MRS 388 fig. 3; undated, c.1941-44)",
+    "notes": "",
+    "marker-color": "#c0392b",
+    "marker-symbol": "danger",
+    "marker-size": "medium"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -66.053574,
+     45.237714
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "title": "70. Coal Shed (east)",
+    "theme": "Fortifications & military",
+    "dates": "Shown on undated WWII plan (c.1941-44)",
+    "location": "Documented on the undated WWII plan, c.1941-44 (georeferenced ±5 m; no surviving trace confirmed)",
+    "search radius (m)": "",
+    "sources": "WWII site plan drawn by J. Gasparac (McDonald 1978, Parks Canada MRS 388 fig. 3; undated, c.1941-44)",
+    "notes": "",
+    "marker-color": "#c0392b",
+    "marker-symbol": "danger",
+    "marker-size": "medium"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -66.053387,
+     45.238469
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "title": "71. Horseshoe-shaped emplacements HR #26 and #27 (legend not recovered; probably the \"World War I horse shoe shaped gun emplacements\" of the c.1942 DND aerial caption)",
+    "theme": "Fortifications & military",
+    "dates": "Probably WWI (date rests on the Fortress Saint John gallery caption, not on the HR legend)",
+    "location": "Placed from Heritage Resources schematic sheets, c.2000-11 (±30 m)",
+    "search radius (m)": "",
+    "sources": "Heritage Resources Saint John \"Where on Partridge Island\" West sheet (J. Marriott, c.2000-11; Wayback), georeferenced ±30 m #26, #27; Heritage Fortress gallery caption (CATALOGUE.md); GeoNB 2025 LiDAR",
+    "notes": "Marker between #26 and #27. LiDAR U-shaped earthworks L2 (~10 m from #26) and L1 (~9 m from #27) are candidate remains, unverified. The 6th Canadian Siege Battery (formed on PI Mar 1916) cannot be tied to these works from the sources in hand.",
+    "marker-color": "#c0392b",
+    "marker-symbol": "danger",
+    "marker-size": "medium"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -66.054658,
+     45.2367
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "title": "72. 18-Pounder Gun Platform (HR #10)",
+    "theme": "Fortifications & military",
+    "dates": "WWII (HR); McDonald: a 6-pdr bring-to gun was replaced by an 18-pdr on field mounting, and a second 18-pdr was a beach defence gun",
+    "location": "Placed from Heritage Resources schematic sheets, c.2000-11 (±30 m)",
+    "search radius (m)": "",
+    "sources": "Heritage Resources Saint John \"Where on Partridge Island\" West/East sheets (J. Marriott, c.2000-11; Wayback), georeferenced ±30 m",
+    "notes": "",
+    "marker-color": "#c0392b",
+    "marker-symbol": "danger",
+    "marker-size": "medium"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -66.054044,
+     45.240106
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "title": "73. Radar Battery Observation Post (HR #14); probably the plan \"Radar\" building",
+    "theme": "Fortifications & military",
+    "dates": "WWII",
+    "location": "Placed from Heritage Resources schematic sheets, c.2000-11 (±30 m)",
+    "search radius (m)": "",
+    "sources": "Heritage Resources Saint John \"Where on Partridge Island\" West/East sheets (J. Marriott, c.2000-11; Wayback), georeferenced ±30 m",
+    "notes": "HR #14 is drawn ~26 m from the LiDAR radar structure (HR placement error). Identification probable.",
+    "marker-color": "#c0392b",
+    "marker-symbol": "danger",
+    "marker-size": "medium"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -66.054169,
+     45.238575
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "title": "74. D-shaped emplacement HR #29 (probably No. 1 searchlight)",
+    "theme": "Fortifications & military",
+    "dates": "WWII",
+    "location": "Placed from Heritage Resources schematic sheets, c.2000-11 (±30 m)",
+    "search radius (m)": "",
+    "sources": "Heritage Resources Saint John \"Where on Partridge Island\" West/East sheets (J. Marriott, c.2000-11; Wayback), georeferenced ±30 m",
+    "notes": "~9 m from the plan No. 1 C.A.S.L.",
+    "marker-color": "#c0392b",
+    "marker-symbol": "danger",
+    "marker-size": "medium"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -66.054951,
+     45.236026
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "title": "75. D-shaped emplacement HR #32 (probably No. 2 searchlight)",
+    "theme": "Fortifications & military",
+    "dates": "WWII",
+    "location": "Placed from Heritage Resources schematic sheets, c.2000-11 (±30 m)",
+    "search radius (m)": "",
+    "sources": "Heritage Resources Saint John \"Where on Partridge Island\" West/East sheets (J. Marriott, c.2000-11; Wayback), georeferenced ±30 m",
+    "notes": "The HR position falls below the ~4.5 m contour (in the intertidal zone): a placement error of the schematic sheet.",
+    "marker-color": "#c0392b",
+    "marker-symbol": "danger",
+    "marker-size": "medium"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -66.053444,
+     45.236259
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "title": "76. D-shaped emplacement HR #33 (probably No. 3 searchlight)",
+    "theme": "Fortifications & military",
+    "dates": "WWII",
+    "location": "Placed from Heritage Resources schematic sheets, c.2000-11 (±30 m)",
+    "search radius (m)": "",
+    "sources": "Heritage Resources Saint John \"Where on Partridge Island\" West/East sheets (J. Marriott, c.2000-11; Wayback), georeferenced ±30 m",
+    "notes": "The HR position falls below the ~4.5 m contour (in the intertidal zone): a placement error of the schematic sheet.",
+    "marker-color": "#c0392b",
+    "marker-symbol": "danger",
+    "marker-size": "medium"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -66.052927,
+     45.237069
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "title": "77. Arc-shaped symbols HR #45 (legend not recovered; possibly emplacements)",
+    "theme": "Fortifications & military",
+    "dates": "?",
+    "location": "Placed from Heritage Resources schematic sheets, c.2000-11 (±30 m)",
+    "search radius (m)": "",
+    "sources": "Heritage Resources Saint John \"Where on Partridge Island\" West/East sheets (J. Marriott, c.2000-11; Wayback), georeferenced ±30 m",
+    "notes": "",
+    "marker-color": "#c0392b",
+    "marker-symbol": "danger",
+    "marker-size": "medium"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -66.052006,
+     45.240231
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "title": "82. Breakwater / causeway from Negro Point",
+    "theme": "Access, wharves & roads",
+    "dates": "Earlier sections pre-1930 (water main laid along it 1930); final closure 1962-63 by Diamond Construction",
+    "location": "Confirmed (surviving trace in 2025 LiDAR / mapped)",
+    "search radius (m)": "",
+    "sources": "TG 12 Apr 1930; TG 9 Jun 1962; TJ 11 Dec 1976; GeoNB 2025 LiDAR (class 2 ground DTM 0.5 m + class 6 building points); Heritage Resources Saint John \"Where on Partridge Island\" West/East sheets (J. Marriott, c.2000-11; Wayback), georeferenced ±30 m #12 (Negro Town Point Breakwater)",
+    "notes": "",
+    "marker-color": "#7f8c8d",
+    "marker-symbol": "harbor",
+    "marker-size": "medium"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -66.05534,
+     45.239087
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "title": "83. Wharves and landing (NNE end)",
+    "theme": "Access, wharves & roads",
+    "dates": "\"British government\" wharf before the 1890s (TJ 1894); quarantine wharf vote 1909; ~30 steps up from the wharf (1924); high-water wharf wrecked Apr 1934; two wharves 1933; James Richard Latimer, 4, \"fell off a wharf on the island\" 21 Jul 1958",
+    "location": "Documented on the undated WWII plan, c.1941-44 (georeferenced ±5 m; no surviving trace confirmed)",
+    "search radius (m)": "",
+    "sources": "TJ 9 Jun 1894; Std 19 Nov 1909; TJ 19 Jul 1924; TG 25 Aug 1933; TG 13 Apr 1934; TJ 22 Jul 1958; WWII site plan drawn by J. Gasparac (McDonald 1978, Parks Canada MRS 388 fig. 3; undated, c.1941-44); 21 May 1943 aerial (LAC SJ1 V952); Heritage Resources East sheet #1C (Wharf), #1B (Winch House)",
+    "notes": "Marker at the plan wharves (±5 m), which fall on the rocky NNE spit and intertidal zone; no wharf structure is confirmed in the 2025 LiDAR.",
+    "marker-color": "#7f8c8d",
+    "marker-symbol": "harbor",
+    "marker-size": "medium"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -66.052612,
+     45.24094
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "title": "84. \"Doctor's landing\" / east cove and Wilson's wooden railway",
+    "theme": "Access, wharves & roads",
+    "dates": "1850s-1890s",
+    "location": "Approximate / inferred from text",
+    "search radius (m)": "60",
+    "sources": "TJ 9 Jun 1894; TG 11 Jul 1931",
+    "notes": "",
+    "marker-color": "#7f8c8d",
+    "marker-symbol": "harbor",
+    "marker-size": "medium"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -66.05209,
+     45.239389
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "title": "85. \"The slip on the north side\" (James Wilson drowned here, 3 Jul 1876)",
+    "theme": "Access, wharves & roads",
+    "dates": "1876",
+    "location": "Approximate / inferred from text",
+    "search radius (m)": "120",
+    "sources": "TJ 4-6 Jul 1876",
+    "notes": "\"Bathing at the slip on the north side\" (TJ 1876). The north side spans ~250 m of shore, so the zone was widened (v1 r=50 m).",
+    "marker-color": "#7f8c8d",
+    "marker-symbol": "harbor",
+    "marker-size": "medium"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -66.053225,
+     45.240743
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "title": "86. Island road (1976: \"The island's only roadway ends at the fog station ... rows of chimney bricks laid end to end to define its borders\")",
+    "theme": "Access, wharves & roads",
+    "dates": "Described 1976; road traces visible in LiDAR and mapped in OSM",
+    "location": "Confirmed (surviving trace in 2025 LiDAR / mapped)",
+    "search radius (m)": "",
+    "sources": "TJ 11 Dec 1976; OpenStreetMap (path); GeoNB 2025 LiDAR",
+    "notes": "A linear feature shown by one marker. v1 put the marker ~24 m off the road; moved onto the OSM-mapped path.",
+    "marker-color": "#7f8c8d",
+    "marker-symbol": "harbor",
+    "marker-size": "medium"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -66.054379,
+     45.238178
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "title": "87. Helipad (modern)",
+    "theme": "Access, wharves & roads",
+    "dates": "Modern",
+    "location": "Confirmed (surviving trace in 2025 LiDAR / mapped)",
+    "search radius (m)": "",
+    "sources": "OpenStreetMap (mapped feature); Heritage Resources Saint John \"Where on Partridge Island\" West/East sheets (J. Marriott, c.2000-11; Wayback), georeferenced ±30 m #3H",
+    "notes": "",
+    "marker-color": "#7f8c8d",
+    "marker-symbol": "harbor",
+    "marker-size": "medium"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -66.05362,
+     45.239134
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "title": "88. Communication tower (modern)",
+    "theme": "Access, wharves & roads",
+    "dates": "Modern",
+    "location": "Confirmed (surviving trace in 2025 LiDAR / mapped)",
+    "search radius (m)": "",
+    "sources": "OpenStreetMap (mapped feature) (CanVec)",
+    "notes": "",
+    "marker-color": "#7f8c8d",
+    "marker-symbol": "harbor",
+    "marker-size": "medium"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -66.053778,
+     45.236903
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "title": "89. Electrical Junction Box (HR #9)",
+    "theme": "Access, wharves & roads",
+    "dates": "Date not given (HR)",
+    "location": "Placed from Heritage Resources schematic sheets, c.2000-11 (±30 m)",
+    "search radius (m)": "",
+    "sources": "Heritage Resources Saint John \"Where on Partridge Island\" West/East sheets (J. Marriott, c.2000-11; Wayback), georeferenced ±30 m",
+    "notes": "",
+    "marker-color": "#7f8c8d",
+    "marker-symbol": "harbor",
+    "marker-size": "medium"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -66.052824,
+     45.240667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "title": "90. HR #30 (structure standing c.2000; legend entry not recovered)",
+    "theme": "Access, wharves & roads",
+    "dates": "?",
+    "location": "Placed from Heritage Resources schematic sheets, c.2000-11 (±30 m)",
+    "search radius (m)": "",
+    "sources": "Heritage Resources Saint John \"Where on Partridge Island\" West/East sheets (J. Marriott, c.2000-11; Wayback), georeferenced ±30 m",
+    "notes": "Near the modern communication tower.",
+    "marker-color": "#7f8c8d",
+    "marker-symbol": "harbor",
+    "marker-size": "medium"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -66.053614,
+     45.236872
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "title": "h18. HR #18 (legend entry not recovered)",
+    "theme": "Other Heritage Resources map items",
+    "dates": "Drawn dashed (foundation only) on the HR sheet, c.2000-11",
+    "location": "Placed from Heritage Resources schematic sheets, c.2000-11 (±30 m)",
+    "search radius (m)": "",
+    "sources": "Heritage Resources Saint John \"Where on Partridge Island\" West/East sheets (J. Marriott, c.2000-11; Wayback), georeferenced ±30 m",
+    "notes": "",
+    "marker-color": "#27ae60",
+    "marker-symbol": "marker",
+    "marker-size": "medium"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -66.055271,
+     45.237789
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "title": "h23. HR #23 (legend entry not recovered)",
+    "theme": "Other Heritage Resources map items",
+    "dates": "Drawn solid (structure standing then) on the HR sheet, c.2000-11",
+    "location": "Placed from Heritage Resources schematic sheets, c.2000-11 (±30 m)",
+    "search radius (m)": "",
+    "sources": "Heritage Resources Saint John \"Where on Partridge Island\" West/East sheets (J. Marriott, c.2000-11; Wayback), georeferenced ±30 m",
+    "notes": "",
+    "marker-color": "#27ae60",
+    "marker-symbol": "marker",
+    "marker-size": "medium"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -66.055737,
+     45.236766
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "title": "h24. HR #24 (legend entry not recovered)",
+    "theme": "Other Heritage Resources map items",
+    "dates": "Drawn solid (structure standing then) on the HR sheet, c.2000-11",
+    "location": "Placed from Heritage Resources schematic sheets, c.2000-11 (±30 m)",
+    "search radius (m)": "",
+    "sources": "Heritage Resources Saint John \"Where on Partridge Island\" West/East sheets (J. Marriott, c.2000-11; Wayback), georeferenced ±30 m",
+    "notes": "",
+    "marker-color": "#27ae60",
+    "marker-symbol": "marker",
+    "marker-size": "medium"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -66.055153,
+     45.236762
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "title": "h34. HR #34 (legend entry not recovered)",
+    "theme": "Other Heritage Resources map items",
+    "dates": "Drawn dashed (foundation only) on the HR sheet, c.2000-11",
+    "location": "Placed from Heritage Resources schematic sheets, c.2000-11 (±30 m)",
+    "search radius (m)": "",
+    "sources": "Heritage Resources Saint John \"Where on Partridge Island\" West/East sheets (J. Marriott, c.2000-11; Wayback), georeferenced ±30 m",
+    "notes": "",
+    "marker-color": "#27ae60",
+    "marker-symbol": "marker",
+    "marker-size": "medium"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -66.053569,
+     45.237473
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "title": "h35. HR #35 (legend entry not recovered)",
+    "theme": "Other Heritage Resources map items",
+    "dates": "Drawn dashed (foundation only) on the HR sheet, c.2000-11",
+    "location": "Placed from Heritage Resources schematic sheets, c.2000-11 (±30 m)",
+    "search radius (m)": "",
+    "sources": "Heritage Resources Saint John \"Where on Partridge Island\" West/East sheets (J. Marriott, c.2000-11; Wayback), georeferenced ±30 m",
+    "notes": "",
+    "marker-color": "#27ae60",
+    "marker-symbol": "marker",
+    "marker-size": "medium"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -66.053206,
+     45.238157
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "title": "h36. HR #36 (legend entry not recovered)",
+    "theme": "Other Heritage Resources map items",
+    "dates": "Drawn dashed (foundation only) on the HR sheet, c.2000-11",
+    "location": "Placed from Heritage Resources schematic sheets, c.2000-11 (±30 m)",
+    "search radius (m)": "",
+    "sources": "Heritage Resources Saint John \"Where on Partridge Island\" West/East sheets (J. Marriott, c.2000-11; Wayback), georeferenced ±30 m",
+    "notes": "",
+    "marker-color": "#27ae60",
+    "marker-symbol": "marker",
+    "marker-size": "medium"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -66.05317,
+     45.238635
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "title": "h37. HR #37 (legend entry not recovered)",
+    "theme": "Other Heritage Resources map items",
+    "dates": "Drawn dashed (foundation only) on the HR sheet, c.2000-11",
+    "location": "Placed from Heritage Resources schematic sheets, c.2000-11 (±30 m)",
+    "search radius (m)": "",
+    "sources": "Heritage Resources Saint John \"Where on Partridge Island\" West/East sheets (J. Marriott, c.2000-11; Wayback), georeferenced ±30 m",
+    "notes": "",
+    "marker-color": "#27ae60",
+    "marker-symbol": "marker",
+    "marker-size": "medium"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -66.052647,
+     45.238788
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "title": "h38. HR #38 (legend entry not recovered)",
+    "theme": "Other Heritage Resources map items",
+    "dates": "Drawn dashed (foundation only) on the HR sheet, c.2000-11",
+    "location": "Placed from Heritage Resources schematic sheets, c.2000-11 (±30 m)",
+    "search radius (m)": "",
+    "sources": "Heritage Resources Saint John \"Where on Partridge Island\" West/East sheets (J. Marriott, c.2000-11; Wayback), georeferenced ±30 m",
+    "notes": "",
+    "marker-color": "#27ae60",
+    "marker-symbol": "marker",
+    "marker-size": "medium"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -66.052563,
+     45.238923
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "title": "h39. HR #39 (legend entry not recovered)",
+    "theme": "Other Heritage Resources map items",
+    "dates": "Drawn dashed (foundation only) on the HR sheet, c.2000-11",
+    "location": "Placed from Heritage Resources schematic sheets, c.2000-11 (±30 m)",
+    "search radius (m)": "",
+    "sources": "Heritage Resources Saint John \"Where on Partridge Island\" West/East sheets (J. Marriott, c.2000-11; Wayback), georeferenced ±30 m",
+    "notes": "",
+    "marker-color": "#27ae60",
+    "marker-symbol": "marker",
+    "marker-size": "medium"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -66.053185,
+     45.239093
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "title": "h40. HR #40 (legend entry not recovered)",
+    "theme": "Other Heritage Resources map items",
+    "dates": "Drawn solid (structure standing then) on the HR sheet, c.2000-11",
+    "location": "Placed from Heritage Resources schematic sheets, c.2000-11 (±30 m)",
+    "search radius (m)": "",
+    "sources": "Heritage Resources Saint John \"Where on Partridge Island\" West/East sheets (J. Marriott, c.2000-11; Wayback), georeferenced ±30 m",
+    "notes": "#40 and #42 are solid and #41 dashed: two standing buildings and a foundation (identity unknown).",
+    "marker-color": "#27ae60",
+    "marker-symbol": "marker",
+    "marker-size": "medium"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -66.052606,
+     45.239361
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "title": "h41. HR #41 (legend entry not recovered)",
+    "theme": "Other Heritage Resources map items",
+    "dates": "Drawn dashed (foundation only) on the HR sheet, c.2000-11",
+    "location": "Placed from Heritage Resources schematic sheets, c.2000-11 (±30 m)",
+    "search radius (m)": "",
+    "sources": "Heritage Resources Saint John \"Where on Partridge Island\" West/East sheets (J. Marriott, c.2000-11; Wayback), georeferenced ±30 m",
+    "notes": "#40 and #42 are solid and #41 dashed: two standing buildings and a foundation (identity unknown).",
+    "marker-color": "#27ae60",
+    "marker-symbol": "marker",
+    "marker-size": "medium"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -66.052425,
+     45.239383
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "title": "h42. HR #42 (legend entry not recovered)",
+    "theme": "Other Heritage Resources map items",
+    "dates": "Drawn solid (structure standing then) on the HR sheet, c.2000-11",
+    "location": "Placed from Heritage Resources schematic sheets, c.2000-11 (±30 m)",
+    "search radius (m)": "",
+    "sources": "Heritage Resources Saint John \"Where on Partridge Island\" West/East sheets (J. Marriott, c.2000-11; Wayback), georeferenced ±30 m",
+    "notes": "#40 and #42 are solid and #41 dashed: two standing buildings and a foundation (identity unknown).",
+    "marker-color": "#27ae60",
+    "marker-symbol": "marker",
+    "marker-size": "medium"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -66.052237,
+     45.239447
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "title": "h43. HR #43 (legend entry not recovered)",
+    "theme": "Other Heritage Resources map items",
+    "dates": "Drawn dashed (foundation only) on the HR sheet, c.2000-11",
+    "location": "Placed from Heritage Resources schematic sheets, c.2000-11 (±30 m)",
+    "search radius (m)": "",
+    "sources": "Heritage Resources Saint John \"Where on Partridge Island\" West/East sheets (J. Marriott, c.2000-11; Wayback), georeferenced ±30 m",
+    "notes": "",
+    "marker-color": "#27ae60",
+    "marker-symbol": "marker",
+    "marker-size": "medium"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -66.052085,
+     45.239662
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "title": "h44. HR #44 (legend entry not recovered)",
+    "theme": "Other Heritage Resources map items",
+    "dates": "Drawn dashed (foundation only) on the HR sheet, c.2000-11",
+    "location": "Placed from Heritage Resources schematic sheets, c.2000-11 (±30 m)",
+    "search radius (m)": "",
+    "sources": "Heritage Resources Saint John \"Where on Partridge Island\" West/East sheets (J. Marriott, c.2000-11; Wayback), georeferenced ±30 m",
+    "notes": "",
+    "marker-color": "#27ae60",
+    "marker-symbol": "marker",
+    "marker-size": "medium"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -66.052417,
+     45.239886
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "title": "L1. LiDAR anomaly L1: Square U-shaped bank/enclosure ~8 x 8 m, open to the north",
+    "theme": "LiDAR anomalies",
+    "dates": "Observed in 2025 LiDAR",
+    "location": "LiDAR anomaly – possible, unverified",
+    "search radius (m)": "",
+    "sources": "GeoNB 2025 LiDAR, 0.5 m ground DTM (local relief / sky-view)",
+    "notes": "SW end, between fog alarm and gun battery. Possible, unverified: could be a foundation, pit, earthwork, tree-throw or modern disturbance. Not evidence of graves. Coincides (9 m) with HR #27 horseshoe emplacement.",
+    "marker-color": "#e67e22",
+    "marker-symbol": "triangle",
+    "marker-size": "medium"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -66.054467,
+     45.236663
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "title": "L2. LiDAR anomaly L2: Small rectangular U-shaped feature ~5 x 6 m",
+    "theme": "LiDAR anomalies",
+    "dates": "Observed in 2025 LiDAR",
+    "location": "LiDAR anomaly – possible, unverified",
+    "search radius (m)": "",
+    "sources": "GeoNB 2025 LiDAR, 0.5 m ground DTM (local relief / sky-view)",
+    "notes": "SW end. Possible, unverified: could be a foundation, pit, earthwork, tree-throw or modern disturbance. Not evidence of graves. Coincides (10 m) with HR #26 horseshoe emplacement.",
+    "marker-color": "#e67e22",
+    "marker-symbol": "triangle",
+    "marker-size": "medium"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -66.054848,
+     45.236763
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "title": "L3. LiDAR anomaly L3: Small raised mound ~3 m across (v1: \"ring\")",
+    "theme": "LiDAR anomalies",
+    "dates": "Observed in 2025 LiDAR",
+    "location": "LiDAR anomaly – possible, unverified",
+    "search radius (m)": "",
+    "sources": "GeoNB 2025 LiDAR, 0.5 m ground DTM (local relief / sky-view)",
+    "notes": "SW end, south of the west gun. Possible, unverified (could also be a shrub or rubble pile misclassified as ground): could be a foundation, pit, earthwork, tree-throw or modern disturbance. Not evidence of graves.",
+    "marker-color": "#e67e22",
+    "marker-symbol": "triangle",
+    "marker-size": "medium"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -66.055059,
+     45.236816
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "title": "L4. LiDAR anomaly L4: Raised mound ~5 m across with an adjacent hollow (v1: \"two small rings\")",
+    "theme": "LiDAR anomalies",
+    "dates": "Observed in 2025 LiDAR",
+    "location": "LiDAR anomaly – possible, unverified",
+    "search radius (m)": "",
+    "sources": "GeoNB 2025 LiDAR, 0.5 m ground DTM (local relief / sky-view)",
+    "notes": "South shore, between the fog alarm and the fenced cemetery. Possible, unverified (could also be a shrub or rubble pile misclassified as ground): could be a foundation, pit, earthwork, tree-throw or modern disturbance. Not evidence of graves.",
+    "marker-color": "#e67e22",
+    "marker-symbol": "triangle",
+    "marker-size": "medium"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -66.054581,
+     45.236385
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "title": "L5. LiDAR anomaly L5: Mixed raised/sunken rectilinear pattern ~10 m (v1: \"raised T-shaped\")",
+    "theme": "LiDAR anomalies",
+    "dates": "Observed in 2025 LiDAR",
+    "location": "LiDAR anomaly – possible, unverified",
+    "search radius (m)": "",
+    "sources": "GeoNB 2025 LiDAR, 0.5 m ground DTM (local relief / sky-view)",
+    "notes": "Just NW of the fog-alarm building. Possible, unverified: could be a foundation, pit, earthwork, tree-throw or modern disturbance. Not evidence of graves. ~16 m from HR #25 (first steam fog alarm, foundation).",
+    "marker-color": "#e67e22",
+    "marker-symbol": "triangle",
+    "marker-size": "medium"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -66.055321,
+     45.236558
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "title": "L6. LiDAR anomaly L6: Faint NE-SW linear marks on the west side of the fenced plot; no regular grave rows resolved",
+    "theme": "LiDAR anomalies",
+    "dates": "Observed in 2025 LiDAR",
+    "location": "LiDAR anomaly – possible, unverified",
+    "search radius (m)": "",
+    "sources": "GeoNB 2025 LiDAR, 0.5 m ground DTM (local relief / sky-view)",
+    "notes": "Fenced cemetery plot. Possible, unverified: could be a foundation, pit, earthwork, tree-throw or modern disturbance. Not evidence of graves.",
+    "marker-color": "#e67e22",
+    "marker-symbol": "triangle",
+    "marker-size": "medium"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -66.054126,
+     45.236383
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "title": "L7. LiDAR anomaly L7: Raised mound ~5 m across (v1: \"ring/hollow\")",
+    "theme": "LiDAR anomalies",
+    "dates": "Observed in 2025 LiDAR",
+    "location": "LiDAR anomaly – possible, unverified",
+    "search radius (m)": "",
+    "sources": "GeoNB 2025 LiDAR, 0.5 m ground DTM (local relief / sky-view)",
+    "notes": "West side near the Old Magazine. Possible, unverified (could also be a shrub or rubble pile misclassified as ground): could be a foundation, pit, earthwork, tree-throw or modern disturbance. Not evidence of graves.",
+    "marker-color": "#e67e22",
+    "marker-symbol": "triangle",
+    "marker-size": "medium"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -66.054746,
+     45.238073
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "title": "L8. LiDAR anomaly L8: Raised oval mound ~6 x 8 m (v1: \"ring/hollow\")",
+    "theme": "LiDAR anomalies",
+    "dates": "Observed in 2025 LiDAR",
+    "location": "LiDAR anomaly – possible, unverified",
+    "search radius (m)": "",
+    "sources": "GeoNB 2025 LiDAR, 0.5 m ground DTM (local relief / sky-view)",
+    "notes": "West side near the Old Magazine. Possible, unverified (could also be a shrub or rubble pile misclassified as ground): could be a foundation, pit, earthwork, tree-throw or modern disturbance. Not evidence of graves.",
+    "marker-color": "#e67e22",
+    "marker-symbol": "triangle",
+    "marker-size": "medium"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -66.054501,
+     45.238167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "title": "W1. 14 Aug 1847: Unnamed sick crewman of the brig Magnus, \"driven ashore on the east side\" in a gale; drowned in his hammock",
+    "theme": "Drownings & wrecks",
+    "location": "Approximate / inferred from text (ring radius 150 m)",
+    "sources": "Daily Telegraph 3 Nov 1875",
+    "notes": "Zone covers the east shore; exact spot not recorded.",
+    "marker-color": "#1abc9c",
+    "marker-symbol": "ferry",
+    "marker-size": "small"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -66.0519,
+     45.23858
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "title": "W2. Apr 1865: One of three Carleton boys returning from conveying a soldier to the island (boat swamped; keeper and an artilleryman saved two)",
+    "theme": "Drownings & wrecks",
+    "location": "Approximate / inferred from text (ring radius 400 m)",
+    "sources": "Daily Telegraph 3 Nov 1875",
+    "notes": "Ring radius arbitrary (\"near the island\" implied); place not recorded.",
+    "marker-color": "#1abc9c",
+    "marker-symbol": "ferry",
+    "marker-size": "small"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -66.05426,
+     45.23841
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "title": "W3. 3 Jul 1876: James Wilson, 17, keeper's son, bathing at the slip on the north side",
+    "theme": "Drownings & wrecks",
+    "location": "Approximate / inferred from text (ring radius 120 m)",
+    "sources": "TJ 4-6 Jul 1876",
+    "notes": "\"Slip on the north side\": north shore zone.",
+    "marker-color": "#1abc9c",
+    "marker-symbol": "ferry",
+    "marker-size": "small"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -66.05322,
+     45.24079
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "title": "W4. 17 May 1878: John Moran of Halifax, wherry capsized rowing to the island (Charles Henshaw saved)",
+    "theme": "Drownings & wrecks",
+    "location": "Approximate / inferred from text (ring radius 500 m)",
+    "sources": "TJ May 1878 p1",
+    "notes": "Ring radius arbitrary; place not recorded.",
+    "marker-color": "#1abc9c",
+    "marker-symbol": "ferry",
+    "marker-size": "small"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -66.05426,
+     45.23841
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "title": "W5. 30 Jul 1910: Unidentified man found floating ~400 yards off the island",
+    "theme": "Drownings & wrecks",
+    "location": "Approximate / inferred from text (ring radius 700 m)",
+    "sources": "St. John Standard 30 Jul 1910",
+    "notes": "Outer limit: island half-length (~330 m) + 400 yd (366 m); direction not recorded. A body found floating, not necessarily drowned here.",
+    "marker-color": "#1abc9c",
+    "marker-symbol": "ferry",
+    "marker-size": "small"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -66.05426,
+     45.23841
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "title": "W6. 1 Feb 1924: Schooner Maid of Scotland sunk by steamer Perene/Perena near the fairway buoy ~3 mi off; 8 lost (Capt. Haughn, mate Robert Smith, cook, seaman, steamer chief officer + 3)",
+    "theme": "Drownings & wrecks",
+    "location": "Approximate / inferred from text (ring radius 4828 m)",
+    "sources": "Moncton Transcript & Owen Sound Sun-Times 1 Feb 1924",
+    "notes": "Ring = \"about 3 miles off\"; direction not recorded.",
+    "marker-color": "#1abc9c",
+    "marker-symbol": "ferry",
+    "marker-size": "small"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -66.05426,
+     45.23841
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "title": "W7. 14 Apr 1943: RCN harbour patrol craft capsized \"off Partridge Island\"; 6 drowned (Wamback, Jasper, Elliott, Nodwell, Rourke, Daley)",
+    "theme": "Drownings & wrecks",
+    "location": "Approximate / inferred from text (ring radius 1500 m)",
+    "sources": "TG/TJ 15-16 Apr 1943",
+    "notes": "Search zone radius arbitrary.",
+    "marker-color": "#1abc9c",
+    "marker-symbol": "ferry",
+    "marker-size": "small"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -66.05426,
+     45.23841
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "title": "W8. 21 Jul 1958: James Richard Latimer (4 in the report; headline says 3), son of assistant keeper Louis Latimer, \"fell off a wharf on the island\"",
+    "theme": "Drownings & wrecks",
+    "location": "Approximate / inferred from text (ring radius 40 m)",
+    "sources": "TJ 22 Jul 1958 p16",
+    "notes": "The island had more than one wharf; marker at the WWII-plan wharves with a 40 m zone.",
+    "marker-color": "#1abc9c",
+    "marker-symbol": "ferry",
+    "marker-size": "small"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -66.05261,
+     45.24094
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "title": "W9. 7 Jul 1960: Lawrence Perry, 40, missing, presumed drowned after ferrying workmen to the new lighthouse site; empty boat found ~3 mi off",
+    "theme": "Drownings & wrecks",
+    "location": "Approximate / inferred from text (ring radius 4828 m)",
+    "sources": "TG 8 Jul 1960 p11",
+    "notes": "Ring = where the boat was found (\"three miles off\"); body not recovered.",
+    "marker-color": "#1abc9c",
+    "marker-symbol": "ferry",
+    "marker-size": "small"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -66.05426,
+     45.23841
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "title": "W11. 14 Jan 1957: Pilot Boat No. 1 cut down by the freighter Fort Avalon in sea smoke; 7 lost (3 pilots and 4 crew)",
+    "theme": "Drownings & wrecks",
+    "location": "Approximate / inferred from text (ring radius 1000 m)",
+    "sources": "TG 15 Jan 1957 p1; TJ 5 Nov 1988 p13; CBC 2023",
+    "notes": "Marker = 1957 search datum \"four miles south-southwest of Partridge Island\", NOT a wreck position. The 1988 account says the boat was waiting at the fairway buoy; CBC 2023 says off Mispec (east of PI). Sources conflict.",
+    "marker-color": "#1abc9c",
+    "marker-symbol": "ferry",
+    "marker-size": "small"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -66.08603,
+     45.18502
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "title": "S7. 19 Jun 1927: Steamer Coban (Capt. Benjamin Pope) \"ran ashore on the southeast point of Partridge Island\" in dense fog; 22 rescued",
+    "theme": "Drownings & wrecks",
+    "location": "Approximate / inferred from text (ring radius 80 m)",
+    "sources": "TJ 20 Jun 1927 p12",
+    "notes": "Zone on the SE (harbour-side) end of the south shore; exact rock not recorded.",
+    "marker-color": "#1abc9c",
+    "marker-symbol": "ferry",
+    "marker-size": "small"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -66.05326,
+     45.2366
+    ]
+   }
+  }
+ ]
+}
