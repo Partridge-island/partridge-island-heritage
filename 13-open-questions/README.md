@@ -1,7 +1,7 @@
 # 13. Open Questions
 
-<p align="center"><a href="images/p116-244.jpg"><img src="images/p116-244.jpg" width="760" alt="A group climbing ladders up a rocky cliff, Partridge Island, 1963"></a><br>
-<sub><b>A group climbing ladders up a rocky cliff, Partridge Island, 1963.</b> Provincial Archives of New Brunswick, P116-244. <a href="https://github.com/Partridge-island/partridge-island-media/blob/main/archives/panb-images/PANB_P116-244.jpg">Full resolution</a></sub></p>
+<p align="center"><img src="images/p116-244.jpg" width="760" alt="A group climbing ladders up a rocky cliff, Partridge Island, 1963"><br>
+<sub><b>A group climbing ladders up a rocky cliff, Partridge Island, 1963.</b> Provincial Archives of New Brunswick, P116-244. Full resolution available on request</sub></p>
 
 
 **This is the list of what we do not yet know about Partridge Island, and what would answer it.** Some questions need an archive visit or a copy order; others are good first tasks for a volunteer at home. When a question is answered, the answer goes into the chapter it belongs to and the question is marked closed here.
@@ -151,7 +151,7 @@ Transcribe RS555 B1c3, Emigrants' Hospital patients 1847-49 (35 pages, unread).
 - **Nov 2026:** Series read in outline.
 - Frame 0173 is the Emigrant Hospital (Saint John city) return for 8 May–30 Aug 1847: 1,148 admitted, 377 discharged, 213 died, 558 remaining (signed William Craig, Keeper).
 - Frames 0174–0206 are the 1848 register: 470 people (224 male, 246 female), 30 Apr 1848–1 Jan 1849, with name, age, place of birth, disability and deaths.
-- **Nov 2026 (later):** All 470 rows transcribed, reading each two-page spread together, into `partridge-island-data/data/hospital/emigrant_hospital_1848.csv` (data dictionary: `emigrant_hospital_1848.schema.md`). The ship totals match the clerk's summary exactly (*Aeolus* 120, *Lady Sale* 31, *Yeoman* 9). Day totals match on 8 of 16 folios; the rest differ by small amounts or by exactly 100, probably the clerk's addition.
+- **Nov 2026 (later):** All 470 rows transcribed, reading each two-page spread together, into the collection hospital dataset. The ship totals match the clerk's summary exactly (*Aeolus* 120, *Lady Sale* 31, *Yeoman* 9). Day totals match on 8 of 16 folios; the rest differ by small amounts or by exactly 100, probably the clerk's addition.
 - This register is the **city** Emigrant Hospital in Saint John, not the island hospital.
 - Summary and full name list: the Collection, chapter 3, RS555 records page, "The Emigrant Hospital register, 1848".
 - Left open: uncertain readings are marked "(?)" in the CSV. The male/female split comes from the page headings (folios 1–8 male, 9–16 female); the clerk's own split was 224/246.
@@ -186,7 +186,7 @@ Read RS555 B1c2a correspondence (93 pp.) and B1c2b accounts (48 pp.).
   - Royal Engineers' fortification plans constrain the rebuilding (Dec 1847)
   - the 1853 Superintendent of Partridge Island, Thos. McAvity; landing and boat requests
   - Harding's first report on the *Blanche* (35 cholera deaths at sea)
-- **28 Nov 2026:** B1c2b accounts (F16226 frames 0121–0168) read frame by frame: [sources/panb-rs555/series-a-and-b1c2b-reading.md](https://github.com/Partridge-island/partridge-island-research/blob/main/sources/panb-rs555/series-a-and-b1c2b-reading.md). Findings:
+- **28 Nov 2026:** B1c2b accounts (F16226 frames 0121–0168) read frame by frame: sources/panb-rs555/series-a-and-b1c2b-reading.md (collection archive). Findings:
   - **1846:** *Pons Aelii* passengers fed on Dr G. J. Harding's requisitions by John McSweeney (Sweeney).
   - **1847:** Alms House accounts for the sick on the island, May–June 1847, £423.19.11 (William O. Smith). Mayor Partelow's letter of 22 Nov 1847 gives the doctors' story: Dr Collins died; Dr W. S. Harding caught the fever; Dr G. J. Harding fell ill about the first week of August and was moved to Carleton; Dr Wetmore was sworn in, then declined; Dr W. S. Harding did the duties for three months at £75 a month. Claims from "Mr Waters" (£50, assistant to the Health Officer) and "Doct Murphy".
   - **1847–48:** Robert Robertson repaired 25 tents.
@@ -195,7 +195,7 @@ Read RS555 B1c2a correspondence (93 pp.) and B1c2b accounts (48 pp.).
   - **1852:** 367 emigrants boated to the city, 6 May–12 Aug; James Bell painted the doctor's house.
   - **1854:** suppliers (Patrick Cuff, beef; estate of John McLardy, bread; Robert Armstrong, groceries; W. O. Smith, small stores; Mark N. Powers, coffins). There are no patient names.
   - **Not available:** frame 0145 is a "404" placeholder on PANB's server, and 0144 shows only part of a page. Both need a PANB request.
-  - All names were added to the names CSVs (partridge-island-data a8cb627), with frame citations.
+  - All names were added to the names CSVs (collection names dataset), with frame citations.
 - **28 Nov 2026, series A (F16224 0278–0283, the whole series):** read in the same file. It holds Perley's covering letter (15 Nov 1847), the manuscript of the 1847 return of money and effects (the same seven names as the printed Courier list), and a Treasury letter of 9 Jan 1855 about the effects of one deceased emigrant, Ellen White. The letter does not say where she died. The manuscript differs from the printed text in two places:
   - Michael Foley's money is £4.1.0, not £4.4.0.
   - The chest of carpenter's tools is a separate "Also" item for an unnamed emigrant in Nova Scotia; it is not William Pine's.
@@ -250,7 +250,7 @@ Check the ~52 unchecked newspaper "cemetery" hits.
 **Notes**
 - **Nov 2026:** Not done. The hits are on Newspapers.com, which needs a subscriber's browser session. The search list was not saved with the project.
 - Next step: re-run the searches listed in the WWII cemetery report and record each hit's page ID and a one-line verdict.
-- **28 Nov 2026 (read-only check, 1939–46):** a separate Newspapers.com search of the Saint John papers for 1939–46 (graves, burial ground, skeleton, excavation, bones) found no relevant hits; see [the 1939–1946 negative results](https://github.com/Partridge-island/partridge-island-research/blob/main/sources/newspaper-transcripts/cemetery-hits/1939-1946_negative_results.md). The ~52 hits of this question are still unchecked and stay open.
+- **28 Nov 2026 (read-only check, 1939–46):** a separate Newspapers.com search of the Saint John papers for 1939–46 (graves, burial ground, skeleton, excavation, bones) found no relevant hits; see the 1939–1946 negative results (collection archive). The ~52 hits of this question are still unchecked and stay open.
 
 </details>
 
@@ -442,9 +442,3 @@ The question is about the street name only. A 1923 photograph titled "Larry MacL
 | What does the undated photograph of a lighthouse under construction (PANB P116-185) show? | open | [2](../02-light-station-and-fog-alarm/README.md#the-towers) |
 | What happened to the wartime buildings after the military left in 1947? | open | [5](../05-military-defences/README.md#after-the-war) |
 | Is MacLaren Boulevard in the east end of Saint John (near Churchill Boulevard and Vimy Court) named for David Laurence (Larry) MacLaren? Probably, but unconfirmed; to verify with City of Saint John street-name records. | open | [5](../05-military-defences/README.md#david-laurence-larry-maclaren) |
-
-
----
-
-<p align="center"><a href="../12-archive-and-sources/README.md">← 12. Archive &amp; Sources</a> &nbsp;·&nbsp; <a href="../README.md#contents">Contents</a> &nbsp;·&nbsp; <a href="../14-researchers-and-credits/README.md">14. Researchers &amp; Credits →</a></p>
-

@@ -1,14 +1,14 @@
 # Past Researchers
 
-<p align="center"><a href="images/p116-243.jpg"><img src="images/p116-243.jpg" width="760" alt="A group looking at a stone with a cross mounted on it, 1963"></a><br>
-<sub><b>A group looking at a stone with a cross mounted on it, 1963.</b> Provincial Archives of New Brunswick, P116-243. <a href="https://github.com/Partridge-island/partridge-island-media/blob/main/archives/panb-images/PANB_P116-243.jpg">Full resolution</a></sub></p>
+<p align="center"><img src="images/p116-243.jpg" width="760" alt="A group looking at a stone with a cross mounted on it, 1963"><br>
+<sub><b>A group looking at a stone with a cross mounted on it, 1963.</b> Provincial Archives of New Brunswick, P116-243. Full resolution available on request</sub></p>
 
 
 **This page lists the people and projects whose work this Collection builds on.** It covers research on Partridge Island itself, and on the related Irish history of Saint John: the almshouses, the emigrant hospital, and the famine migration of 1847. The aim is that a later researcher can see, in one place, who has already worked on the island and what they left behind.
 
 Works still in copyright are cited and linked, not copied. Living people's contact details are not given. The list will grow as more work is identified.
 
-**On this page:** [Early historians and record-keepers](#early-historians-and-record-keepers) · [The Research Project and twentieth-century researchers](#the-partridge-island-research-project-and-twentieth-century-researchers) · [Government and site reports](#government-and-site-reports) · [Academics](#academics) · [Archivists and indexers](#archivists-and-indexers) · [Recent researchers and community historians](#recent-researchers-and-community-historians) · [What is still to be added](#what-is-still-to-be-added)
+**On this page:** [Early historians and record-keepers](#early-historians-and-record-keepers) · [The Research Project and twentieth-century researchers](#twentieth-century-researchers-and-published-works) · [Government and site reports](#government-and-site-reports) · [Academics](#academics) · [Archivists and indexers](#archivists-and-indexers) · [Recent researchers and community historians](#recent-researchers-and-community-historians) · [What is still to be added](#what-is-still-to-be-added)
 
 ## Early historians and record-keepers
 
@@ -26,37 +26,18 @@ The island's first historians were often people who lived or worked there, or wh
 
 Behind these writers stand the people who made the original records later researchers use: among them **Thomas O'Keleher** (also Kelleher), who drew the 1847 plan of the island's quarantine works and burial ground, and **Moses H. Perley**, the government emigrant agent whose reports describe the 1847 crisis as it unfolded. Their documents are in [chapter 3](../03-quarantine-station-and-1847/README.md) and the [1847 document gallery](../03-quarantine-station-and-1847/document-gallery-1847.md).
 
-## The Partridge Island Research Project and twentieth-century researchers
+## Twentieth-century researchers and published works
 
-### Harold E. Wright and the Partridge Island Research Project
-
-*A biography page is at [Harold E. Wright](../16-biographies/harold-e-wright.md).*
-
-**Harold E. Wright** of Saint John has researched and written about the island since the mid-1970s. He has said the work began informally in 1974 and was put on a formal footing on 4 November 1977, as the **Partridge Island Research Project**. Without that work, much of what is now known about the quarantine station, the keepers and the island families would have been scattered or lost.[^wright-podcast]
-
-Among the things this Collection owes to Wright and the Project:
-
-- a working list of the light keepers and assistants, including the observation that eight of them were of Irish background;
-- the **Day Collection**, including the story of Hazel Day and the Armistice flags of 1918;
-- the publication of Nellie McGowan's diary (1984);
-- much of the quarantine-station history later used in the Provincial Archives' exhibition;
-- the first public picnic on the island in August 1984, and talks and broadcasts (PANB holds recordings of some, including Fundy Cable programmes of 1986 and 1993–96);
-- exhibition material now in PANB's P110 file, from which many images in this Collection come.
-
-Wright also wrote about the island's Irish story for a wider audience, coining the appellation "Canada's Emerald Isle" in 1982, and he worked with **Partridge Island & Harbour Heritage Inc.** (registered 1988, dissolved 2004) on memorials and public interpretation. In the 1980s the Project, the Saint John Jewish community, the Loyal Orange Lodge and the Heritage company placed memorials on the island ([chapter 4](../04-cemeteries-and-memorials/README.md#later-memorials)).
-
-His principal published works on the island and the harbour defences, cited here, not copied, include:
+Published works on the island and Saint John harbour defences by **Harold E. Wright** and the **Partridge Island Research Project** (cited in this Collection, not reproduced):
 
 | Year | Work |
 |---|---|
 | 1984 | *The Diary of Nellie McGowan, Partridge Island Quarantine Station, 1902* (editor), Partridge Island Research Project |
-| 1985 | *Fortress Saint John: An Illustrated Military History, 1640–1985*, with **Byron E. O'Leary**, Partridge Island Research Project |
+| 1985 | *Fortress Saint John: An Illustrated Military History, 1640-1985*, with **Byron E. O'Leary**, Partridge Island Research Project |
 | 1988 | *Dr. James P. Collins, a martyr to his duty* |
-| 1990 | "Robert Foulis (1796–1866): New Brunswick Inventor, Entrepreneur and Geologist," with Randall F. Miller, *Geoscience Canada* |
-| 1991 | "Partridge Island: Re-discovering the Irish Connection," in Thomas P. Power (ed.), *The Irish in Atlantic Canada, 1780–1900* (New Ireland Press) |
-| 1995 | *Partridge Island: A Gateway to North America* (also issued with a French title), Partridge Island & Harbour Heritage |
-
-A short essay by Wright on the island is on the [New Ireland NB](https://newirelandnb.ca/quarantine-stations/partridge-island) site. A list of his New Brunswick publications is in UNB's [Tide & Time bibliography](https://nbbib.lib.unb.ca/contributors/wright-harold-e). The Society credits the Project wherever its work is used and does not reuse its name.
+| 1990 | "Robert Foulis (1796-1866): New Brunswick Inventor, Entrepreneur and Geologist," with Randall F. Miller, *Geoscience Canada* |
+| 1991 | "Partridge Island: Re-discovering the Irish Connection," in Thomas P. Power (ed.), *The Irish in Atlantic Canada, 1780-1900* (New Ireland Press) |
+| 1995 | *Partridge Island: A Gateway to North America*, Partridge Island & Harbour Heritage |
 
 A slightly earlier public effort, the **Partridge Island Preservation Project**, received a City of Saint John grant in September 1979 to finish summer work on buildings, installations and site signs, with help from a Young Canada Works grant. How that project related to the Research Project has not been fully worked out.[^preservation]
 
@@ -122,7 +103,7 @@ Other archives whose holdings underpin this Collection are listed in [chapter 14
 
 The **Irish Canadian Cultural Association of New Brunswick**, through its [New Ireland NB](https://newirelandnb.ca/) site, has kept Wright's and Whalen's essays in circulation and has written on the island and its graveyards. The **Ancient Order of Hibernians** and other Irish societies made yearly pilgrimages to the Cross from 1927. The **Bronze Shoes Global Famine Way** includes the island as a site of the famine emigration.
 
-This Heritage Collection, begun as a private working edition in 2026, continues that documentary work. Its own debts and limits are set out on the [Researchers & Credits](README.md) chapter page and in [Open Questions](../13-open-questions/README.md).
+This Heritage Collection, begun in 2026, continues that documentary work. Its own debts and limits are set out on the [Researchers & Credits](README.md) chapter page and in [Open Questions](../13-open-questions/README.md).
 
 ## What is still to be added
 
@@ -143,7 +124,6 @@ Additions and corrections are welcome, and will be added here as they are confir
 [^ganong]: W. F. Ganong, as cited in the PANB [community record](https://archives.gnb.ca/en-ca/communities/saint-john/partridge-island) and in [chapter 1](../01-the-island/README.md). Life dates: [Canadian Encyclopedia](https://thecanadianencyclopedia.ca/en/article/william-francis-ganong).
 [^vaughan]: *Telegraph-Journal*, 17 January 1949 (Vaughan on the Glooscap story); see [chapter 1](../01-the-island/README.md).
 [^macarthur]: [Cemeteries & Memorials](../04-cemeteries-and-memorials/README.md); Goss, *Telegraph-Journal*, 11 December 1976, p. 15, names McArthur in connection with the Cross.
-[^wright-podcast]: Wright's account of the Project's start is from the NB Traveler interview, [Military History of Partridge Island](https://nbtraveler.com/episode/military-history-of-partridge-island) (Mark J. Brewer, 11 November 2024). Exhibition and broadcast holdings: [archives catalogue](../12-archive-and-sources/archives-catalogue.md) (PANB MC2679, P110 and related).
 [^preservation]: *Evening Times-Globe*, 25 September 1979, p. 30, "Money For Island" (Common Council grant to the Partridge Island Preservation Project).
 [^goss]: David Goss, "Partridge Island: Population Of Three — But Peopled By History," *Telegraph-Journal*, 11 December 1976, p. 15. Later columns and walks: cited from Goss's own later *Telegraph-Journal* "Exploring" pieces and from project notes in [picnics, excursions and folklore](../07-people-and-island-life/picnics-excursions-and-folklore.md). Post-1950 newspaper text is cited, not reproduced.
 [^hazel]: Fred Hazel, *Telegraph-Journal*, 28 July 1979, p. 7, and 18 August 1984, p. 13. Post-1950 newspaper text is cited, not reproduced.
@@ -158,9 +138,3 @@ Additions and corrections are welcome, and will be added here as they are confir
 [^see]: Scott W. See, "The Orange Order and Social Violence in Mid-Nineteenth Century Saint John," *Acadiensis* 13, no. 1 (1983): 68–92, [journals.lib.unb.ca](https://journals.lib.unb.ca/index.php/Acadiensis/article/view/12207).
 [^leblanc]: Lydia Rose Glenn LeBlanc, M.A. thesis, University of Prince Edward Island, 2026, [IslandScholar](https://islandscholar.ca/sites/default/files/2026-09/glennleblanclydia_thesis_2026_redacted.pdf). Cited only.
 [^johnson]: Dates and career from the Saint John Branch, New Brunswick Genealogical Society, ["Thanks, Dan!" memorial and bibliography](https://www.nbgs.ca/uploads/files/Documents/Saint%20John%20Branch%20files/Thanks-Dan.pdf); [Community Foundation of Greater Saint John](https://thecommunityfoundationsj.com/funds/the-daniel-f-johnson-memorial-scholarships-in-history-fund). Vital Statistics database: [archives2.gnb.ca](https://archives2.gnb.ca/Search/NewspaperVitalStats/). The 1985 almshouse title is also cited in later bibliographies as *The St. John County Alms and Workhouse Records, 1843–1850*.
-
-
----
-
-<p align="center"><a href="README.md">↑ Researchers &amp; Credits</a> &nbsp;·&nbsp; <a href="../13-open-questions/README.md">← 13. Open Questions</a> &nbsp;·&nbsp; <a href="../README.md#contents">Contents</a> &nbsp;·&nbsp; <a href="../15-names/README.md">15. Names →</a></p>
-

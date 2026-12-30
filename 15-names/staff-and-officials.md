@@ -2,7 +2,7 @@
 
 This index names the physicians, stewards, nurses, boatmen and caretakers of the quarantine station, the doctors and keeper of the city Emigrant Hospital, and the officials who ran immigration, the lights and the island's works. Their story is in [chapter 3](../03-quarantine-station-and-1847/README.md) and [chapter 7](../07-people-and-island-life/README.md).
 
-**63 entries.** Download or search the full table as a spreadsheet: [`staff_and_officials.csv`](https://github.com/Partridge-island/partridge-island-data/blob/main/data/names/staff_and_officials.csv) in the data repository.
+**63 entries.** Download or search the full table as a spreadsheet: `staff_and_officials.csv` (collection archive) in the data repository.
 
 > [!NOTE]
 > **Sources and how reliable they are.**
@@ -184,9 +184,3 @@ This index names the physicians, stewards, nurses, boatmen and caretakers of the
 [s18]: ../05-military-defences/README.md#chaplains-and-church-services
 [s19]: https://www.canadiana.ca/view/oocihm.39608/39
 [s20]: ../08-drownings/README.md
-
-
----
-
-<p align="center"><a href="README.md">↑ Names</a> &nbsp;·&nbsp; <a href="../14-researchers-and-credits/README.md">← 14. Researchers &amp; Credits</a> &nbsp;·&nbsp; <a href="../README.md#contents">Contents</a> &nbsp;·&nbsp; <a href="../16-biographies/README.md">16. Island Biographies →</a></p>
-

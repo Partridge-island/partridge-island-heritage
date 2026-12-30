@@ -1,7 +1,7 @@
 # Other communities and other burials
 
-<p align="center"><a href="images/p116-245.jpg"><img src="images/p116-245.jpg" width="760" alt="Visitors at the base of the Celtic Cross, 1963"></a><br>
-<sub><b>Visitors at the base of the Celtic Cross, 1963.</b> Provincial Archives of New Brunswick, P116-245. <a href="https://github.com/Partridge-island/partridge-island-media/blob/main/archives/panb-images/PANB_P116-245.jpg">Full resolution</a></sub></p>
+<p align="center"><img src="images/p116-245.jpg" width="760" alt="Visitors at the base of the Celtic Cross, 1963"><br>
+<sub><b>Visitors at the base of the Celtic Cross, 1963.</b> Provincial Archives of New Brunswick, P116-245. Full resolution available on request</sub></p>
 
 
 **Most of the dead are remembered as Irish Catholics, but the island's graves are described as Catholic, Protestant and Jewish, and the island was a place long before the quarantine station.** This page keeps what the sources say about each, and says plainly where they say nothing.
@@ -45,9 +45,3 @@ The quarantine dead include sailors from ships held at the island, and the islan
 [^nbt]: *NB Traveler* podcast, interview with Harold Wright, 11 Nov 2024: <https://nbtraveler.com/episode/military-history-of-partridge-island>.
 [^hmdb2]: Historical Marker Database, "An Island Abounding With Life," Prince William Street, Saint John: <https://www.hmdb.org/m.asp?m=145599>.
 [^west]: *West Isles Feasibility Study: Historical/Archaeological Concerns and Opportunities* (New Brunswick, microfiche): <https://archive.org/details/micro_IA40243211_0268>; its discussion of Black's excavations at the Quoddy "Partridge Island site."
-
-
----
-
-<p align="center"><a href="README.md">↑ Cemeteries &amp; Memorials</a> &nbsp;·&nbsp; <a href="../03-quarantine-station-and-1847/README.md">← 3. Quarantine Station &amp; 1847</a> &nbsp;·&nbsp; <a href="../README.md#contents">Contents</a> &nbsp;·&nbsp; <a href="../05-military-defences/README.md">5. Military Defences →</a></p>
-

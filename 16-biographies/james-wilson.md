@@ -1,7 +1,7 @@
 # James Woodburn Wilson (1832 to 1911)
 
-<p align="center"><a href="images/p225-5370.jpg"><img src="images/p225-5370.jpg" width="100%" alt="The lighthouse and keeper&#x27;s house, colour slide, 1985"></a><br>
-<sub><b>The lighthouse and keeper&#x27;s house, colour slide, 1985.</b> Provincial Archives of New Brunswick, P225-5370. <a href="https://github.com/Partridge-island/partridge-island-media/blob/main/archives/panb-images/PANB_P225-5370.jpg">Full resolution</a></sub></p>
+<p align="center"><img src="images/p225-5370.jpg" width="100%" alt="The lighthouse and keeper&#x27;s house, colour slide, 1985"><br>
+<sub><b>The lighthouse and keeper&#x27;s house, colour slide, 1985.</b> Provincial Archives of New Brunswick, P225-5370. Full resolution available on request</sub></p>
 
 
 **Gas engineer, first engineer of the world's first steam fog alarm, signal master and, for 27 years, keeper of the Partridge Island light. He raised ten children on the island and kept the keys to the old fort.**
@@ -88,17 +88,11 @@ No diary or logbook kept by Wilson is known. His station records (the annual ret
 
 [^fg]: Find a Grave memorials for James Woodburn Wilson ([240481118](https://www.findagrave.com/memorial/240481118/james_woodburn-wilson)), Janet Wilson ([240481613](https://www.findagrave.com/memorial/240481613/janet-wilson)), James Wilson Jr. ([243263010](https://www.findagrave.com/memorial/243263010/james-wilson)) and Hendrie McEwan Wilson ([272718208](https://www.findagrave.com/memorial/272718208/hendrie_mcewan-wilson)). Compiled from family research.
 [^1894]: "Partridge Island," *Telegraph-Journal* (Saint John), 9 June 1894, p. 3.
-[^rom]: Jean A. MacCallum, "A Romance of Days Gone By," *Evening Times-Globe*, 29 May 1931, p. 6: <https://www.newspapers.com/image/1112188933/>. [Transcript](https://github.com/Partridge-island/partridge-island-research/blob/main/sources/newspaper-transcripts/1931/1931-05-29_timesglobe_p6.md).
-[^tr]: Jean A. MacCallum, "Does Rocky Partridge Island Still Conceal Pirate Treasure?," *Evening Times-Globe*, 24 March 1931, p. 6: <https://www.newspapers.com/image/1111833607/>. [Transcript](https://github.com/Partridge-island/partridge-island-research/blob/main/sources/newspaper-transcripts/1931/1931-03-24_timesglobe_p6.md).
+[^rom]: Jean A. MacCallum, "A Romance of Days Gone By," *Evening Times-Globe*, 29 May 1931, p. 6: <https://www.newspapers.com/image/1112188933/>. Transcript (collection archive).
+[^tr]: Jean A. MacCallum, "Does Rocky Partridge Island Still Conceal Pirate Treasure?," *Evening Times-Globe*, 24 March 1931, p. 6: <https://www.newspapers.com/image/1111833607/>. Transcript (collection archive).
 [^1931]: Jean A. MacCallum, "The Light At The Gate," *Evening Times-Globe*, 11 July 1931, p. 6 (from the memory of Miss Mary Wilson).
 [^1968]: Jean Sweet, "In My Opinion: Partridge Island's real history isn't military," *Evening Times-Globe*, 12 March 1968, p. 5.
 [^1902]: James Wilson, letter on silent areas, *Daily Telegraph*, 3 April 1902, p. 6.
 [^kiddies]: Jean A. MacCallum, "Partridge Island Kiddies' School Is One-Time Fort," *Evening Times-Globe*, 25 November 1931, p. 5: <https://www.newspapers.com/image/1111473544/>. Cited and quoted briefly; copyright status unverified.
 [^henry]: Joseph Henry, notebook of 1866, Smithsonian Institution Archives: <https://siarchives.si.edu/collections/siris_sic_13761>.
 [^kp]: See [Keepers of the light](../02-light-station-and-fog-alarm/keepers.md#wilson) for the family tables and their sources.
-
-
----
-
-<p align="center"><a href="README.md">↑ Island Biographies</a> &nbsp;·&nbsp; <a href="../15-names/README.md">← 15. Names</a> &nbsp;·&nbsp; <a href="../README.md#contents">Contents</a></p>
-

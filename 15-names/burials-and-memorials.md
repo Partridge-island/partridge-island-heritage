@@ -2,7 +2,7 @@
 
 This index names everyone known to have died on Partridge Island, and the people the island commemorates. Nearly all are emigrants who died in the quarantine hospital in 1846–48. Their graves are unmarked. Keepers' families and others who died on the island were usually taken to the mainland for burial; where a notice says so, the entry records it. See [chapter 4](../04-cemeteries-and-memorials/README.md).
 
-**664 entries.** Download or search the full table as a spreadsheet: [`burials_and_memorials.csv`](https://github.com/Partridge-island/partridge-island-data/blob/main/data/names/burials_and_memorials.csv) in the data repository.
+**664 entries.** Download or search the full table as a spreadsheet: `burials_and_memorials.csv` (collection archive) in the data repository.
 
 > [!NOTE]
 > **Sources and how reliable they are.**
@@ -796,7 +796,7 @@ This index names everyone known to have died on Partridge Island, and the people
 
 
 [s1]: https://archives2.gnb.ca/Search/NewspaperVitalStats/Details.aspx?culture=en-CA&guid=0d6f7642-5be2-4c2b-810b-8e6ae6ddcbb8
-[s2]: https://github.com/Partridge-island/partridge-island-media/blob/main/archives/panb-irish-portal/16_Item-03-1-NB-Courier-Quarantine-Report-Deaths-1847.07.10-0671-1-8.jpg
+[s2]: (collection archive, available on request)
 [s3]: https://archives2.gnb.ca/Search/NewspaperVitalStats/Details.aspx?culture=en-CA&guid=471f9a01-7fc9-4c3d-bc7f-7bcec80966db
 [s4]: https://archives2.gnb.ca/Search/NewspaperVitalStats/Details.aspx?culture=en-CA&guid=4e84585d-b71d-41fa-ab62-478440d50f2f
 [s5]: https://archives2.gnb.ca/Search/NewspaperVitalStats/Details.aspx?culture=en-CA&guid=a0a21a66-fb57-4f00-86e0-a018ec0370a2
@@ -807,7 +807,7 @@ This index names everyone known to have died on Partridge Island, and the people
 [s10]: https://archives2.gnb.ca/Search/NewspaperVitalStats/Details.aspx?culture=en-CA&guid=253581b5-01ac-4e39-bced-2eb6701430ca
 [s11]: https://archives2.gnb.ca/Search/NewspaperVitalStats/Details.aspx?culture=en-CA&guid=28923b18-3ec4-4832-a026-3ed1b2234002
 [s12]: ../03-quarantine-station-and-1847/rs555-records.md#the-1846-return-of-deaths
-[s13]: https://github.com/Partridge-island/partridge-island-media/blob/main/archives/panb-rs555/B1c2c_Return_of_Deaths_PI_Hospital_1846/RS555_F16226_0170.jpg
+[s13]: (collection archive, available on request)
 [s14]: https://archives2.gnb.ca/Search/NewspaperVitalStats/Details.aspx?culture=en-CA&guid=e7c047f1-8baa-4b1e-9637-63b182aced13
 [s15]: https://archives2.gnb.ca/Search/NewspaperVitalStats/Details.aspx?culture=en-CA&guid=68efcccd-6192-441c-a41b-ea0b99129fac
 [s16]: https://archives2.gnb.ca/Search/NewspaperVitalStats/Details.aspx?culture=en-CA&guid=0343101e-9978-4093-bfbb-809222192065
@@ -839,9 +839,3 @@ This index names everyone known to have died on Partridge Island, and the people
 [s42]: ../04-cemeteries-and-memorials/README.md
 [s43]: ../04-cemeteries-and-memorials/README.md#how-many-are-buried
 [s44]: https://archives2.gnb.ca/Search/NewspaperVitalStats/Details.aspx?culture=en-CA&guid=2ff03079-0bfa-4d9e-a28a-8d3021d5d5c4
-
-
----
-
-<p align="center"><a href="README.md">↑ Names</a> &nbsp;·&nbsp; <a href="../14-researchers-and-credits/README.md">← 14. Researchers &amp; Credits</a> &nbsp;·&nbsp; <a href="../README.md#contents">Contents</a> &nbsp;·&nbsp; <a href="../16-biographies/README.md">16. Island Biographies →</a></p>
-

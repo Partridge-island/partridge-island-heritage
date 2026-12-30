@@ -1,7 +1,7 @@
 # 8. Drownings
 
-<p align="center"><a href="images/p116-219.jpg"><img src="images/p116-219.jpg" width="100%" alt="A ship off Partridge Island"></a><br>
-<sub><b>A ship off Partridge Island.</b> Provincial Archives of New Brunswick, P116-219. <a href="https://github.com/Partridge-island/partridge-island-media/blob/main/archives/panb-images/PANB_P116-219.jpg">Full resolution</a></sub></p>
+<p align="center"><img src="images/p116-219.jpg" width="100%" alt="A ship off Partridge Island"><br>
+<sub><b>A ship off Partridge Island.</b> Provincial Archives of New Brunswick, P116-219. Full resolution available on request</sub></p>
 
 
 **The waters around Partridge Island are cold, tidal and often fogbound, and many people have drowned there.** This page records the people known to have died in the water at or near the island, from 1799 to 1960, with how certain each case is and where the record comes from.
@@ -115,9 +115,3 @@ If you know of a case that is missing, add it to `drownings_wrecks.csv` in the d
 [^report]: Project research report "Drownings before 1960" (working files: `history/drownings-wrecks-and-folklore.md`, parts B and C), from which the tables on this page are generated.
 [^tg1960]: *Evening Times-Globe*, 8 July 1960, p. 11 (cited only).
 [^tj1958]: *Evening Times-Globe*, 22 July 1958, p. 11; *Telegraph-Journal*, 22 July 1958, p. 16 (cited only).
-
-
----
-
-<p align="center"><a href="../07-people-and-island-life/README.md">← 7. People &amp; Island Life</a> &nbsp;·&nbsp; <a href="../README.md#contents">Contents</a> &nbsp;·&nbsp; <a href="../09-wrecks-and-rescues/README.md">9. Wrecks &amp; Rescues →</a></p>
-

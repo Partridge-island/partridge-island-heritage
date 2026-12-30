@@ -96,7 +96,7 @@ Sources for the table and the field list: FCSI detail extract saved at , taken f
 Already noted in `web_social_findings.md`. Repeated here because it must be read against the current FCSI record.
 
 - CBC, Connell Smith, 21 Mar 2016: about **35,000 m³** of contaminated soil (about 3,000 dump-truck loads); pollutants **petroleum hydrocarbons, PAHs and metals**; “the vast majority” in **coal ash** from the lighthouse and the steam foghorn; **lead and metals from paint** on the lighthouse; coal ash can contain mercury, cadmium and arsenic (US EPA, as cited by CBC). “Documents from a 2004 study show numerous contaminated sites on Partridge Island.” Barry MacDonald (Nova Scotia Lighthouse Preservation Society) said island cleanups are generally about ten times more expensive than mainland ones, and that soil might have to go out by helicopter or barge. Harold Wright’s position, reported the same week, was to leave the soil undisturbed. https://www.cbc.ca/news/canada/new-brunswick/patridge-island-soil-contamination-history-heritage-lighthouse-1.3497808
-- Your Saint John, same week: Wright said a cleanup “could literally cost millions.” https://yoursaintjohn.ca/cleaning-contaminated-soil-on-partridge-island-could-literally-cost-millions/
+- *Your Saint John*, same week: local coverage noted that full remediation would likely cost millions (https://yoursaintjohn.ca/cleaning-contaminated-soil-on-partridge-island-could-literally-cost-millions/).
 
 **The 2004 federal study was not found online** (no PDF, no title page, no consultant name, no contract number). It is the single most important environmental document to request by ATIP from DFO and DND, and possibly from PSPC, which often holds assessment contracts.
 
@@ -497,7 +497,3 @@ Use the official identifiers. File with **both** DFO and DND where custodians ov
 These were re-checked, not rediscovered: CBC 2016 contamination article; Baird breakwater study; FHBRO 05-191 character statement and DFHD pages (NHS id 191, FHBRO id 11731, CRHP 12721); lighthousefriends ID 1377; PANB RS555; LAC 1924 plans; MRS 388; Heritage Resources numbered map; DFO ownership and access rules; 1974 / 1988 / 2006 designations as then known.
 
 **New in this file:** the full FCSI record 03922001 and expenditure history; DFRP attributes and PID 00363705; the DND/DFO custodian split; UXO site NB900-079; the 1995 surplus debate; the Gazette “not designated” result; LAC RG84 HS6-194; RG29 quarantine file blocks and Héritage reels; CCG light-list numbers and the vessel-log caution; Cunningham 1848 and Dunn 1899 architectural attributions; the 19 July 1988 provincial date; and the confirmed absence of freely downloadable floor plans.
-
----
-
-<p align="center"><a href="README.md">↑ Buildings &amp; Foundations</a> &nbsp;·&nbsp; <a href="../05-military-defences/README.md">← 5. Military Defences</a> &nbsp;·&nbsp; <a href="../README.md#contents">Contents</a> &nbsp;·&nbsp; <a href="../07-people-and-island-life/README.md">7. People &amp; Island Life →</a></p>

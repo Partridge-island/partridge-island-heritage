@@ -1,7 +1,7 @@
 # 16. Island Biographies
 
-<p align="center"><a href="images/p194-2213.jpg"><img src="images/p194-2213.jpg" width="100%" alt="Students at the Partridge Island School"></a><br>
-<sub><b>Students at the Partridge Island School.</b> Provincial Archives of New Brunswick, P194-2213. <a href="https://github.com/Partridge-island/partridge-island-media/blob/main/archives/panb-images/PANB_P194-2213.jpg">Full resolution</a></sub></p>
+<p align="center"><img src="images/p194-2213.jpg" width="100%" alt="Students at the Partridge Island School"><br>
+<sub><b>Students at the Partridge Island School.</b> Provincial Archives of New Brunswick, P194-2213. Full resolution available on request</sub></p>
 
 
 **Some people on Partridge Island have a story too big for a table row or a paragraph in a chapter. This section gives each of them a page of their own: who they were, what they did on the island, what they wrote, and where to read it for yourself.** Groups (keepers, soldiers, nurses, families) stay in [chapter 7](../07-people-and-island-life/README.md); the names of everyone are in the [Names indexes](../15-names/README.md).
@@ -10,28 +10,40 @@
 
 ## The biographies
 
-<table>
-<tr>
-<td width="150" valign="top" align="center"><a href="jean-maccallum.md"><img src="images/p194-2213-thumb.jpg" width="130" alt="Jean A. MacCallum (Jean Sweet)"></a></td>
-<td valign="top"><a href="jean-maccallum.md"><b>Jean A. MacCallum (Jean Sweet)</b></a><br><sub>Island teacher, about 1930 to 1933; later writer and journalist (died 1978)</sub><br>Taught the island school in the old blockhouse, dug into its cellar, and wrote the island&#x27;s first newspaper histories: the light, the nurse, the fort under the school.</td>
-</tr>
-<tr>
-<td width="150" valign="top" align="center"><a href="james-wilson.md"><img src="images/p225-5370-thumb.jpg" width="130" alt="James Woodburn Wilson"></a></td>
-<td valign="top"><a href="james-wilson.md"><b>James Woodburn Wilson</b></a><br><sub>1832 to 1911; keeper of the light 1873 to 1900</sub><br>Gas engineer, first engineer of the steam fog alarm, signal master and keeper: ten children on the island, a wooden railway to the lighthouse, and the keys to the old fort.</td>
-</tr>
-<tr>
-<td width="150" valign="top" align="center"><a href="nellie-mcgowan.md"><img src="images/p203-1-thumb.jpg" width="130" alt="Nellie McGowan"></a></td>
-<td valign="top"><a href="nellie-mcgowan.md"><b>Nellie McGowan</b></a><br><sub>Steward&#x27;s daughter; kept a diary on the island in 1902</sub><br>A year of quarantine-station life, written day by day by a young woman who lived there: ships, smallpox, a secret courtship, and her father&#x27;s last illness.</td>
-</tr>
-<tr>
-<td width="150" valign="top" align="center"><a href="david-laurence-maclaren.md"><img src="images/p116-52-thumb.jpg" width="130" alt="David Laurence (Larry) MacLaren"></a></td>
-<td valign="top"><a href="david-laurence-maclaren.md"><b>David Laurence (Larry) MacLaren</b></a><br><sub>1893 to 1960; officer of the 6th Siege Battery, mayor, minister, Lieutenant-Governor</sub><br>From the siege battery formed on the island in 1916 to Government House: Vimy, the Byng Boys&#x27; Club, and the dugout in his Coburg Street basement.</td>
-</tr>
-<tr>
-<td width="150" valign="top" align="center"><a href="harold-e-wright.md"><img src="images/cross-modern-thumb.jpg" width="130" alt="Harold E. Wright"></a></td>
-<td valign="top"><a href="harold-e-wright.md"><b>Harold E. Wright</b></a><br><sub>Historian; founder of the Partridge Island Research Project (1977)</sub><br>Forty years of walking, recording and publishing the island: the first public picnic, the boat tours, the books, and the Nellie McGowan diary.</td>
-</tr>
-</table>
+<div class="bio-grid">
+  <a class="bio-card" href="jean-maccallum/">
+    <img src="images/p194-2213-thumb.jpg" alt="Jean A. MacCallum" class="off-glb">
+    <div>
+      <strong>Jean A. MacCallum (Jean Sweet)</strong><br>
+      <span class="bio-sub">Island teacher, about 1930 to 1933; later writer and journalist</span><br>
+      <span class="bio-desc">Taught in the old battery schoolhouse and wrote a ten-article newspaper series on the island in 1931.</span>
+    </div>
+  </a>
+  <a class="bio-card" href="james-wilson/">
+    <img src="images/p225-5370-thumb.jpg" alt="James Woodburn Wilson" class="off-glb">
+    <div>
+      <strong>James Woodburn Wilson</strong><br>
+      <span class="bio-sub">1832 to 1911; keeper of the light 1873 to 1900</span><br>
+      <span class="bio-desc">Engineer of the 1860 steam fog alarm and lightkeeper for twenty-seven years, raising his family on the island.</span>
+    </div>
+  </a>
+  <a class="bio-card" href="nellie-mcgowan/">
+    <img src="images/p203-1-thumb.jpg" alt="Nellie McGowan" class="off-glb">
+    <div>
+      <strong>Nellie McGowan</strong><br>
+      <span class="bio-sub">Steward's daughter; kept a diary on the island in 1902</span><br>
+      <span class="bio-desc">Recorded immigrant ships, quarantine work, weather and family life at the station in 1902.</span>
+    </div>
+  </a>
+  <a class="bio-card" href="david-laurence-maclaren/">
+    <img src="images/p116-52-thumb.jpg" alt="David Laurence MacLaren" class="off-glb">
+    <div>
+      <strong>David Laurence (Larry) MacLaren</strong><br>
+      <span class="bio-sub">1893 to 1960; officer of the 6th Siege Battery; later Lieutenant-Governor</span><br>
+      <span class="bio-desc">Trained on Partridge Island in 1916, wounded at Vimy, founded Saint John's Byng Boys' Club, and served as Lieutenant-Governor of New Brunswick.</span>
+    </div>
+  </a>
+</div>
 
 
 ## Diaries and journals
@@ -61,9 +73,3 @@ These people have enough material for a page of their own and are in line.
 - **Short quotations only.** Newspaper articles, books and diaries that may be in copyright are quoted briefly and linked, not reproduced.
 - **Living people.** A page about someone living uses only published work and public statements. Living relatives of the dead are not named.
 - **Each page ends with "Still to find,"** the records that would settle what the sources leave open.
-
-
----
-
-<p align="center"><a href="../15-names/README.md">← 15. Names</a> &nbsp;·&nbsp; <a href="../README.md#contents">Contents</a></p>
-

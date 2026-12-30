@@ -1,7 +1,7 @@
 # The Celtic Cross dedication, 10 October 1927
 
-<p align="center"><a href="images/p116-260.jpg"><img src="images/p116-260.jpg" width="760" alt="Crowd at the base of the Celtic Cross at its dedication, 1927"></a><br>
-<sub><b>Crowd at the base of the Celtic Cross at its dedication, 1927.</b> Provincial Archives of New Brunswick, P116-260. <a href="https://github.com/Partridge-island/partridge-island-media/blob/main/archives/panb-images/PANB_P116-260.jpg">Full resolution</a></sub></p>
+<p align="center"><img src="images/p116-260.jpg" width="760" alt="Crowd at the base of the Celtic Cross at its dedication, 1927"><br>
+<sub><b>Crowd at the base of the Celtic Cross at its dedication, 1927.</b> Provincial Archives of New Brunswick, P116-260. Full resolution available on request</sub></p>
 
 
 **On the afternoon of Monday 10 October 1927 the Celtic Cross was unveiled on Partridge Island.** More than 500 people crossed the harbour for the ceremony, and more than 100 who came to the wharf could not be taken. This page gathers what the Saint John newspapers of the week reported. The history of the Cross before and after that afternoon is on [its own page](celtic-cross.md).
@@ -30,8 +30,8 @@ The Government steamer **CGS *Laurentian*** left Pettingill wharf at 2 p.m. J. C
 
 <table>
 <tr>
-<td align="center" valign="top" width="50%"><a href="images/p116-259.jpg"><img src="images/p116-259.jpg" width="380" alt="A large gathering around the Celtic Cross, seen from behind"></a><br><sub>A large gathering around the Celtic Cross, seen from behind<br><i>Provincial Archives of New Brunswick, P116-259</i></sub></td>
-<td align="center" valign="top" width="50%"><a href="images/p116-254.jpg"><img src="images/p116-254.jpg" width="380" alt="&quot;This Celtic column erected on Partridge Island...&quot; printed view of the Cross"></a><br><sub>&quot;This Celtic column erected on Partridge Island...&quot; printed view of the Cross<br><i>Provincial Archives of New Brunswick, P116-254</i></sub></td>
+<td align="center" valign="top" width="50%"><img src="images/p116-259.jpg" width="380" alt="A large gathering around the Celtic Cross, seen from behind"><br><sub>A large gathering around the Celtic Cross, seen from behind<br><i>Provincial Archives of New Brunswick, P116-259</i></sub></td>
+<td align="center" valign="top" width="50%"><img src="images/p116-254.jpg" width="380" alt="&quot;This Celtic column erected on Partridge Island...&quot; printed view of the Cross"><br><sub>&quot;This Celtic column erected on Partridge Island...&quot; printed view of the Cross<br><i>Provincial Archives of New Brunswick, P116-254</i></sub></td>
 </tr>
 </table>
 
@@ -79,10 +79,4 @@ PANB holds a series of 1927 photographs of the Cross and the crowd: P116-254 to 
 [^tg11]: *Times-Globe*, 11 Oct 1927, p. 12, "Impressive Ceremony at Dedication": <https://www.newspapers.com/image/1111913292/>; photograph, p. 9, "Scene at Partridge Island Memorial Dedication": <https://www.newspapers.com/image/1111912967/>.
 [^tj11]: *Telegraph-Journal*, 11 Oct 1927, p. 14, "Solemn Scenes Mark Dedication," with a photograph of Lt.-Gov. Todd: <https://www.newspapers.com/image/1110006888/>.
 [^tg13]: *Times-Globe*, 13 Oct 1927, p. 20, "Helped to Nurse the Sick on Island": <https://www.newspapers.com/image/1111917840/>.
-[^panb]: PANB Irish Portal exhibition item 68 (caption text; research repo `sources/panb-irish-portal/transcripts-and-captions.md`); PANB P116-254 to P116-260. Reading notes: research repo `sources/newspaper-transcripts/cemetery-hits/1927-10_Celtic_Cross_dedication.md`. The *Times-Globe* of 18 Oct 1927 (p. 15) mentions a newsreel of the unveiling at the Imperial theatre; it adds nothing to the account.
-
-
----
-
-<p align="center"><a href="README.md">↑ Cemeteries &amp; Memorials</a> &nbsp;·&nbsp; <a href="../03-quarantine-station-and-1847/README.md">← 3. Quarantine Station &amp; 1847</a> &nbsp;·&nbsp; <a href="../README.md#contents">Contents</a> &nbsp;·&nbsp; <a href="../05-military-defences/README.md">5. Military Defences →</a></p>
-
+[^panb]: PANB Irish Portal exhibition item 68 (caption text); PANB P116-254 to P116-260. Reading notes (collection research notes). The *Times-Globe* of 18 Oct 1927 (p. 15) mentions a newsreel of the unveiling at the Imperial theatre; it adds nothing to the account.

@@ -5,7 +5,7 @@
 
 The register runs from 30 April 1848 to 1 January 1849 (frames 0174–0207) and lists **470 people**. All 470 rows have now been transcribed. Each row joins the two pages of a spread: who the person was, why they were there, when they left and which ship had brought them. The register's own totals were used to check the transcription. For example, it counts 120 people from the *Aeolus*, 31 from the *Lady Sale* and 9 from the *Yeoman*, and the transcription has the same numbers.[^eh48]
 
-📄 **Full table:** [`emigrant_hospital_1848.csv`](https://github.com/Partridge-island/partridge-island-data/blob/main/data/hospital/emigrant_hospital_1848.csv) in the data repository (searchable in the browser), with a [data dictionary](https://github.com/Partridge-island/partridge-island-data/blob/main/data/hospital/emigrant_hospital_1848.schema.md).
+📄 **Full table:** `emigrant_hospital_1848.csv` (collection archive) in the data repository (searchable in the browser), with a data dictionary (collection archive).
 
 ## In brief
 
@@ -572,9 +572,3 @@ The register scans are on the [RS555 records page](rs555-records.md#emigrants-ho
 ## Sources
 
 [^eh48]: PANB RS555 B1c3, microfilm F16226 frames 0174–0207: "A list of Emigrants who received Support and Assistance in the Emigrant Hospital &c &c between April 30th/48 and Jany 1st 1849." Transcribed for this project in November 2026, two pages to a row. The register's totals (470 people; 120 *Aeolus*, 31 *Lady Sale*, 9 *Yeoman*; days per folio) were used as checks. See the data dictionary for the folios where the clerk's day totals differ.
-
-
----
-
-<p align="center"><a href="README.md">↑ Quarantine Station &amp; 1847</a> &nbsp;·&nbsp; <a href="../02-light-station-and-fog-alarm/README.md">← 2. Light Station &amp; Fog Alarm</a> &nbsp;·&nbsp; <a href="../README.md#contents">Contents</a> &nbsp;·&nbsp; <a href="../04-cemeteries-and-memorials/README.md">4. Cemeteries &amp; Memorials →</a></p>
-

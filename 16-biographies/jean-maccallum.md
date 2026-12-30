@@ -1,7 +1,7 @@
 # Jean A. MacCallum (Jean Sweet)
 
-<p align="center"><a href="images/p194-2213.jpg"><img src="images/p194-2213.jpg" width="100%" alt="Students at the Partridge Island School"></a><br>
-<sub><b>Students at the Partridge Island School.</b> Provincial Archives of New Brunswick, P194-2213. <a href="https://github.com/Partridge-island/partridge-island-media/blob/main/archives/panb-images/PANB_P194-2213.jpg">Full resolution</a></sub></p>
+<p align="center"><img src="images/p194-2213.jpg" width="100%" alt="Students at the Partridge Island School"><br>
+<sub><b>Students at the Partridge Island School.</b> Provincial Archives of New Brunswick, P194-2213. Full resolution available on request</sub></p>
 
 
 **The island's schoolteacher in the early 1930s, and the first person to write its history for the newspapers. As Jean MacCallum she taught in the old blockhouse school beside the lighthouse and wrote a series of island articles in 1931. As Jean Sweet she became a Saint John staff writer, and in 1968 argued that the island's real history "isn't military."**
@@ -85,16 +85,16 @@ Her island articles in date order, with the page images on Newspapers.com (a sub
 
 | Date | Page | Headline | About | Status | Image |
 |---|---|---|---|---|---|
-| 24 Mar 1931 | p. 6 | "Does Rocky Partridge Island Still Conceal Pirate Treasure?" | The pirate-treasure legend, as Mary Wilson told it: an assistant keeper's dream of treasure under the island's largest rock, and the arrow cut in it ([folklore](../07-people-and-island-life/picnics-excursions-and-folklore.md)) | Transcribed ([transcript](https://github.com/Partridge-island/partridge-island-research/blob/main/sources/newspaper-transcripts/1931/1931-03-24_timesglobe_p6.md)) | [page image](https://www.newspapers.com/image/1111833607/) |
-| 6 Apr 1931 | p. 6 | "First Permanent Nurse At Partridge Island Recalls Some Experiences of Years" | Miss Annie Delaney, the station's first permanent nurse[^delaney] | Transcribed ([transcript](https://github.com/Partridge-island/partridge-island-research/blob/main/sources/newspaper-transcripts/1931/1931-04-06_timesglobe_p6.md)). Image link not recorded | — |
-| 18 Apr 1931 | p. 6 | "Quak-M'Kagan'Ik" | How the island got its name: the Glooscap and Beaver legend, the name "a piece cut out," Champlain's Île aux Perdrix, and the loss of the island's trees ([names and legends](../01-the-island/README.md#its-names)) | Transcribed ([transcript](https://github.com/Partridge-island/partridge-island-research/blob/main/sources/newspaper-transcripts/1931/1931-04-18_timesglobe_p6.md)) | [page image](https://www.newspapers.com/image/1111874239/) |
-| 29 Apr 1931 | p. 6 | "The Yellow Flag," with the sidebar "Where Dr. Patrick Collins Died, a Martyr to Duty" | The yellow flag of 1847 and 1854: the Hardings, Dr Collins, the "dead house" and the trench for forty; the sidebar on the keeper's house ([1847](../03-quarantine-station-and-1847/README.md#1931-account-by-jean-maccallum)) | Transcribed ([transcript](https://github.com/Partridge-island/partridge-island-research/blob/main/sources/newspaper-transcripts/1931/1931-04-29_timesglobe_p6.md)) | [page image](https://www.newspapers.com/image/1111892571/) |
-| 29 May 1931 | p. 6 | "A Romance of Days Gone By" | The courtship of Dr George Harding in Edinburgh, and the Smith family quarantined in 1836, whose daughter married James Wilson ([Harding and Smith](../03-quarantine-station-and-1847/README.md#1931-account-by-jean-maccallum)) | Transcribed ([transcript](https://github.com/Partridge-island/partridge-island-research/blob/main/sources/newspaper-transcripts/1931/1931-05-29_timesglobe_p6.md)) | [page image](https://www.newspapers.com/image/1112188933/) |
-| 16 Jun 1931 | p. 6 | "Our Friend, The Fog-horn" | The fog alarm from the 1801 minute-gun to the 1931 diesels, and a short life of Robert Foulis ([fog alarm](../02-light-station-and-fog-alarm/README.md#fog-alarm-before-and-after-1859-jean-maccallum-1931)) | Transcribed ([transcript](https://github.com/Partridge-island/partridge-island-research/blob/main/sources/newspaper-transcripts/1931/1931-06-16_timesglobe_p6.md)) | [page image](https://www.newspapers.com/image/1112205427/) |
-| 11 Jul 1931 | p. 6 | "The Light At The Gate" | The light and its keepers from 1791; the Wilson years, from Mary Wilson's memory[^light] | Transcribed ([transcript](https://github.com/Partridge-island/partridge-island-research/blob/main/sources/newspaper-transcripts/1931/1931-07-11_timesglobe_p6.md)) | [page image](https://www.newspapers.com/image/1112225981/) |
-| 21 Jul 1931 | p. 6 | "When Ghosts Walked" | The island's ghosts: the Black Dog, the moaning buoy, the White Lady, the hanged soldier and the red-coat in the raspberry lane, and her own "ghost" ([folklore](../07-people-and-island-life/picnics-excursions-and-folklore.md)) | Transcribed ([transcript](https://github.com/Partridge-island/partridge-island-research/blob/main/sources/newspaper-transcripts/1931/1931-07-21_timesglobe_p6.md)) | [page image](https://www.newspapers.com/image/1111432006/) |
+| 24 Mar 1931 | p. 6 | "Does Rocky Partridge Island Still Conceal Pirate Treasure?" | The pirate-treasure legend, as Mary Wilson told it: an assistant keeper's dream of treasure under the island's largest rock, and the arrow cut in it ([folklore](../07-people-and-island-life/picnics-excursions-and-folklore.md)) | Transcribed (transcript (collection archive)) | [page image](https://www.newspapers.com/image/1111833607/) |
+| 6 Apr 1931 | p. 6 | "First Permanent Nurse At Partridge Island Recalls Some Experiences of Years" | Miss Annie Delaney, the station's first permanent nurse[^delaney] | Transcribed (transcript (collection archive)). Image link not recorded | — |
+| 18 Apr 1931 | p. 6 | "Quak-M'Kagan'Ik" | How the island got its name: the Glooscap and Beaver legend, the name "a piece cut out," Champlain's Île aux Perdrix, and the loss of the island's trees ([names and legends](../01-the-island/README.md#its-names)) | Transcribed (transcript (collection archive)) | [page image](https://www.newspapers.com/image/1111874239/) |
+| 29 Apr 1931 | p. 6 | "The Yellow Flag," with the sidebar "Where Dr. Patrick Collins Died, a Martyr to Duty" | The yellow flag of 1847 and 1854: the Hardings, Dr Collins, the "dead house" and the trench for forty; the sidebar on the keeper's house ([1847](../03-quarantine-station-and-1847/README.md#1931-account-by-jean-maccallum)) | Transcribed (transcript (collection archive)) | [page image](https://www.newspapers.com/image/1111892571/) |
+| 29 May 1931 | p. 6 | "A Romance of Days Gone By" | The courtship of Dr George Harding in Edinburgh, and the Smith family quarantined in 1836, whose daughter married James Wilson ([Harding and Smith](../03-quarantine-station-and-1847/README.md#1931-account-by-jean-maccallum)) | Transcribed (transcript (collection archive)) | [page image](https://www.newspapers.com/image/1112188933/) |
+| 16 Jun 1931 | p. 6 | "Our Friend, The Fog-horn" | The fog alarm from the 1801 minute-gun to the 1931 diesels, and a short life of Robert Foulis ([fog alarm](../02-light-station-and-fog-alarm/README.md#fog-alarm-before-and-after-1859-jean-maccallum-1931)) | Transcribed (transcript (collection archive)) | [page image](https://www.newspapers.com/image/1112205427/) |
+| 11 Jul 1931 | p. 6 | "The Light At The Gate" | The light and its keepers from 1791; the Wilson years, from Mary Wilson's memory[^light] | Transcribed (transcript (collection archive)) | [page image](https://www.newspapers.com/image/1112225981/) |
+| 21 Jul 1931 | p. 6 | "When Ghosts Walked" | The island's ghosts: the Black Dog, the moaning buoy, the White Lady, the hanged soldier and the red-coat in the raspberry lane, and her own "ghost" ([folklore](../07-people-and-island-life/picnics-excursions-and-folklore.md)) | Transcribed (transcript (collection archive)) | [page image](https://www.newspapers.com/image/1111432006/) |
 | 20 Oct 1931 | p. 9 | "Craft That Have Passed, Small But Staunch..." | The quarantine boats, with a photograph of the *Salacia III* | Headline read; text not yet transcribed | [page image](https://www.newspapers.com/image/1111457440/) |
-| 25 Nov 1931 | p. 5 | "Partridge Island Kiddies' School Is One-Time Fort" | The old fortifications and the school built over the blockhouse (summary below)[^kiddies] | Transcribed ([transcript](https://github.com/Partridge-island/partridge-island-research/blob/main/sources/newspaper-transcripts/1931/1931-11-25_timesglobe_p5.md)) | [page image](https://www.newspapers.com/image/1111473544/) |
+| 25 Nov 1931 | p. 5 | "Partridge Island Kiddies' School Is One-Time Fort" | The old fortifications and the school built over the blockhouse (summary below)[^kiddies] | Transcribed (transcript (collection archive)) | [page image](https://www.newspapers.com/image/1111473544/) |
 
 ### As Jean Sweet, staff writer (1956 to 1968)
 
@@ -205,7 +205,7 @@ The photograph at the top of this page, from the Provincial Archives (P194-2213)
 [^obit]: "Former Writer Dies At 74," *Evening Times-Globe*, 6 March 1978, p. 2 ([page image](https://www.newspapers.com/image/1114702930/)). The obituary lists survivors; living relatives are deliberately left out of this page.
 [^funeral]: Funeral notice and tributes, *Evening Times-Globe*, 9 March 1978, p. 2 ([page image](https://www.newspapers.com/image/1114580423/)).
 
-[^profile]: "Further Honors," *Evening Times-Globe*, 23 May 1938, p. 16 (continued from p. 11), and the same text in the *Telegraph-Journal*, 24 May 1938, p. 7 (continued from p. 6). Profile of Jean (MacCallum) Sweet. Transcripts in the research repository, `sources/newspaper-transcripts/1938/`.
+[^profile]: "Further Honors," *Evening Times-Globe*, 23 May 1938, p. 16 (continued from p. 11), and the same text in the *Telegraph-Journal*, 24 May 1938, p. 7 (continued from p. 6). Profile of Jean (MacCallum) Sweet. Transcripts in the research repository, collection research notes.
 [^1968]: Jean Sweet, "In My Opinion: Partridge Island's real history isn't military," *Evening Times-Globe*, 12 March 1968, p. 5: <https://www.newspapers.com/image/1113651403/>. Transcribed at moderate zoom, 28 November 2026; a few words are uncertain. Cited and quoted briefly only.
 [^marker]: Harbour Passage marker "An Island Abounding With Life," Saint John, detail "Partridge Island School, May 31, 1923": [Historical Marker Database 145599](https://www.hmdb.org/m.asp?m=145599).
 
@@ -218,10 +218,3 @@ The photograph at the top of this page, from the Provincial Archives (P194-2213)
 [^1960]: Jean Sweet, "New Eye For Historic Harbor Landmark," *Evening Times-Globe*, 8 July 1960, p. 11.
 [^1962]: Jean Sweet, "What's Next For Partridge Island?," *Evening Times-Globe*, 9 June 1962, p. 13.
 [^panb]: Provincial Archives of New Brunswick, P194-2213, "Group Photo of Students at the Partridge Island School": [record](https://archives.gnb.ca/en-ca/collections/details?level=5&key=753651).
-
-
-
----
-
-<p align="center"><a href="README.md">↑ Island Biographies</a> &nbsp;·&nbsp; <a href="../15-names/README.md">← 15. Names</a> &nbsp;·&nbsp; <a href="../README.md#contents">Contents</a></p>
-

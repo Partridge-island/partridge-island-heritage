@@ -48,7 +48,3 @@ C. J. McDonald, *The History of the Saint John Fire Command, 1939–45* (Parks C
 The people who would have used Building 23 were the armament artificers (and perhaps instrument mechanics) of the Partridge Island examination / close-defence battery, under the 3rd (NB) Coast Brigade and the Saint John Fire Command. Naming them needs the Fort Record Book and the battery’s own routine orders, which are not in the war-diary pages already OCRed.
 
 ---
-
----
-
-<p align="center"><a href="README.md">↑ Military Defences</a> &nbsp;·&nbsp; <a href="../04-cemeteries-and-memorials/README.md">← 4. Cemeteries &amp; Memorials</a> &nbsp;·&nbsp; <a href="../README.md#contents">Contents</a> &nbsp;·&nbsp; <a href="../06-buildings-and-foundations/README.md">6. Buildings &amp; Foundations →</a></p>

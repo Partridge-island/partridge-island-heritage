@@ -1,7 +1,7 @@
 # 5. Military Defences
 
-<p align="center"><a href="images/p264-41.jpg"><img src="images/p264-41.jpg" width="100%" alt="No. 9 Overseas Siege Battery, C.E.F., Partridge Island, about 1917"></a><br>
-<sub><b>No. 9 Overseas Siege Battery, C.E.F., Partridge Island, about 1917.</b> Provincial Archives of New Brunswick, P264-41. <a href="https://github.com/Partridge-island/partridge-island-media/blob/main/archives/panb-images/PANB_P264-41.jpg">Full resolution</a></sub></p>
+<p align="center"><img src="images/p264-41.jpg" width="100%" alt="No. 9 Overseas Siege Battery, C.E.F., Partridge Island, about 1917"><br>
+<sub><b>No. 9 Overseas Siege Battery, C.E.F., Partridge Island, about 1917.</b> Provincial Archives of New Brunswick, P264-41. Full resolution available on request</sub></p>
 
 
 **From 1800 until 1947, Partridge Island was Saint John's main harbour fortification.** Guns on the island covered the only deep-water way into the harbour, through the Napoleonic Wars, both World Wars and the years between. The Second World War battery, built in 1940, left the concrete gun pits, magazines and foundations still visible today.
@@ -26,9 +26,9 @@
 
 <table>
 <tr>
-<td align="center" valign="top" width="33%"><a href="images/p264-232.jpg"><img src="images/p264-232.jpg" width="250" alt="&quot;No. 9 Overseas Siege Battery, Partridge Island, St John, NB,&quot; panorama, 1910s"></a><br><sub>&quot;No. 9 Overseas Siege Battery, Partridge Island, St John, NB,&quot; panorama, 1910s<br><i>Provincial Archives of New Brunswick, P264-232</i></sub></td>
-<td align="center" valign="top" width="33%"><a href="images/p116-190.jpg"><img src="images/p116-190.jpg" width="250" alt="Men posed on and around artillery on Partridge Island"></a><br><sub>Men posed on and around artillery on Partridge Island<br><i>Provincial Archives of New Brunswick, P116-190</i></sub></td>
-<td align="center" valign="top" width="33%"><a href="images/p116-188.jpg"><img src="images/p116-188.jpg" width="250" alt="Soldiers in front of a cannon on Partridge Island"></a><br><sub>Soldiers in front of a cannon on Partridge Island<br><i>Provincial Archives of New Brunswick, P116-188</i></sub></td>
+<td align="center" valign="top" width="33%"><img src="images/p264-232.jpg" width="250" alt="&quot;No. 9 Overseas Siege Battery, Partridge Island, St John, NB,&quot; panorama, 1910s"><br><sub>&quot;No. 9 Overseas Siege Battery, Partridge Island, St John, NB,&quot; panorama, 1910s<br><i>Provincial Archives of New Brunswick, P264-232</i></sub></td>
+<td align="center" valign="top" width="33%"><img src="images/p116-190.jpg" width="250" alt="Men posed on and around artillery on Partridge Island"><br><sub>Men posed on and around artillery on Partridge Island<br><i>Provincial Archives of New Brunswick, P116-190</i></sub></td>
+<td align="center" valign="top" width="33%"><img src="images/p116-188.jpg" width="250" alt="Soldiers in front of a cannon on Partridge Island"><br><sub>Soldiers in front of a cannon on Partridge Island<br><i>Provincial Archives of New Brunswick, P116-188</i></sub></td>
 </tr>
 </table>
 
@@ -38,8 +38,8 @@ Telegrams of 1914 concern the Partridge Island battery.[^dnd] The **6th Canadian
 
 ## David Laurence (Larry) MacLaren
 
-<p align="center"><a href="images/p116-52.jpg"><img src="images/p116-52.jpg" width="640" alt="&quot;Larry MacLaren&#x27;s Dugout,&quot; 1923. The Provincial Archives title is kept here. The photograph shows a dugout-style room in the basement of David Laurence (Larry) MacLaren&#x27;s house at 101 Coburg Street, Saint John, not a structure on Partridge Island"></a><br>
-<sub><b>&quot;Larry MacLaren&#x27;s Dugout,&quot; 1923. The Provincial Archives title is kept here. The photograph shows a dugout-style room in the basement of David Laurence (Larry) MacLaren&#x27;s house at 101 Coburg Street, Saint John, not a structure on Partridge Island.</b> Provincial Archives of New Brunswick, P116-52. <a href="https://github.com/Partridge-island/partridge-island-media/blob/main/archives/panb-images/PANB_P116-52.jpg">Full resolution</a></sub></p>
+<p align="center"><img src="images/p116-52.jpg" width="640" alt="&quot;Larry MacLaren&#x27;s Dugout,&quot; 1923. The Provincial Archives title is kept here. The photograph shows a dugout-style room in the basement of David Laurence (Larry) MacLaren&#x27;s house at 101 Coburg Street, Saint John, not a structure on Partridge Island"><br>
+<sub><b>&quot;Larry MacLaren&#x27;s Dugout,&quot; 1923. The Provincial Archives title is kept here. The photograph shows a dugout-style room in the basement of David Laurence (Larry) MacLaren&#x27;s house at 101 Coburg Street, Saint John, not a structure on Partridge Island.</b> Provincial Archives of New Brunswick, P116-52. Full resolution available on request</sub></p>
 
 
 **David Laurence MacLaren PC** (27 October 1893 to 7 September 1960), known as Larry or D. L. MacLaren, was a lieutenant with the **6th Canadian Siege Battery**, which formed on Partridge Island in March 1916. He was wounded at Vimy Ridge in 1917, founded the Byng Boys' Club in 1919, was twice mayor of Saint John, Minister of National Revenue in 1945 and Lieutenant-Governor of New Brunswick from 1945 to 1958. He returned to the island for the battery's reunion on 24 to 26 July 1953, when the veterans told "stories of island ghosts frightening young soldiers on guard duty."[^maclaren][^tj1953]
@@ -48,8 +48,8 @@ Telegrams of 1914 concern the Partridge Island battery.[^dnd] The **6th Canadian
 
 ## The Second World War battery
 
-<p align="center"><a href="images/aer41n.jpg"><img src="images/aer41n.jpg" width="640" alt="The island from the air, 1941, looking north"></a><br>
-<sub><b>The island from the air, 1941, looking north.</b> Directorate of History and Heritage (DND), 112.3A4 (D2), 1941; copy as reproduced in McDonald 1978 (use to be confirmed). <a href="https://github.com/Partridge-island/partridge-island-media/blob/main/images/aerials/1941_DHH_112-3A4-D2_aerial_looking_north_mrs388_fig6.jpg">Full resolution</a></sub></p>
+<p align="center"><img src="images/aer41n.jpg" width="640" alt="The island from the air, 1941, looking north"><br>
+<sub><b>The island from the air, 1941, looking north.</b> Directorate of History and Heritage (DND), 112.3A4 (D2), 1941; copy as reproduced in McDonald 1978 (use to be confirmed). Full resolution available on request</sub></p>
 
 
 When war came in September 1939, the **3rd (New Brunswick) Coast Brigade, Royal Canadian Artillery** garrisoned the island. Its war diary, digitized by Library and Archives Canada, records the building of the battery almost day by day.[^dnd]
@@ -72,9 +72,9 @@ Sources: war diary, T-16438;[^dnd] McDonald 1978 (cited only);[^mrs] *Times-Glob
 
 <table>
 <tr>
-<td align="center" valign="top" width="33%"><a href="images/aer41s.jpg"><img src="images/aer41s.jpg" width="250" alt="The island from the air, 1941, looking south"></a><br><sub>The island from the air, 1941, looking south<br><i>Directorate of History and Heritage (DND), 112.3A4 (D2), 1941; copy as reproduced in McDonald 1978 (use to be confirmed)</i></sub></td>
-<td align="center" valign="top" width="33%"><a href="images/aer43.jpg"><img src="images/aer43.jpg" width="250" alt="Vertical air photograph of the island, 21 May 1943"></a><br><sub>Vertical air photograph of the island, 21 May 1943<br><i>Library and Archives Canada, SJ1 CAC V952 (as reproduced in McDonald 1978; use to be confirmed)</i></sub></td>
-<td align="center" valign="top" width="33%"><a href="images/wd-0660.jpg"><img src="images/wd-0660.jpg" width="250" alt="War diary, September 1939: troops occupy the quarantine buildings and the 6-inch guns are mounted"></a><br><sub>War diary, September 1939: troops occupy the quarantine buildings and the 6-inch guns are mounted<br><i>Library and Archives Canada, RG 24 C-3, vol. 14542, reel T-16438, image 660</i></sub></td>
+<td align="center" valign="top" width="33%"><img src="images/aer41s.jpg" width="250" alt="The island from the air, 1941, looking south"><br><sub>The island from the air, 1941, looking south<br><i>Directorate of History and Heritage (DND), 112.3A4 (D2), 1941; copy as reproduced in McDonald 1978 (use to be confirmed)</i></sub></td>
+<td align="center" valign="top" width="33%"><img src="images/aer43.jpg" width="250" alt="Vertical air photograph of the island, 21 May 1943"><br><sub>Vertical air photograph of the island, 21 May 1943<br><i>Library and Archives Canada, SJ1 CAC V952 (as reproduced in McDonald 1978; use to be confirmed)</i></sub></td>
+<td align="center" valign="top" width="33%"><img src="images/wd-0660.jpg" width="250" alt="War diary, September 1939: troops occupy the quarantine buildings and the 6-inch guns are mounted"><br><sub>War diary, September 1939: troops occupy the quarantine buildings and the 6-inch guns are mounted<br><i>Library and Archives Canada, RG 24 C-3, vol. 14542, reel T-16438, image 660</i></sub></td>
 </tr>
 </table>
 
@@ -100,8 +100,8 @@ The war diary records church services on the island, and names **Chaplain A. R. 
 
 The military left the island in **1947**.[^b23] What happened to many of the wartime buildings in the following years is not yet established. The gun emplacements, magazines and tunnels remain, and the battery is a closed site in National Defence's unexploded-ordnance legacy program.[^records]
 
-<p align="center"><a href="images/p116-252.jpg"><img src="images/p116-252.jpg" width="340" alt="The vicinity of Partridge Island, 1963"></a><br>
-<sub><b>The vicinity of Partridge Island, 1963.</b> Provincial Archives of New Brunswick, P116-252. <a href="https://github.com/Partridge-island/partridge-island-media/blob/main/archives/panb-images/PANB_P116-252.jpg">Full resolution</a></sub></p>
+<p align="center"><img src="images/p116-252.jpg" width="340" alt="The vicinity of Partridge Island, 1963"><br>
+<sub><b>The vicinity of Partridge Island, 1963.</b> Provincial Archives of New Brunswick, P116-252. Full resolution available on request</sub></p>
 
 
 ## Further reading
@@ -128,9 +128,3 @@ The military left the island in **1947**.[^b23] What happened to many of the war
 [^b23]: [Building 23, Artificers' Workshop](building-23-artificers-workshop.md), from the WWII site plan in MRS 388, fig. 3 (drawn by J. Gasparac; cited only) and the war diary.
 [^staff]: LAC war diary T-16439, pp. 28, 66, 94, 99, 165, 175; *Times-Globe* 15 Apr 1943.
 [^records]: Department of National Defence, UXO legacy sites, NB900-079. See [site records](../06-buildings-and-foundations/site-records-and-plans.md), key finding 4.
-
-
----
-
-<p align="center"><a href="../04-cemeteries-and-memorials/README.md">← 4. Cemeteries &amp; Memorials</a> &nbsp;·&nbsp; <a href="../README.md#contents">Contents</a> &nbsp;·&nbsp; <a href="../06-buildings-and-foundations/README.md">6. Buildings &amp; Foundations →</a></p>
-

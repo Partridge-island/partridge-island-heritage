@@ -1,7 +1,7 @@
 # 9. Wrecks & Rescues
 
-<p align="center"><a href="images/p110-315.jpg"><img src="images/p110-315.jpg" width="100%" alt="Vessels at Partridge Island, engraving"></a><br>
-<sub><b>Vessels at Partridge Island, engraving.</b> Provincial Archives of New Brunswick, P110-315. <a href="https://github.com/Partridge-island/partridge-island-media/blob/main/archives/panb-images/PANB_P110-315.jpg">Full resolution</a></sub></p>
+<p align="center"><img src="images/p110-315.jpg" width="100%" alt="Vessels at Partridge Island, engraving"><br>
+<sub><b>Vessels at Partridge Island, engraving.</b> Provincial Archives of New Brunswick, P110-315. Full resolution available on request</sub></p>
 
 
 **Ships bound for Saint John had to pass Partridge Island, and in fog or a gale some never made the harbour.** This page records the shipwrecks, groundings and capsizes at or near the island, and the rescues made by keepers, soldiers, pilots and island families.
@@ -90,7 +90,7 @@ The island sits at the only deep-water entrance to the harbour. Fundy fog, stron
 ## Sources
 
 [^d]: Project research report (working files: `history/drownings-wrecks-and-folklore.md`, parts B and C) and data `drownings_wrecks.csv`, citing the *Daily Telegraph* 3 Nov 1875 ("keeper's journal" retrospective), DFJ newspaper notices, *Telegraph-Journal* 1950 and 1967, Lighthouse Friends, and for HDC 15 the *Times-Globe* 15 Apr 1943 and Legion Magazine, "The overzealous skipper."
-[^coban]: *Telegraph-Journal*, 20 June 1927, p. 12, "Stmr. Ashore on Partridge Island." [Transcript](https://github.com/Partridge-island/partridge-island-research/blob/main/sources/newspaper-transcripts/1927/1927-06-20_tj_p12.md).
+[^coban]: *Telegraph-Journal*, 20 June 1927, p. 12, "Stmr. Ashore on Partridge Island." Transcript (collection archive).
 [^bh]: *The Times* (London), "Casualty Reports," 21 Feb 1939, p. 26, as listed in Wikipedia, "List of shipwrecks in February 1939". For 1944: House of Commons *Debates*, 9 Aug 1946, question of D. K. Hazen on the wreck "on Hillyard's reef where it went aground on November 24, 1944" ([Lipad](https://lipad.ca/full/1946/08/09/40/)); Canadian War Museum, drawing by AB David Hall-Humpherson, artifact 20140051-062 ([record](https://www.warmuseum.ca/collections/artifact/2533873)); Wikimedia Commons, "Category:Beaverhill (ship, 1928)".
 [^lloyds]: Contemporary shipping news as collected in Wikipedia's "List of shipwrecks" pages:
     - 1818: *Caledonian Mercury* 14 Dec 1818; *Lloyd's List* no. 5346
@@ -105,9 +105,3 @@ The island sits at the only deep-water entrance to the harbour. Fundy fog, stron
 
     The original papers have not yet been checked.
 [^bc]: *Evening Times-Globe*, 7 October 1940, p. 9; project WWII records report; Library and Archives Canada, "Canadian losses" list (via Wikipedia, "List of shipwrecks in October 1940"), for the date of 5 October and the break-up.
-
-
----
-
-<p align="center"><a href="../08-drownings/README.md">← 8. Drownings</a> &nbsp;·&nbsp; <a href="../README.md#contents">Contents</a> &nbsp;·&nbsp; <a href="../10-timeline/README.md">10. Timeline →</a></p>
-

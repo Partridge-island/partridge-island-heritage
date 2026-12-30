@@ -1,7 +1,7 @@
 # 1. The Island
 
-<p align="center"><a href="images/p256-523.jpg"><img src="images/p256-523.jpg" width="100%" alt="Partridge Island seen from the water, 1899"></a><br>
-<sub><b>Partridge Island seen from the water, 1899.</b> Provincial Archives of New Brunswick, P256-523. <a href="https://github.com/Partridge-island/partridge-island-media/blob/main/archives/panb-images/PANB_P256-523.jpg">Full resolution</a></sub></p>
+<p align="center"><img src="images/p256-523.jpg" width="100%" alt="Partridge Island seen from the water, 1899"><br>
+<sub><b>Partridge Island seen from the water, 1899.</b> Provincial Archives of New Brunswick, P256-523. Full resolution available on request</sub></p>
 
 
 **Partridge Island is a rocky island of about 25 hectares at the mouth of Saint John Harbour.** Its position, right where ships enter the harbour from the Bay of Fundy, shaped its whole history. It held a light, a signal station, a quarantine station and a fortress, often all at once.
@@ -16,9 +16,9 @@ A stone breakwater runs out from the mainland towards the island; photographs fr
 
 <table>
 <tr>
-<td align="center" valign="top" width="33%"><a href="images/p193-34.jpg"><img src="images/p193-34.jpg" width="250" alt="Partridge Island from the breakwater, about 1895-1898, with the lighthouse at the summit"></a><br><sub>Partridge Island from the breakwater, about 1895-1898, with the lighthouse at the summit<br><i>Provincial Archives of New Brunswick, P193-34</i></sub></td>
-<td align="center" valign="top" width="33%"><a href="images/p46-841.jpg"><img src="images/p46-841.jpg" width="250" alt="Partridge Island, St. John, N.B., postcard, 1909"></a><br><sub>Partridge Island, St. John, N.B., postcard, 1909<br><i>Provincial Archives of New Brunswick, P46-841</i></sub></td>
-<td align="center" valign="top" width="33%"><a href="images/bellbuoy.jpg"><img src="images/bellbuoy.jpg" width="250" alt="Partridge Island and the bell buoy, postcard, about 1905. The large hospital on the right was then new"></a><br><sub>Partridge Island and the bell buoy, postcard, about 1905. The large hospital on the right was then new<br><i>Postcard, about 1905. Centre d&#x27;études acadiennes, CP428 (public domain, via Wikimedia Commons; Commons names the Pennfield and Saint George Telephone Co. as author, not checked)</i></sub></td>
+<td align="center" valign="top" width="33%"><img src="images/p193-34.jpg" width="250" alt="Partridge Island from the breakwater, about 1895-1898, with the lighthouse at the summit"><br><sub>Partridge Island from the breakwater, about 1895-1898, with the lighthouse at the summit<br><i>Provincial Archives of New Brunswick, P193-34</i></sub></td>
+<td align="center" valign="top" width="33%"><img src="images/p46-841.jpg" width="250" alt="Partridge Island, St. John, N.B., postcard, 1909"><br><sub>Partridge Island, St. John, N.B., postcard, 1909<br><i>Provincial Archives of New Brunswick, P46-841</i></sub></td>
+<td align="center" valign="top" width="33%"><img src="images/bellbuoy.jpg" width="250" alt="Partridge Island and the bell buoy, postcard, about 1905. The large hospital on the right was then new"><br><sub>Partridge Island and the bell buoy, postcard, about 1905. The large hospital on the right was then new<br><i>Postcard, about 1905. Centre d&#x27;études acadiennes, CP428 (public domain, via Wikimedia Commons; Commons names the Pennfield and Saint George Telephone Co. as author, not checked)</i></sub></td>
 </tr>
 </table>
 
@@ -61,16 +61,16 @@ The oldest pictures show the island from the water, as sailors saw it coming in 
 
 <table>
 <tr>
-<td align="center" valign="top" width="50%"><a href="images/desbarres1776.jpg"><img src="images/desbarres1776.jpg" width="380" alt="&quot;The Entrance of the River St. John,&quot; etching published by J. F. W. Des Barres for the Atlantic Neptune, dated 14 November 1776: the harbour mouth nine years before the 1785 city charter, which is said to have set the island aside for quarantine (a primary source for that is still being sought). The key names &quot;A. Partridge Island&quot; and &quot;B. Moogenes Island&quot; (reading uncertain)"></a><br><sub>&quot;The Entrance of the River St. John,&quot; etching published by J. F. W. Des Barres for the Atlantic Neptune, dated 14 November 1776: the harbour mouth nine years before the 1785 city charter, which is said to have set the island aside for quarantine (a primary source for that is still being sought). The key names &quot;A. Partridge Island&quot; and &quot;B. Moogenes Island&quot; (reading uncertain)<br><i>Library of Congress, Prints and Photographs, LC-USZ62-46031 (LCCN 2004671482; public domain), via Wikimedia Commons</i></sub></td>
-<td align="center" valign="top" width="50%"><a href="images/hall1835.jpg"><img src="images/hall1835.jpg" width="380" alt="&quot;Partridge Island, and the harbour of St. John, N.B.&quot; Hand-coloured lithograph by Mary G. Hall, printed by Pendleton&#x27;s Lithography, Boston, 1835. The lighthouse stands on the island&#x27;s summit; the beacon on the bar is in mid-channel"></a><br><sub>&quot;Partridge Island, and the harbour of St. John, N.B.&quot; Hand-coloured lithograph by Mary G. Hall, printed by Pendleton&#x27;s Lithography, Boston, 1835. The lighthouse stands on the island&#x27;s summit; the beacon on the bar is in mid-channel<br><i>Library and Archives Canada, Acc. No. 1996-370-1, copy negative C-008744 (copyright expired). Another copy: Toronto Public Library, JRR39</i></sub></td>
+<td align="center" valign="top" width="50%"><img src="images/desbarres1776.jpg" width="380" alt="&quot;The Entrance of the River St. John,&quot; etching published by J. F. W. Des Barres for the Atlantic Neptune, dated 14 November 1776: the harbour mouth nine years before the 1785 city charter, which is said to have set the island aside for quarantine (a primary source for that is still being sought). The key names &quot;A. Partridge Island&quot; and &quot;B. Moogenes Island&quot; (reading uncertain)"><br><sub>&quot;The Entrance of the River St. John,&quot; etching published by J. F. W. Des Barres for the Atlantic Neptune, dated 14 November 1776: the harbour mouth nine years before the 1785 city charter, which is said to have set the island aside for quarantine (a primary source for that is still being sought). The key names &quot;A. Partridge Island&quot; and &quot;B. Moogenes Island&quot; (reading uncertain)<br><i>Library of Congress, Prints and Photographs, LC-USZ62-46031 (LCCN 2004671482; public domain), via Wikimedia Commons</i></sub></td>
+<td align="center" valign="top" width="50%"><img src="images/hall1835.jpg" width="380" alt="&quot;Partridge Island, and the harbour of St. John, N.B.&quot; Hand-coloured lithograph by Mary G. Hall, printed by Pendleton&#x27;s Lithography, Boston, 1835. The lighthouse stands on the island&#x27;s summit; the beacon on the bar is in mid-channel"><br><sub>&quot;Partridge Island, and the harbour of St. John, N.B.&quot; Hand-coloured lithograph by Mary G. Hall, printed by Pendleton&#x27;s Lithography, Boston, 1835. The lighthouse stands on the island&#x27;s summit; the beacon on the bar is in mid-channel<br><i>Library and Archives Canada, Acc. No. 1996-370-1, copy negative C-008744 (copyright expired). Another copy: Toronto Public Library, JRR39</i></sub></td>
 </tr>
 </table>
 
 
 <table>
 <tr>
-<td align="center" valign="top" width="50%"><a href="images/martin-wc.jpg"><img src="images/martin-wc.jpg" width="380" alt="&quot;Partridge Island, St. John&#x27;s Island, Bay of Fundy.&quot; Watercolour attributed to John Martin (1789-1854), before 1854: the lighthouse and flagstaff on the island, the bar beacon at left"></a><br><sub>&quot;Partridge Island, St. John&#x27;s Island, Bay of Fundy.&quot; Watercolour attributed to John Martin (1789-1854), before 1854: the lighthouse and flagstaff on the island, the bar beacon at left<br><i>Maryland State Archives, Peabody Art Collection, MSA SC 4680-11-0012 (public domain artwork; small web image only)</i></sub></td>
-<td align="center" valign="top" width="50%"><a href="images/cin1871.jpg"><img src="images/cin1871.jpg" width="380" alt="&quot;Partridge Island, Harbour of St. John, N.B.&quot; Wood engraving from a sketch by Albert J. Hill, Canadian Illustrated News, 28 January 1871, p. 52. The lighthouse, flagstaff and station buildings on the island, the bar beacon in the channel"></a><br><sub>&quot;Partridge Island, Harbour of St. John, N.B.&quot; Wood engraving from a sketch by Albert J. Hill, Canadian Illustrated News, 28 January 1871, p. 52. The lighthouse, flagstaff and station buildings on the island, the bar beacon in the channel<br><i>Canadian Illustrated News, vol. 3 no. 4 (public domain), scan from Canadiana (oocihm.8_06230_65); also listed by Library and Archives Canada, CIN item 4293</i></sub></td>
+<td align="center" valign="top" width="50%"><img src="images/martin-wc.jpg" width="380" alt="&quot;Partridge Island, St. John&#x27;s Island, Bay of Fundy.&quot; Watercolour attributed to John Martin (1789-1854), before 1854: the lighthouse and flagstaff on the island, the bar beacon at left"><br><sub>&quot;Partridge Island, St. John&#x27;s Island, Bay of Fundy.&quot; Watercolour attributed to John Martin (1789-1854), before 1854: the lighthouse and flagstaff on the island, the bar beacon at left<br><i>Maryland State Archives, Peabody Art Collection, MSA SC 4680-11-0012 (public domain artwork; small web image only)</i></sub></td>
+<td align="center" valign="top" width="50%"><img src="images/cin1871.jpg" width="380" alt="&quot;Partridge Island, Harbour of St. John, N.B.&quot; Wood engraving from a sketch by Albert J. Hill, Canadian Illustrated News, 28 January 1871, p. 52. The lighthouse, flagstaff and station buildings on the island, the bar beacon in the channel"><br><sub>&quot;Partridge Island, Harbour of St. John, N.B.&quot; Wood engraving from a sketch by Albert J. Hill, Canadian Illustrated News, 28 January 1871, p. 52. The lighthouse, flagstaff and station buildings on the island, the bar beacon in the channel<br><i>Canadian Illustrated News, vol. 3 no. 4 (public domain), scan from Canadiana (oocihm.8_06230_65); also listed by Library and Archives Canada, CIN item 4293</i></sub></td>
 </tr>
 </table>
 
@@ -97,8 +97,8 @@ The full dated list is in [chapter 10, Timeline](../10-timeline/README.md).
 
 ## The island today
 
-<p align="center"><a href="images/cross-modern.jpg"><img src="images/cross-modern.jpg" width="640" alt="The Celtic Cross today, on the high ground of the island"></a><br>
-<sub><b>The Celtic Cross today, on the high ground of the island.</b> Photo: Ian Mackenzie, 17 March 2006 (CC BY 2.0, via Wikimedia Commons). <a href="https://github.com/Partridge-island/partridge-island-media/blob/main/images/historic/wikimedia_Partridge_Island_New_Brunswick_Canada.jpg">Full resolution</a></sub></p>
+<p align="center"><img src="images/cross-modern.jpg" width="640" alt="The Celtic Cross today, on the high ground of the island"><br>
+<sub><b>The Celtic Cross today, on the high ground of the island.</b> Photo: Ian Mackenzie, 17 March 2006 (CC BY 2.0, via Wikimedia Commons). Full resolution available on request</sub></p>
 
 
 - **Designations.** The Partridge Island Quarantine Station was designated a **National Historic Site** on 18 May 1974. The province designated the island a historic place on 19 July 1988. The 1960 light tower became a Recognized Federal Heritage Building in 2006.[^desig]
@@ -116,16 +116,10 @@ The full dated list is in [chapter 10, Timeline](../10-timeline/README.md).
 [^map]: Draft heritage map, 2026, and its [accuracy audit](../11-maps-and-aerials/map-accuracy-audit.md).
 [^p193]: PANB P193-34 (about 1895-98) and P116-2 (14 Aug 1930).
 [^ganong]: Name as recorded by W. F. Ganong, cited in the project's [maps catalogue](../12-archive-and-sources/archives-catalogue.md) and the heritage map.
-[^tj1949]: Frank P. Vaughan, recollection in the *Telegraph-Journal*, 17 January 1949, p. 13. Transcript in the [working files](https://github.com/Partridge-island/partridge-island-research/blob/main/sources/newspaper-transcripts/1949/1949-01-17_tj_p13.md).
-[^mac31]: Jean A. MacCallum, "Quak-M'Kagan'Ik," *Evening Times-Globe*, 18 April 1931, p. 6: <https://www.newspapers.com/image/1111874239/>. [Transcript](https://github.com/Partridge-island/partridge-island-research/blob/main/sources/newspaper-transcripts/1931/1931-04-18_timesglobe_p6.md) in the research repository. Quoted briefly; copyright unverified.
+[^tj1949]: Frank P. Vaughan, recollection in the *Telegraph-Journal*, 17 January 1949, p. 13. Transcript in the working files (collection archive).
+[^mac31]: Jean A. MacCallum, "Quak-M'Kagan'Ik," *Evening Times-Globe*, 18 April 1931, p. 6: <https://www.newspapers.com/image/1111874239/>. Transcript (collection archive) in the research repository. Quoted briefly; copyright unverified.
 [^mac68]: Jean Sweet, "In My Opinion: Partridge Island's real history isn't military," *Evening Times-Globe*, 12 March 1968, p. 5: <https://www.newspapers.com/image/1113651403/>.
-[^maps]: Early harbour maps, listed in the project's maps, plans and aerials catalogue (working files: `sources/maps-plans-aerials-catalogue.md`).
+[^maps]: Early harbour maps, listed in the project's maps, plans and aerials catalogue (working files: collection research notes).
 [^wiki]: "Partridge Island (Saint John County)," Wikipedia, read 23 Nov 2026. Used for general statements only; claims to be checked against primary sources.
 [^tce]: *The Canadian Encyclopedia*, "Partridge Island." https://thecanadianencyclopedia.ca/en/article/partridge-island
 [^desig]: Parks Canada Directory of Federal Heritage Designations; Canadian Register of Historic Places (https://www.historicplaces.ca/en/rep-reg/place-lieu.aspx?id=12721); FHBRO 05-191.
-
-
----
-
-<p align="center"><a href="../README.md#contents">Contents</a> &nbsp;·&nbsp; <a href="../02-light-station-and-fog-alarm/README.md">2. Light Station &amp; Fog Alarm →</a></p>
-

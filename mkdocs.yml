@@ -1,0 +1,151 @@
+site_name: Partridge Island Heritage Collection
+site_description: A heritage record of Partridge Island at the mouth of Saint John Harbour, New Brunswick.
+site_url: https://partridge-island.github.io/partridge-island-heritage/
+docs_dir: _build_docs
+use_directory_urls: true
+
+exclude_docs: |
+  .github/**
+  mkdocs.yml
+  *.sh
+  *.py
+
+theme:
+  name: material
+  language: en
+  palette:
+    - scheme: default
+      primary: slate
+      accent: teal
+      toggle:
+        icon: material/brightness-7
+        name: Switch to dark mode
+    - scheme: slate
+      primary: slate
+      accent: teal
+      toggle:
+        icon: material/brightness-4
+        name: Switch to light mode
+  font:
+    text: Inter
+    code: JetBrains Mono
+  features:
+    - navigation.sections
+    - navigation.indexes
+    - navigation.top
+    - navigation.footer
+    - search.suggest
+    - search.highlight
+    - toc.follow
+
+plugins:
+  - search
+  - glightbox:
+      touchNavigation: true
+      loop: false
+      effect: zoom
+      slide_effect: slide
+      width: 100%
+      height: auto
+      zoomable: true
+      draggable: true
+      auto_caption: true
+      caption_position: bottom
+
+markdown_extensions:
+  - footnotes
+  - tables
+  - attr_list
+  - md_in_html
+  - toc:
+      permalink: true
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format
+
+extra_css:
+  - assets/extra.css
+
+extra_javascript:
+  - assets/extra.js
+
+nav:
+  - Home: README.md
+  - "1. The Island":
+      - 01-the-island/README.md
+  - "2. Light Station & Fog Alarm":
+      - 02-light-station-and-fog-alarm/README.md
+      - Keepers of the Light: 02-light-station-and-fog-alarm/keepers.md
+      - Fog Alarm History: 02-light-station-and-fog-alarm/fog-alarm-history.md
+      - Lighthouse Act of 1788: 02-light-station-and-fog-alarm/lighthouse-act-1788.md
+  - "3. Quarantine Station & 1847":
+      - 03-quarantine-station-and-1847/README.md
+      - 1847 Document Gallery: 03-quarantine-station-and-1847/document-gallery-1847.md
+      - Famine & Quarantine in Pictures: 03-quarantine-station-and-1847/famine-and-quarantine-in-pictures.md
+      - RS555 Immigration Records: 03-quarantine-station-and-1847/rs555-records.md
+      - 1848 Emigrant Hospital Register: 03-quarantine-station-and-1847/emigrant-hospital-register-1848.md
+  - "4. Cemeteries & Memorials":
+      - 04-cemeteries-and-memorials/README.md
+      - Graveyards & Markers: 04-cemeteries-and-memorials/graveyards-and-markers.md
+      - How Many Are Buried: 04-cemeteries-and-memorials/how-many-are-buried.md
+      - The Celtic Cross: 04-cemeteries-and-memorials/celtic-cross.md
+      - The 1927 Dedication: 04-cemeteries-and-memorials/dedication-1927.md
+      - Dr. Collins & His Grave: 04-cemeteries-and-memorials/collins-and-his-grave.md
+      - WWII & the Cemetery: 04-cemeteries-and-memorials/wwii-and-the-cemetery.md
+      - Other Communities: 04-cemeteries-and-memorials/other-communities.md
+      - Condition & Protection: 04-cemeteries-and-memorials/condition-and-protection.md
+      - Records & Where to Look: 04-cemeteries-and-memorials/records-and-where-to-look.md
+  - "5. Military Defences":
+      - 05-military-defences/README.md
+      - Building 23 (Artificers' Workshop): 05-military-defences/building-23-artificers-workshop.md
+      - War Diary (1939-1941): 05-military-defences/war-diary-1939-1941.md
+  - "6. Buildings & Foundations":
+      - 06-buildings-and-foundations/README.md
+      - Gazetteer of Structures: 06-buildings-and-foundations/gazetteer.md
+      - Site Records & Plans: 06-buildings-and-foundations/site-records-and-plans.md
+  - "7. People & Island Life":
+      - 07-people-and-island-life/README.md
+      - Picnics, Excursions & Folklore: 07-people-and-island-life/picnics-excursions-and-folklore.md
+  - "8. Drownings":
+      - 08-drownings/README.md
+  - "9. Wrecks & Rescues":
+      - 09-wrecks-and-rescues/README.md
+  - "10. Timeline":
+      - 10-timeline/README.md
+  - "11. Maps & Aerials":
+      - 11-maps-and-aerials/README.md
+      - Interactive Heritage Map: 11-maps-and-aerials/interactive-map.md
+      - Map Accuracy Audit: 11-maps-and-aerials/map-accuracy-audit.md
+  - "12. Archive & Sources":
+      - 12-archive-and-sources/README.md
+      - Archives Catalogue: 12-archive-and-sources/archives-catalogue.md
+      - Newspaper History: 12-archive-and-sources/newspaper-history.md
+      - Photograph Collection: 12-archive-and-sources/photograph-collection.md
+  - "13. Open Questions":
+      - 13-open-questions/README.md
+  - "14. Researchers & Credits":
+      - 14-researchers-and-credits/README.md
+      - Past Researchers: 14-researchers-and-credits/past-researchers.md
+  - "15. Names":
+      - 15-names/README.md
+      - Every Surname (A-Z): 15-names/every-surname.md
+      - Keepers: 15-names/keepers.md
+      - Staff & Officials: 15-names/staff-and-officials.md
+      - Patients & Immigrants: 15-names/patients-and-immigrants.md
+      - Burials & Memorials: 15-names/burials-and-memorials.md
+      - Soldiers: 15-names/soldiers.md
+      - Drownings: 15-names/drownings.md
+      - Wrecks: 15-names/wrecks.md
+      - Others: 15-names/others.md
+  - "16. Island Biographies":
+      - 16-biographies/README.md
+      - Jean A. MacCallum (Jean Sweet): 16-biographies/jean-maccallum.md
+      - James Woodburn Wilson: 16-biographies/james-wilson.md
+      - Nellie McGowan: 16-biographies/nellie-mcgowan.md
+      - David Laurence MacLaren: 16-biographies/david-laurence-maclaren.md
+      - Diaries & Journals: 16-biographies/diaries-and-journals.md
+  - About:
+      - Credits: CREDITS.md
+      - Rights & Reuse: LICENSE.md

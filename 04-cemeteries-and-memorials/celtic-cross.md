@@ -1,7 +1,7 @@
 # The Celtic Cross
 
-<p align="center"><a href="images/p110-202.jpg"><img src="images/p110-202.jpg" width="100%" alt="The Celtic Cross raised on Partridge Island, 1927"></a><br>
-<sub><b>The Celtic Cross raised on Partridge Island, 1927.</b> Provincial Archives of New Brunswick, P110-202. <a href="https://github.com/Partridge-island/partridge-island-media/blob/main/archives/panb-images/PANB_P110-202.jpg">Full resolution</a></sub></p>
+<p align="center"><img src="images/p110-202.jpg" width="100%" alt="The Celtic Cross raised on Partridge Island, 1927"><br>
+<sub><b>The Celtic Cross raised on Partridge Island, 1927.</b> Provincial Archives of New Brunswick, P110-202. Full resolution available on request</sub></p>
 
 
 **The Celtic Cross stands on the high ground of the island, above the south-facing burial grounds, and can be seen from the mainland.** It was unveiled on **10 October 1927** in memory of the Irish who died of typhus in 1847, and of Dr James Patrick Collins. It has been taken down, put back, mended and rededicated, and it has a half-scale copy in the city.
@@ -73,17 +73,17 @@ The Historical Marker Database records the copy as "erected in 1967 by descendan
 
 <table>
 <tr>
-<td align="center" valign="top" width="33%"><a href="images/p116-258.jpg"><img src="images/p116-258.jpg" width="250" alt="The Celtic Cross in 1927, with the inscription visible at the base"></a><br><sub>The Celtic Cross in 1927, with the inscription visible at the base<br><i>Provincial Archives of New Brunswick, P116-258</i></sub></td>
-<td align="center" valign="top" width="33%"><a href="images/p341-157.jpg"><img src="images/p341-157.jpg" width="250" alt="The Cross commemorating Irish immigrants, about 1927"></a><br><sub>The Cross commemorating Irish immigrants, about 1927<br><i>Provincial Archives of New Brunswick, P341-157</i></sub></td>
-<td align="center" valign="top" width="33%"><a href="images/p116-73.jpg"><img src="images/p116-73.jpg" width="250" alt="A gathering at the Cross in honour of the Irish dead, September 1936"></a><br><sub>A gathering at the Cross in honour of the Irish dead, September 1936<br><i>Provincial Archives of New Brunswick, P116-73</i></sub></td>
+<td align="center" valign="top" width="33%"><img src="images/p116-258.jpg" width="250" alt="The Celtic Cross in 1927, with the inscription visible at the base"><br><sub>The Celtic Cross in 1927, with the inscription visible at the base<br><i>Provincial Archives of New Brunswick, P116-258</i></sub></td>
+<td align="center" valign="top" width="33%"><img src="images/p341-157.jpg" width="250" alt="The Cross commemorating Irish immigrants, about 1927"><br><sub>The Cross commemorating Irish immigrants, about 1927<br><i>Provincial Archives of New Brunswick, P341-157</i></sub></td>
+<td align="center" valign="top" width="33%"><img src="images/p116-73.jpg" width="250" alt="A gathering at the Cross in honour of the Irish dead, September 1936"><br><sub>A gathering at the Cross in honour of the Irish dead, September 1936<br><i>Provincial Archives of New Brunswick, P116-73</i></sub></td>
 </tr>
 </table>
 
 
 <table>
 <tr>
-<td align="center" valign="top" width="50%"><a href="images/p116-245.jpg"><img src="images/p116-245.jpg" width="380" alt="Visitors at the base of the Celtic Cross, 1963"></a><br><sub>Visitors at the base of the Celtic Cross, 1963<br><i>Provincial Archives of New Brunswick, P116-245</i></sub></td>
-<td align="center" valign="top" width="50%"><a href="images/cross-modern.jpg"><img src="images/cross-modern.jpg" width="380" alt="The Celtic Cross today, on the high ground of the island"></a><br><sub>The Celtic Cross today, on the high ground of the island<br><i>Photo: Ian Mackenzie, 17 March 2006 (CC BY 2.0, via Wikimedia Commons)</i></sub></td>
+<td align="center" valign="top" width="50%"><img src="images/p116-245.jpg" width="380" alt="Visitors at the base of the Celtic Cross, 1963"><br><sub>Visitors at the base of the Celtic Cross, 1963<br><i>Provincial Archives of New Brunswick, P116-245</i></sub></td>
+<td align="center" valign="top" width="50%"><img src="images/cross-modern.jpg" width="380" alt="The Celtic Cross today, on the high ground of the island"><br><sub>The Celtic Cross today, on the high ground of the island<br><i>Photo: Ian Mackenzie, 17 March 2006 (CC BY 2.0, via Wikimedia Commons)</i></sub></td>
 </tr>
 </table>
 
@@ -109,12 +109,6 @@ The Historical Marker Database records the copy as "erected in 1967 by descendan
 [^epoch]: *Epoch Times*, "Canada's Partridge Island: A National Historic Site No One Can Visit," 2014: <https://www.theepochtimes.com/article/what-to-do-about-partridge-island-556370>.
 [^legion]: Linda Hersey, "The Sad Story of Partridge Island," *Legion Magazine*, 1 Sep 2007: <https://legionmagazine.com/the-sad-story-of-partridge-island/>.
 [^cbc17]: CBC News, "Get a tour of Saint John's abandoned, historic Partridge Island," 28 Jul 2017: <https://www.cbc.ca/news/canada/new-brunswick/get-a-tour-of-saint-john-s-abandoned-historic-partridge-island-1.4223873>.
-[^neg]: Reading notes on the 1939–46 check of Newspapers.com, 28 Nov 2026: research repo `sources/newspaper-transcripts/cemetery-hits/1939-1946_negative_results.md`.
+[^neg]: Reading notes on the 1939–46 check of Newspapers.com, 28 Nov 2026 (collection research notes).
 [^hmdb]: Historical Marker Database, "Irish Immigrant Memorial," Water Street, Saint John: <https://www.hmdb.org/m.asp?m=78253>.
 [^dcb]: James M. Whalen, "Collins, James Patrick," *Dictionary of Canadian Biography*: <https://www.biographi.ca/en/bio/collins_james_patrick_7E.html>.
-
-
----
-
-<p align="center"><a href="README.md">↑ Cemeteries &amp; Memorials</a> &nbsp;·&nbsp; <a href="../03-quarantine-station-and-1847/README.md">← 3. Quarantine Station &amp; 1847</a> &nbsp;·&nbsp; <a href="../README.md#contents">Contents</a> &nbsp;·&nbsp; <a href="../05-military-defences/README.md">5. Military Defences →</a></p>
-

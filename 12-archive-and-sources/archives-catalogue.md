@@ -644,7 +644,3 @@ Each entry gives the reference, title, dates, what it is, whether it is digitize
 - **PANB government series trees** (RS555, RS541, RS966, RS9, RS24 for 1847-49) could not be expanded through the API. Their finding aids have to be requested or viewed in person, except RS555, which is fully online.
 - **The NB Cemeteries database** could not be queried automatically.
 - **No archive holds an 1847 burial register for the island itself** that I could find. The nearest are the RS555 death return (1846), the Emigrant Hospital list (1847-49, mainland), newspaper death lists (NB Courier 1847), and the plan's pits.
-
----
-
-<p align="center"><a href="README.md">↑ Archive &amp; Sources</a> &nbsp;·&nbsp; <a href="../11-maps-and-aerials/README.md">← 11. Maps &amp; Aerials</a> &nbsp;·&nbsp; <a href="../README.md#contents">Contents</a> &nbsp;·&nbsp; <a href="../13-open-questions/README.md">13. Open Questions →</a></p>

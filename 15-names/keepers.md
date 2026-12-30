@@ -2,7 +2,7 @@
 
 This index names everyone found in the records who kept the Partridge Island light or fog alarm, their assistants, and the members of their families who lived on the island. The keepers' story is told in [Keepers of the light](../02-light-station-and-fog-alarm/keepers.md).
 
-**48 entries.** Download or search the full table as a spreadsheet: [`keepers.csv`](https://github.com/Partridge-island/partridge-island-data/blob/main/data/names/keepers.csv) in the data repository.
+**48 entries.** Download or search the full table as a spreadsheet: `keepers.csv` (collection archive) in the data repository.
 
 > [!NOTE]
 > **Sources and how reliable they are.**
@@ -148,9 +148,3 @@ This index names everyone found in the records who kept the Partridge Island lig
 [s17]: https://archives2.gnb.ca/Search/NewspaperVitalStats/Details.aspx?culture=en-CA&guid=ab2597c0-581b-4ce6-a73c-196b6ccca405
 [s18]: https://archives2.gnb.ca/Search/NewspaperVitalStats/Details.aspx?culture=en-CA&guid=b1b43336-4c94-4864-826b-cb9266226282
 [s19]: https://archives2.gnb.ca/Search/NewspaperVitalStats/Details.aspx?culture=en-CA&guid=572f124b-240b-4dc5-951e-73fda34a14af
-
-
----
-
-<p align="center"><a href="README.md">↑ Names</a> &nbsp;·&nbsp; <a href="../14-researchers-and-credits/README.md">← 14. Researchers &amp; Credits</a> &nbsp;·&nbsp; <a href="../README.md#contents">Contents</a> &nbsp;·&nbsp; <a href="../16-biographies/README.md">16. Island Biographies →</a></p>
-

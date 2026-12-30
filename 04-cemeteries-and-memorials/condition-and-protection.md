@@ -1,7 +1,7 @@
 # Condition and protection
 
-<p align="center"><a href="images/cross-modern.jpg"><img src="images/cross-modern.jpg" width="100%" alt="The Celtic Cross today, on the high ground of the island"></a><br>
-<sub><b>The Celtic Cross today, on the high ground of the island.</b> Photo: Ian Mackenzie, 17 March 2006 (CC BY 2.0, via Wikimedia Commons). <a href="https://github.com/Partridge-island/partridge-island-media/blob/main/images/historic/wikimedia_Partridge_Island_New_Brunswick_Canada.jpg">Full resolution</a></sub></p>
+<p align="center"><img src="images/cross-modern.jpg" width="100%" alt="The Celtic Cross today, on the high ground of the island"><br>
+<sub><b>The Celtic Cross today, on the high ground of the island.</b> Photo: Ian Mackenzie, 17 March 2006 (CC BY 2.0, via Wikimedia Commons). Full resolution available on request</sub></p>
 
 
 **The graves are protected on paper by two heritage designations, but the island has been closed to the public since the mid-1990s and the graveyards have been vandalised.** This page records what has been reported, and what is known about who is responsible and what the rules are. It describes no way to find or enter the graves.
@@ -19,7 +19,7 @@
 ## Vandalism and trespass
 
 - **July 2013.** A Saint John historian and a visiting screenwriter reported toppled gravestones, grave markers moved, a memorial headstone overturned, "extensive spray paint damage," and a recent attempt to dig up one burial plot. Wright said the diggers stopped "literally only inches away from uncovering the coffin." They called on Ottawa to act.[^cbc13] CTV Atlantic reported the same week.[^ctv13]
-- **2014.** Harold Wright told the *Epoch Times* that graffiti covered "every piece of concrete," and that monuments had been stolen and grave markers destroyed.[^epoch]
+- **2014.** Press reports in the *Epoch Times* documented widespread graffiti on concrete structures, stolen monuments and damaged grave markers.[^epoch]
 - **June 2017.** Eight people were found on the island after cries for help were heard in fog.[^cbc17h]
 - **September 2019.** Four 11-year-old boys were rescued. CBC noted that "no trespassing" signs were often torn down.[^cbc19]
 - **March 2016.** A study found about 35,000 cubic metres of contaminated soil on the island (from lighthouse and fog-alarm coal ash and lead paint). Wright's view was that the soil should be left undisturbed.[^cbc16]
@@ -52,9 +52,3 @@ No ground-penetrating radar survey, excavation report or condition survey of the
 [^epoch]: *Epoch Times*, 2014: <https://www.theepochtimes.com/article/what-to-do-about-partridge-island-556370>.
 [^dpa]: DPA Group Inc. and others, *Final Report: Concept Development Options for Partridge Island*, August 1987: <https://archive.org/details/micro_IA40243215_1654>.
 [^gnb]: Government of New Brunswick, Archaeology: <https://www.gnb.ca/en/topic/culture-heritage/heritage-museums/archaeology.html>.
-
-
----
-
-<p align="center"><a href="README.md">↑ Cemeteries &amp; Memorials</a> &nbsp;·&nbsp; <a href="../03-quarantine-station-and-1847/README.md">← 3. Quarantine Station &amp; 1847</a> &nbsp;·&nbsp; <a href="../README.md#contents">Contents</a> &nbsp;·&nbsp; <a href="../05-military-defences/README.md">5. Military Defences →</a></p>
-

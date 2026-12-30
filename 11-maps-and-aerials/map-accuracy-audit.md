@@ -230,7 +230,3 @@ All transcripts are under (1875-11-03 Daily Telegraph "keeper's journal" article
 - Regenerated (same names): Partridge_Island_Heritage_Map.png / .pdf (poster + 27-page legend), Partridge_Island_Map_Legend.csv, Partridge_Island_Map_Legend_Table.html / .pdf, Partridge_Island_Drownings_Wrecks.csv, Partridge_Island_features.json, layer_01–07 PNGs (the north label and plan caption are corrected on all of them).
 - Previous versions: *_v1.* in this folder; v1 scripts and data in work/v1_backup/.
 - Audit scripts: work/audit/fix_features.py (all data corrections, reproducible), hr_refit.py/json, plan_refit.py/json, write_audit.py; patched work/poster.py, table.py, drown.py, common.py, layers_png.py, anom.py.
-
----
-
-<p align="center"><a href="README.md">↑ Maps &amp; Aerials</a> &nbsp;·&nbsp; <a href="../10-timeline/README.md">← 10. Timeline</a> &nbsp;·&nbsp; <a href="../README.md#contents">Contents</a> &nbsp;·&nbsp; <a href="../12-archive-and-sources/README.md">12. Archive &amp; Sources →</a></p>

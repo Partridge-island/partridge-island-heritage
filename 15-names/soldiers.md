@@ -2,7 +2,7 @@
 
 This index names the soldiers of the island garrison. Most come from the war diary of the 3rd (New Brunswick) Coast Brigade, Royal Canadian Artillery, September 1939 to October 1941, which records postings, promotions, courses and duties at the Partridge Island battery. A few earlier soldiers come from newspapers and the military chapter. See [chapter 5](../05-military-defences/README.md) and [the war diary](../05-military-defences/war-diary-1939-1941.md).
 
-**203 entries.** Download or search the full table as a spreadsheet: [`soldiers_and_garrison.csv`](https://github.com/Partridge-island/partridge-island-data/blob/main/data/names/soldiers_and_garrison.csv) in the data repository.
+**203 entries.** Download or search the full table as a spreadsheet: `soldiers_and_garrison.csv` (collection archive) in the data repository.
 
 > [!NOTE]
 > **Sources and how reliable they are.**
@@ -463,9 +463,3 @@ This index names the soldiers of the island garrison. Most come from the war dia
 [s142]: https://archives2.gnb.ca/Search/NewspaperVitalStats/Details.aspx?culture=en-CA&guid=18bf23ea-5cdd-4534-96b5-26706bf0d791
 [s143]: https://heritage.canadiana.ca/view/oocihm.lac_reel_t16438/782
 [s144]: https://heritage.canadiana.ca/view/oocihm.lac_reel_t16438/1127
-
-
----
-
-<p align="center"><a href="README.md">↑ Names</a> &nbsp;·&nbsp; <a href="../14-researchers-and-credits/README.md">← 14. Researchers &amp; Credits</a> &nbsp;·&nbsp; <a href="../README.md#contents">Contents</a> &nbsp;·&nbsp; <a href="../16-biographies/README.md">16. Island Biographies →</a></p>
-

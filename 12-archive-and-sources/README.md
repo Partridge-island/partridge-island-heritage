@@ -1,7 +1,7 @@
 # 12. Archive & Sources
 
-<p align="center"><a href="images/p110-836.jpg"><img src="images/p110-836.jpg" width="100%" alt="List of passenger vessels at quarantine, Partridge Island, 31 May 1847 (RS555 B1b3)"></a><br>
-<sub><b>List of passenger vessels at quarantine, Partridge Island, 31 May 1847 (RS555 B1b3).</b> Provincial Archives of New Brunswick, P110-836. <a href="https://github.com/Partridge-island/partridge-island-media/blob/main/archives/panb-images/PANB_P110-836.jpg">Full resolution</a></sub></p>
+<p align="center"><img src="images/p110-836.jpg" width="100%" alt="List of passenger vessels at quarantine, Partridge Island, 31 May 1847 (RS555 B1b3)"><br>
+<sub><b>List of passenger vessels at quarantine, Partridge Island, 31 May 1847 (RS555 B1b3).</b> Provincial Archives of New Brunswick, P110-836. Full resolution available on request</sub></p>
 
 
 **Everything in this Collection rests on sources: archive documents, photographs, newspapers, maps and published research.** This chapter is the guide to them. It lists every source key used in the Collection, and links to the photograph collection, the archive catalogue and the newspaper history.
@@ -18,7 +18,7 @@
 | [**The war diary, 1939–41**](../05-military-defences/war-diary-1939-1941.md) | Key pages of the coast brigade's diary |
 | [**Archive catalogue**](archives-catalogue.md) | 72 archive holdings about the island: what, where, digitized or not |
 | [**A history from the newspapers**](newspaper-history.md) | The island told through Saint John newspapers, 1847–1997 |
-| [Newspaper transcripts](https://github.com/Partridge-island/partridge-island-research/tree/main/sources/newspaper-transcripts) | About 80 transcribed newspaper pages to 1950 (working files) |
+| Newspaper transcripts (collection archive) | About 80 transcribed newspaper pages to 1950 (working files) |
 
 ## How sources are cited
 
@@ -49,7 +49,7 @@ Every fact in this Collection should point to a key below. Rights categories: **
 | TJ / TG / DT / SJS-date-page | Saint John newspapers (Telegraph-Journal, Evening Times-Globe, Daily Telegraph, St. John Standard), by date and page | Newspapers.com (link by image id) | b to 1925; review 1926-50; d after 1950 |
 
 ### Archive catalogue (72 entries)
-Full notes: [the archives catalogue](archives-catalogue.md); data: `partridge-island-data/data/archives/`.
+Full notes: [the archives catalogue](archives-catalogue.md) (full archive dataset available on request).
 
 | Repository | Reference | Title | Dates | Link |
 |---|---|---|---|---|
@@ -144,9 +144,3 @@ Articles to 1925 are public domain. 1926-1950 need a byline check before any pub
 | Directorate of History and Heritage, DND | The Fort Record Book, Partridge Island; wartime photographs |
 | Parks Canada | National Historic Site files; McDonald 1978 (MRS 388); Commemorative Integrity Statement (2001) |
 | Saint John Free Public Library | Local history; keeper-family memoirs ("Telling Our Stories") |
-
-
----
-
-<p align="center"><a href="../11-maps-and-aerials/README.md">← 11. Maps &amp; Aerials</a> &nbsp;·&nbsp; <a href="../README.md#contents">Contents</a> &nbsp;·&nbsp; <a href="../13-open-questions/README.md">13. Open Questions →</a></p>
-

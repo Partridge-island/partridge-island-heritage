@@ -1,7 +1,7 @@
 # Records and where to look
 
-<p align="center"><a href="images/p110-257.jpg"><img src="images/p110-257.jpg" width="100%" alt="Thomas O&#x27;Keleher, &quot;Plan of Partridge Island and the Site of the Works Thereon,&quot; Crown Land Office, 6 October 1847. It marks the grave yard and the 1847 pits 1 and 2 at the west end"></a><br>
-<sub><b>Thomas O&#x27;Keleher, &quot;Plan of Partridge Island and the Site of the Works Thereon,&quot; Crown Land Office, 6 October 1847. It marks the grave yard and the 1847 pits 1 and 2 at the west end.</b> Original: New Brunswick Museum. Copy: Provincial Archives of New Brunswick, P110-257 (credit wording to be confirmed with the NBM). <a href="https://github.com/Partridge-island/partridge-island-media/blob/main/archives/panb-images/PANB_P110-257.jpg">Full resolution</a></sub></p>
+<p align="center"><img src="images/p110-257.jpg" width="100%" alt="Thomas O&#x27;Keleher, &quot;Plan of Partridge Island and the Site of the Works Thereon,&quot; Crown Land Office, 6 October 1847. It marks the grave yard and the 1847 pits 1 and 2 at the west end"><br>
+<sub><b>Thomas O&#x27;Keleher, &quot;Plan of Partridge Island and the Site of the Works Thereon,&quot; Crown Land Office, 6 October 1847. It marks the grave yard and the 1847 pits 1 and 2 at the west end.</b> Original: New Brunswick Museum. Copy: Provincial Archives of New Brunswick, P110-257 (credit wording to be confirmed with the NBM). Full resolution available on request</sub></p>
 
 
 **No register of burials on Partridge Island has been found, and the island is missing from the usual online cemetery databases.** This page lists what was searched, what was found, and where a researcher might look next.
@@ -32,10 +32,4 @@
 [^legion]: Linda Hersey, "The Sad Story of Partridge Island," *Legion Magazine*, 1 Sep 2007: <https://legionmagazine.com/the-sad-story-of-partridge-island/>.
 [^cork]: "Cork–Canada 1847 Deaths of Passengers from Cork at Partridge Island Quarantine Hospital," corkgen.org: <https://corkgen.org/corkancestors/DeathsAtPartridgeIsland1847.htm>.
 [^cat]: [Archives catalogue](../12-archive-and-sources/archives-catalogue.md).
-[^neg]: Research repo `sources/newspaper-transcripts/cemetery-hits/1939-1946_negative_results.md`.
-
-
----
-
-<p align="center"><a href="README.md">↑ Cemeteries &amp; Memorials</a> &nbsp;·&nbsp; <a href="../03-quarantine-station-and-1847/README.md">← 3. Quarantine Station &amp; 1847</a> &nbsp;·&nbsp; <a href="../README.md#contents">Contents</a> &nbsp;·&nbsp; <a href="../05-military-defences/README.md">5. Military Defences →</a></p>
-
+[^neg] (collection research notes).

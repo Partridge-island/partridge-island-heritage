@@ -1,7 +1,7 @@
 # 3. Quarantine Station & 1847
 
-<p align="center"><a href="images/p60-141.2.jpg"><img src="images/p60-141.2.jpg" width="100%" alt="Partridge Island quarantine buildings, 1915"></a><br>
-<sub><b>Partridge Island quarantine buildings, 1915.</b> Provincial Archives of New Brunswick, P60-141.2. <a href="https://github.com/Partridge-island/partridge-island-media/blob/main/archives/panb-images/PANB_P60-141.2.jpg">Full resolution</a></sub></p>
+<p align="center"><img src="images/p60-141.2.jpg" width="100%" alt="Partridge Island quarantine buildings, 1915"><br>
+<sub><b>Partridge Island quarantine buildings, 1915.</b> Provincial Archives of New Brunswick, P60-141.2. Full resolution available on request</sub></p>
 
 
 **For more than 150 years, ships bound for Saint John stopped at Partridge Island so a doctor could examine their passengers.** The sick were kept on the island until they recovered or died. In 1847, the worst year, ships carrying Irish families fleeing the Great Famine brought typhus, and the station was overwhelmed.
@@ -22,9 +22,9 @@ In the early years, arriving passengers waited in **tents on the south-western t
 
 <table>
 <tr>
-<td align="center" valign="top" width="33%"><a href="images/p110-315.jpg"><img src="images/p110-315.jpg" width="250" alt="Vessels at Partridge Island, engraving"></a><br><sub>Vessels at Partridge Island, engraving<br><i>Provincial Archives of New Brunswick, P110-315</i></sub></td>
-<td align="center" valign="top" width="33%"><a href="images/p110-292.jpg"><img src="images/p110-292.jpg" width="250" alt="Notice of the distressing state of passengers arrived at Partridge Island aboard the brig &quot;Herber&quot; from Belfast"></a><br><sub>Notice of the distressing state of passengers arrived at Partridge Island aboard the brig &quot;Herber&quot; from Belfast<br><i>Provincial Archives of New Brunswick, P110-292</i></sub></td>
-<td align="center" valign="top" width="33%"><a href="images/p110-295.jpg"><img src="images/p110-295.jpg" width="250" alt="Public announcement on the discharge of emigrants from Partridge Island after quarantine"></a><br><sub>Public announcement on the discharge of emigrants from Partridge Island after quarantine<br><i>Provincial Archives of New Brunswick, P110-295</i></sub></td>
+<td align="center" valign="top" width="33%"><img src="images/p110-315.jpg" width="250" alt="Vessels at Partridge Island, engraving"><br><sub>Vessels at Partridge Island, engraving<br><i>Provincial Archives of New Brunswick, P110-315</i></sub></td>
+<td align="center" valign="top" width="33%"><img src="images/p110-292.jpg" width="250" alt="Notice of the distressing state of passengers arrived at Partridge Island aboard the brig &quot;Herber&quot; from Belfast"><br><sub>Notice of the distressing state of passengers arrived at Partridge Island aboard the brig &quot;Herber&quot; from Belfast<br><i>Provincial Archives of New Brunswick, P110-292</i></sub></td>
+<td align="center" valign="top" width="33%"><img src="images/p110-295.jpg" width="250" alt="Public announcement on the discharge of emigrants from Partridge Island after quarantine"><br><sub>Public announcement on the discharge of emigrants from Partridge Island after quarantine<br><i>Provincial Archives of New Brunswick, P110-295</i></sub></td>
 </tr>
 </table>
 
@@ -35,8 +35,8 @@ In the early 1830s a wave of poor Irish emigrants arrived, many carrying smallpo
 
 The response changed the station. Permanent buildings were put up, and from then on a doctor lived on the island through the immigration season. The post went to Edinburgh-trained Dr **George J. Harding**, who came to be identified more than anyone with the Irish on the island.[^dp05]
 
-<p align="center"><a href="images/hall1835.jpg"><img src="images/hall1835.jpg" width="640" alt="&quot;Partridge Island, and the harbour of St. John, N.B.&quot; Hand-coloured lithograph by Mary G. Hall, printed by Pendleton&#x27;s Lithography, Boston, 1835. The lighthouse stands on the island&#x27;s summit; the beacon on the bar is in mid-channel"></a><br>
-<sub><b>&quot;Partridge Island, and the harbour of St. John, N.B.&quot; Hand-coloured lithograph by Mary G. Hall, printed by Pendleton&#x27;s Lithography, Boston, 1835. The lighthouse stands on the island&#x27;s summit; the beacon on the bar is in mid-channel.</b> Library and Archives Canada, Acc. No. 1996-370-1, copy negative C-008744 (copyright expired). Another copy: Toronto Public Library, JRR39. <a href="https://github.com/Partridge-island/partridge-island-media/blob/main/images/famine-quarantine-art/1835_Hall_Partridge_Island_and_harbour_of_St_John_LAC_C-008744.jpg">Full resolution</a></sub></p>
+<p align="center"><img src="images/hall1835.jpg" width="640" alt="&quot;Partridge Island, and the harbour of St. John, N.B.&quot; Hand-coloured lithograph by Mary G. Hall, printed by Pendleton&#x27;s Lithography, Boston, 1835. The lighthouse stands on the island&#x27;s summit; the beacon on the bar is in mid-channel"><br>
+<sub><b>&quot;Partridge Island, and the harbour of St. John, N.B.&quot; Hand-coloured lithograph by Mary G. Hall, printed by Pendleton&#x27;s Lithography, Boston, 1835. The lighthouse stands on the island&#x27;s summit; the beacon on the bar is in mid-channel.</b> Library and Archives Canada, Acc. No. 1996-370-1, copy negative C-008744 (copyright expired). Another copy: Toronto Public Library, JRR39. Full resolution available on request</sub></p>
 
 
 More pictures of the island in these years are gathered in [Famine & Quarantine in Pictures](famine-and-quarantine-in-pictures.md).
@@ -47,14 +47,14 @@ The potato famine began in Ireland in 1845. Many emigrants came from overflowing
 
 In 1846 typhus, dysentery, measles and smallpox reached the island. The tents overflowed, and emigrants made shelters from ships' sails.[^dp05] A return of deaths at the island hospital survives for the 1846 season to 24 June, signed by Dr Harding. It names **eight people**, aged 19 to 58, who died between 19 May and 16 June. They came on the *Envoy* from Londonderry, the *Albion*, *Martha* and *Coxon* from Cork, and the *Sir James McDonnell* from Tralee. Most died of fever.[^rs555] On 3 June 1846 all the passengers of the *Pons Aelii* from Berehaven were landed. Dr Harding found "a dreadful scene of misery, men, women and children, all helpless." Washing them "took all the water on the Island … the wells completely emptied." By October all the sick had been discharged in good health.[^cor46] The first of them, Grace McGowan, 19, was also reported in the *New Brunswick Courier*, which said that 52 sick passengers had been landed, 42 of them from the *Envoy*.[^c1846]
 
-<p align="center"><a href="images/p110-636.jpg"><img src="images/p110-636.jpg" width="640" alt="The 1846 return of deaths at the island hospital, signed by Dr G. J. Harding. A transcription is on the [RS555 records](rs555-records.md#the-1846-return-of-deaths) page"></a><br>
-<sub><b>The 1846 return of deaths at the island hospital, signed by Dr G. J. Harding. A transcription is on the [RS555 records](rs555-records.md#the-1846-return-of-deaths) page.</b> Provincial Archives of New Brunswick, P110-636. <a href="https://github.com/Partridge-island/partridge-island-media/blob/main/archives/panb-images/PANB_P110-636.jpg">Full resolution</a></sub></p>
+<p align="center"><img src="images/p110-636.jpg" width="640" alt="The 1846 return of deaths at the island hospital, signed by Dr G. J. Harding. A transcription is on the [RS555 records](rs555-records.md#the-1846-return-of-deaths) page"><br>
+<sub><b>The 1846 return of deaths at the island hospital, signed by Dr G. J. Harding. A transcription is on the [RS555 records](rs555-records.md#the-1846-return-of-deaths) page.</b> Provincial Archives of New Brunswick, P110-636. Full resolution available on request</sub></p>
 
 
 ## 1847
 
-<p align="center"><a href="images/p110-836.jpg"><img src="images/p110-836.jpg" width="640" alt="List of passenger vessels at quarantine, Partridge Island, 31 May 1847 (RS555 B1b3)"></a><br>
-<sub><b>List of passenger vessels at quarantine, Partridge Island, 31 May 1847 (RS555 B1b3).</b> Provincial Archives of New Brunswick, P110-836. <a href="https://github.com/Partridge-island/partridge-island-media/blob/main/archives/panb-images/PANB_P110-836.jpg">Full resolution</a></sub></p>
+<p align="center"><img src="images/p110-836.jpg" width="640" alt="List of passenger vessels at quarantine, Partridge Island, 31 May 1847 (RS555 B1b3)"><br>
+<sub><b>List of passenger vessels at quarantine, Partridge Island, 31 May 1847 (RS555 B1b3).</b> Provincial Archives of New Brunswick, P110-836. Full resolution available on request</sub></p>
 
 
 Ships began arriving from Ireland in the spring of 1847, many carrying typhus. On 31 May 1847 a single list recorded the passenger vessels then held at quarantine.[^ip06]
@@ -73,9 +73,9 @@ Ships began arriving from Ireland in the spring of 1847, many carrying typhus. O
 
 <table>
 <tr>
-<td align="center" valign="top" width="33%"><a href="images/ip-07.jpg"><img src="images/ip-07.jpg" width="250" alt="Quarantine hospital, 1847"></a><br><sub>Quarantine hospital, 1847<br><i>Provincial Archives of New Brunswick, &quot;In the Wake of Dark Passage&quot; (Irish Portal), item 07</i></sub></td>
-<td align="center" valign="top" width="33%"><a href="images/p110-317.jpg"><img src="images/p110-317.jpg" width="250" alt="The quarantine hospital, drawing (Partridge Island Research Project exhibition copy)"></a><br><sub>The quarantine hospital, drawing (Partridge Island Research Project exhibition copy)<br><i>Provincial Archives of New Brunswick, P110-317</i></sub></td>
-<td align="center" valign="top" width="33%"><a href="images/p110-462.jpg"><img src="images/p110-462.jpg" width="250" alt="Number of patients admitted to the Emigrants&#x27; Hospital at Saint John, 1847 (RS555)"></a><br><sub>Number of patients admitted to the Emigrants&#x27; Hospital at Saint John, 1847 (RS555)<br><i>Provincial Archives of New Brunswick, P110-462</i></sub></td>
+<td align="center" valign="top" width="33%"><img src="images/ip-07.jpg" width="250" alt="Quarantine hospital, 1847"><br><sub>Quarantine hospital, 1847<br><i>Provincial Archives of New Brunswick, &quot;In the Wake of Dark Passage&quot; (Irish Portal), item 07</i></sub></td>
+<td align="center" valign="top" width="33%"><img src="images/p110-317.jpg" width="250" alt="The quarantine hospital, drawing (Partridge Island Research Project exhibition copy)"><br><sub>The quarantine hospital, drawing (Partridge Island Research Project exhibition copy)<br><i>Provincial Archives of New Brunswick, P110-317</i></sub></td>
+<td align="center" valign="top" width="33%"><img src="images/p110-462.jpg" width="250" alt="Number of patients admitted to the Emigrants&#x27; Hospital at Saint John, 1847 (RS555)"><br><sub>Number of patients admitted to the Emigrants&#x27; Hospital at Saint John, 1847 (RS555)<br><i>Provincial Archives of New Brunswick, P110-462</i></sub></td>
 </tr>
 </table>
 
@@ -98,9 +98,9 @@ Ships began arriving from Ireland in the spring of 1847, many carrying typhus. O
 
 <table>
 <tr>
-<td align="center" valign="top" width="33%"><a href="images/ip-39.jpg"><img src="images/ip-39.jpg" width="250" alt="Dr James Patrick Collins (about 1824-1847), painting"></a><br><sub>Dr James Patrick Collins (about 1824-1847), painting<br><i>Provincial Archives of New Brunswick, P110-225 (Irish Portal item 39)</i></sub></td>
-<td align="center" valign="top" width="33%"><a href="images/ip-18.jpg"><img src="images/ip-18.jpg" width="250" alt="Dr William Stenning Harding, who survived typhus in 1847 and served the island for decades"></a><br><sub>Dr William Stenning Harding, who survived typhus in 1847 and served the island for decades<br><i>Provincial Archives of New Brunswick, Irish Portal, item 18 (family photographs, PANB P774)</i></sub></td>
-<td align="center" valign="top" width="33%"><a href="images/ip-38.jpg"><img src="images/ip-38.jpg" width="250" alt="The light keeper&#x27;s home, where Dr Collins died in July 1847"></a><br><sub>The light keeper&#x27;s home, where Dr Collins died in July 1847<br><i>Provincial Archives of New Brunswick, Irish Portal item 38 (HW205)</i></sub></td>
+<td align="center" valign="top" width="33%"><img src="images/ip-39.jpg" width="250" alt="Dr James Patrick Collins (about 1824-1847), painting"><br><sub>Dr James Patrick Collins (about 1824-1847), painting<br><i>Provincial Archives of New Brunswick, P110-225 (Irish Portal item 39)</i></sub></td>
+<td align="center" valign="top" width="33%"><img src="images/ip-18.jpg" width="250" alt="Dr William Stenning Harding, who survived typhus in 1847 and served the island for decades"><br><sub>Dr William Stenning Harding, who survived typhus in 1847 and served the island for decades<br><i>Provincial Archives of New Brunswick, Irish Portal, item 18 (family photographs, PANB P774)</i></sub></td>
+<td align="center" valign="top" width="33%"><img src="images/ip-38.jpg" width="250" alt="The light keeper&#x27;s home, where Dr Collins died in July 1847"><br><sub>The light keeper&#x27;s home, where Dr Collins died in July 1847<br><i>Provincial Archives of New Brunswick, Irish Portal item 38 (HW205)</i></sub></td>
 </tr>
 </table>
 
@@ -149,8 +149,8 @@ In 1931 the island's schoolteacher, [Jean MacCallum](../16-biographies/jean-macc
 
 ## After 1847: rebuilding plans
 
-<p align="center"><a href="images/ip-62.jpg"><img src="images/ip-62.jpg" width="640" alt="John Cunningham, plan no. 1 for a new quarantine station, 26 January 1848"></a><br>
-<sub><b>John Cunningham, plan no. 1 for a new quarantine station, 26 January 1848.</b> Provincial Archives of New Brunswick, MC90 John Cunningham fonds (Irish Portal item 62). <a href="https://github.com/Partridge-island/partridge-island-media/blob/main/archives/panb-irish-portal/62_Item-07-1-MC90-New-Quarantine-Stn.-SJ-Plan-No.-1.-1848.01.26.jpg">Full resolution</a></sub></p>
+<p align="center"><img src="images/ip-62.jpg" width="640" alt="John Cunningham, plan no. 1 for a new quarantine station, 26 January 1848"><br>
+<sub><b>John Cunningham, plan no. 1 for a new quarantine station, 26 January 1848.</b> Provincial Archives of New Brunswick, MC90 John Cunningham fonds (Irish Portal item 62). Full resolution available on request</sub></p>
 
 
 Perley and Harding pressed for a proper station. The Saint John architect **John Cunningham**, a native of Londonderry, drew plans in January 1848 for a fever hospital, a superintendent's house, an office, stores and quarters.[^dp05][^nbm]
@@ -165,9 +165,9 @@ The station stayed in use for almost a century more. In the 1890s, more than 78,
 
 <table>
 <tr>
-<td align="center" valign="top" width="33%"><a href="images/p60-141.1.jpg"><img src="images/p60-141.1.jpg" width="250" alt="Partridge Island quarantine buildings, 1915"></a><br><sub>Partridge Island quarantine buildings, 1915<br><i>Provincial Archives of New Brunswick, P60-141.1</i></sub></td>
-<td align="center" valign="top" width="33%"><a href="images/p60-141.3.jpg"><img src="images/p60-141.3.jpg" width="250" alt="Partridge Island quarantine buildings, 1915"></a><br><sub>Partridge Island quarantine buildings, 1915<br><i>Provincial Archives of New Brunswick, P60-141.3</i></sub></td>
-<td align="center" valign="top" width="33%"><a href="images/p116-187.jpg"><img src="images/p116-187.jpg" width="250" alt="Part of the hospital buildings on Partridge Island"></a><br><sub>Part of the hospital buildings on Partridge Island<br><i>Provincial Archives of New Brunswick, P116-187</i></sub></td>
+<td align="center" valign="top" width="33%"><img src="images/p60-141.1.jpg" width="250" alt="Partridge Island quarantine buildings, 1915"><br><sub>Partridge Island quarantine buildings, 1915<br><i>Provincial Archives of New Brunswick, P60-141.1</i></sub></td>
+<td align="center" valign="top" width="33%"><img src="images/p60-141.3.jpg" width="250" alt="Partridge Island quarantine buildings, 1915"><br><sub>Partridge Island quarantine buildings, 1915<br><i>Provincial Archives of New Brunswick, P60-141.3</i></sub></td>
+<td align="center" valign="top" width="33%"><img src="images/p116-187.jpg" width="250" alt="Part of the hospital buildings on Partridge Island"><br><sub>Part of the hospital buildings on Partridge Island<br><i>Provincial Archives of New Brunswick, P116-187</i></sub></td>
 </tr>
 </table>
 
@@ -176,17 +176,17 @@ By 1939 the station's buildings belonged to the federal Department of National H
 
 <table>
 <tr>
-<td align="center" valign="top" width="33%"><a href="images/p116-11.jpg"><img src="images/p116-11.jpg" width="250" alt="The wharf at Partridge Island, 14 August 1930"></a><br><sub>The wharf at Partridge Island, 14 August 1930<br><i>Provincial Archives of New Brunswick, P116-11</i></sub></td>
-<td align="center" valign="top" width="33%"><a href="images/p116-2.jpg"><img src="images/p116-2.jpg" width="250" alt="Partridge Island and the breakwater, 14 August 1930"></a><br><sub>Partridge Island and the breakwater, 14 August 1930<br><i>Provincial Archives of New Brunswick, P116-2</i></sub></td>
-<td align="center" valign="top" width="33%"><a href="images/p225-4771.jpg"><img src="images/p225-4771.jpg" width="250" alt="Quarantine station building, colour slide, 1980s"></a><br><sub>Quarantine station building, colour slide, 1980s<br><i>Provincial Archives of New Brunswick, P225-4771</i></sub></td>
+<td align="center" valign="top" width="33%"><img src="images/p116-11.jpg" width="250" alt="The wharf at Partridge Island, 14 August 1930"><br><sub>The wharf at Partridge Island, 14 August 1930<br><i>Provincial Archives of New Brunswick, P116-11</i></sub></td>
+<td align="center" valign="top" width="33%"><img src="images/p116-2.jpg" width="250" alt="Partridge Island and the breakwater, 14 August 1930"><br><sub>Partridge Island and the breakwater, 14 August 1930<br><i>Provincial Archives of New Brunswick, P116-2</i></sub></td>
+<td align="center" valign="top" width="33%"><img src="images/p225-4771.jpg" width="250" alt="Quarantine station building, colour slide, 1980s"><br><sub>Quarantine station building, colour slide, 1980s<br><i>Provincial Archives of New Brunswick, P225-4771</i></sub></td>
 </tr>
 </table>
 
 
 ## The 1854 cholera ship
 
-<p align="center"><a href="images/rs-1854-blanche.jpg"><img src="images/rs-1854-blanche.jpg" width="640" alt="Dr Harding&#x27;s daily report on the emigrants landed from the cholera ship Blanche, Partridge Island, 24 April 1854"></a><br>
-<sub><b>Dr Harding&#x27;s daily report on the emigrants landed from the cholera ship Blanche, Partridge Island, 24 April 1854.</b> Provincial Archives of New Brunswick, RS555 B1c2a, F16226 frame 0106. <a href="https://github.com/Partridge-island/partridge-island-media/blob/main/archives/panb-rs555/B1c2a_Partridge_Island_Correspondence_1846-54/RS555_F16226_0106.jpg">Full resolution</a></sub></p>
+<p align="center"><img src="images/rs-1854-blanche.jpg" width="640" alt="Dr Harding&#x27;s daily report on the emigrants landed from the cholera ship Blanche, Partridge Island, 24 April 1854"><br>
+<sub><b>Dr Harding&#x27;s daily report on the emigrants landed from the cholera ship Blanche, Partridge Island, 24 April 1854.</b> Provincial Archives of New Brunswick, RS555 B1c2a, F16226 frame 0106. Full resolution available on request</sub></p>
 
 
 In April 1854 the emigrant ship *Blanche* reached Saint John with cholera aboard. On 20 April the mayor, James Olive, telegraphed the provincial secretary: "Cholera at the Island. Black Ball Line 34 deaths 10 cases at present want one hundred pounds."[^chol54] The telegram does not name the ship. Dr Harding's own letter says he inspected the *Blanche*, from Liverpool, on 20 April and found that "Asiatic Cholera" and choleric diarrhoea had killed 35 passengers on the voyage, so the telegram's "34 deaths" were at sea.[^chol54] That the *Blanche* sailed for the Black Ball Line still needs checking.
@@ -232,17 +232,11 @@ The [RS555 page](rs555-records.md#what-the-records-say) has transcriptions and s
 [^nbm]: John Cunningham drawings, 1848, New Brunswick Museum; PANB MC90. See [site records](../06-buildings-and-foundations/site-records-and-plans.md), section 3.2.
 [^plans]: [Site records and plans](../06-buildings-and-foundations/site-records-and-plans.md), section 3.3 (R. C. John Dunn and the 1899 hospital).
 [^tj1924]: *Telegraph-Journal*, 19 July 1924, p. 14.
-[^yf31]: Jean A. MacCallum, "The Yellow Flag," *Evening Times-Globe*, 29 April 1931, p. 6, with the sidebar "Where Dr. Patrick Collins Died, a Martyr to Duty": <https://www.newspapers.com/image/1111892571/>. [Transcript](https://github.com/Partridge-island/partridge-island-research/blob/main/sources/newspaper-transcripts/1931/1931-04-29_timesglobe_p6.md) in the research repository. Quoted briefly; copyright unverified.
-[^rom31]: Jean A. MacCallum, "A Romance of Days Gone By," *Evening Times-Globe*, 29 May 1931, p. 6: <https://www.newspapers.com/image/1112188933/>. [Transcript](https://github.com/Partridge-island/partridge-island-research/blob/main/sources/newspaper-transcripts/1931/1931-05-29_timesglobe_p6.md).
+[^yf31]: Jean A. MacCallum, "The Yellow Flag," *Evening Times-Globe*, 29 April 1931, p. 6, with the sidebar "Where Dr. Patrick Collins Died, a Martyr to Duty": <https://www.newspapers.com/image/1111892571/>. Transcript (collection archive) in the research repository. Quoted briefly; copyright unverified.
+[^rom31]: Jean A. MacCallum, "A Romance of Days Gone By," *Evening Times-Globe*, 29 May 1931, p. 6: <https://www.newspapers.com/image/1112188933/>. Transcript (collection archive).
 [^dnd]: LAC war diary, 3rd (NB) Coast Brigade, Sept 1939 (T-16438, image 660). See [the war diary](../05-military-defences/war-diary-1939-1941.md).
 [^ip735]: *New Brunswick Courier*, 6 November 1847, as transcribed by PANB, Irish Portal newspaper database, item 735: https://archives2.gnb.ca/Irish/Databases/Newspapers/ArticleViewer.aspx?culture=en-CA&file=735
 [^ip717]: *New Brunswick Courier*, 11 September 1847, PANB Irish Portal newspaper database, item 717: https://archives2.gnb.ca/Irish/Databases/Newspapers/ArticleViewer.aspx?culture=en-CA&file=717
 [^acc47]: Mayor J. R. Partelow to F. P. Robinson, 22 November 1847 (copy), PANB RS555 B1c2b, F16226 frames 0132–0134. See [The doctors of 1847](rs555-records.md#the-doctors-of-1847).
 
 [^tg13h]: *Saint John Evening Times-Globe*, 13 Oct 1927, p. 20, "Helped to Nurse the Sick on Island / Mother of M. L. Harrison One of the Band of 1847": <https://www.newspapers.com/image/1111917840/> (Newspapers.com opens for subscribers).
-
-
----
-
-<p align="center"><a href="../02-light-station-and-fog-alarm/README.md">← 2. Light Station &amp; Fog Alarm</a> &nbsp;·&nbsp; <a href="../README.md#contents">Contents</a> &nbsp;·&nbsp; <a href="../04-cemeteries-and-memorials/README.md">4. Cemeteries &amp; Memorials →</a></p>
-

@@ -1,7 +1,7 @@
 # WWII construction and the 19th-century cemetery
 
-<p align="center"><a href="images/aer41s.jpg"><img src="images/aer41s.jpg" width="100%" alt="The island from the air, 1941, looking south"></a><br>
-<sub><b>The island from the air, 1941, looking south.</b> Directorate of History and Heritage (DND), 112.3A4 (D2), 1941; copy as reproduced in McDonald 1978 (use to be confirmed). <a href="https://github.com/Partridge-island/partridge-island-media/blob/main/images/aerials/1941_DHH_112-3A4-D2_aerial_looking_south_mrs388_fig5.jpg">Full resolution</a></sub></p>
+<p align="center"><img src="images/aer41s.jpg" width="100%" alt="The island from the air, 1941, looking south"><br>
+<sub><b>The island from the air, 1941, looking south.</b> Directorate of History and Heritage (DND), 112.3A4 (D2), 1941; copy as reproduced in McDonald 1978 (use to be confirmed). Full resolution available on request</sub></p>
 
 
 **This research report asks when the Second World War battery was built on Partridge Island, and whether anyone at the time reported graves being disturbed.** It was compiled in November 2026 from the Saint John newspapers of 1939–46, government and archival records, Hansard and published histories. It was first shared as a PDF and is given here as a web page.
@@ -276,7 +276,7 @@ Peter D. Murphy (b. 1963) is a historian and genealogist from Saint John. In 199
 
 - Ruby Cusack's columns on *Together in Exile* ([issue 10](https://www.rubycusack.com/issue10.html)) and *Poor Ignorant Children* ([issue 70](https://www.rubycusack.com/issue70.html); the site has a bot check). The publisher's blurb says *Books Ireland* judged *Poor Ignorant Children* "worthy of a gold medal."
 - CBC on *As the Cedars Grow* (link above). No obituary was found, and nothing suggests he has died. No CBC piece on his Famine work was found.
-- His thesis and the summary research give a public e-mail address (kept in the private working notes, not repeated here). Asking him directly is the fastest way to find out whether his later books say anything about the cemeteries or the WWII works.
+- His thesis and the summary research give a public e-mail address (not repeated here). Asking him directly is the fastest way to find out whether his later books say anything about the cemeteries or the WWII works.
 
 ## How to Request Records
 
@@ -303,10 +303,3 @@ Peter D. Murphy (b. 1963) is a historian and genealogist from Saint John. In 199
 - The DFO 2004 environmental study and the official FCSI entry (site 03922001, unconfirmed).
 - The unread Newspapers.com hits from the fog alarm pass (1939–46).
 - PANB P408 (Peter Murphy collection): its extent and finding aid. Also, where the Woods orphan-asylum ledger and the Somerville almshouse ledgers are now.
-
-
-
----
-
-<p align="center"><a href="README.md">↑ Cemeteries &amp; Memorials</a> &nbsp;·&nbsp; <a href="../03-quarantine-station-and-1847/README.md">← 3. Quarantine Station &amp; 1847</a> &nbsp;·&nbsp; <a href="../README.md#contents">Contents</a> &nbsp;·&nbsp; <a href="../05-military-defences/README.md">5. Military Defences →</a></p>
-

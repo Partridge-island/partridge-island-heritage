@@ -1,7 +1,7 @@
 # 2. Light Station & Fog Alarm
 
-<p align="center"><a href="images/p210-1745.jpg"><img src="images/p210-1745.jpg" width="420" alt="The old wooden lighthouse, about 1900-1915"></a><br>
-<sub><b>The old wooden lighthouse, about 1900-1915.</b> Provincial Archives of New Brunswick, P210-1745. <a href="https://github.com/Partridge-island/partridge-island-media/blob/main/archives/panb-images/PANB_P210-1745.jpg">Full resolution</a></sub></p>
+<p align="center"><img src="images/p210-1745.jpg" width="420" alt="The old wooden lighthouse, about 1900-1915"><br>
+<sub><b>The old wooden lighthouse, about 1900-1915.</b> Provincial Archives of New Brunswick, P210-1745. Full resolution available on request</sub></p>
 
 
 **A light has shown from Partridge Island since 1791, making it one of the oldest light stations in what is now Canada.** In 1859–60 a steam fog alarm was added, the first in British North America. For almost two hundred years keepers and their families lived beside the light, until the station was de-staffed in the late 1980s.
@@ -23,28 +23,28 @@ The island has had several towers on its summit. They are listed here as far as 
 
 The earliest pictures of the light are a chart and an engraving. The coastal view on the 1848 Admiralty chart marks the "Fog Bell", the "Lighthouse" and the "Flagstaff". The 1871 *Canadian Illustrated News* engraving shows the tower above the station buildings.
 
-<p align="center"><a href="images/adm1848-profile.jpg"><img src="images/adm1848-profile.jpg" width="640" alt="The island as a sailor saw it on approach in the 1840s: &quot;Fog Bell&quot;, &quot;Lighthouse&quot; and &quot;Flagstaff&quot;, with the city of Saint John beyond. Coastal view printed on Admiralty Chart 1551"></a><br>
-<sub><b>The island as a sailor saw it on approach in the 1840s: &quot;Fog Bell&quot;, &quot;Lighthouse&quot; and &quot;Flagstaff&quot;, with the city of Saint John beyond. Coastal view printed on Admiralty Chart 1551.</b> UK Hydrographic Office, Admiralty Chart 1551 (public domain), via Wikimedia Commons; detail. <a href="https://github.com/Partridge-island/partridge-island-media/blob/main/images/famine-quarantine-art/1848_Admiralty_Chart_1551_detail_coastal_view.jpg">Full resolution</a></sub></p>
+<p align="center"><img src="images/adm1848-profile.jpg" width="640" alt="The island as a sailor saw it on approach in the 1840s: &quot;Fog Bell&quot;, &quot;Lighthouse&quot; and &quot;Flagstaff&quot;, with the city of Saint John beyond. Coastal view printed on Admiralty Chart 1551"><br>
+<sub><b>The island as a sailor saw it on approach in the 1840s: &quot;Fog Bell&quot;, &quot;Lighthouse&quot; and &quot;Flagstaff&quot;, with the city of Saint John beyond. Coastal view printed on Admiralty Chart 1551.</b> UK Hydrographic Office, Admiralty Chart 1551 (public domain), via Wikimedia Commons; detail. Full resolution available on request</sub></p>
 
 
-<p align="center"><a href="images/cin1871.jpg"><img src="images/cin1871.jpg" width="640" alt="&quot;Partridge Island, Harbour of St. John, N.B.&quot; Wood engraving from a sketch by Albert J. Hill, Canadian Illustrated News, 28 January 1871, p. 52. The lighthouse, flagstaff and station buildings on the island, the bar beacon in the channel"></a><br>
-<sub><b>&quot;Partridge Island, Harbour of St. John, N.B.&quot; Wood engraving from a sketch by Albert J. Hill, Canadian Illustrated News, 28 January 1871, p. 52. The lighthouse, flagstaff and station buildings on the island, the bar beacon in the channel.</b> Canadian Illustrated News, vol. 3 no. 4 (public domain), scan from Canadiana (oocihm.8_06230_65); also listed by Library and Archives Canada, CIN item 4293. <a href="https://github.com/Partridge-island/partridge-island-media/blob/main/images/famine-quarantine-art/1871-01-28_CIN_p52_Partridge_Island_Albert_J_Hill.jpg">Full resolution</a></sub></p>
+<p align="center"><img src="images/cin1871.jpg" width="640" alt="&quot;Partridge Island, Harbour of St. John, N.B.&quot; Wood engraving from a sketch by Albert J. Hill, Canadian Illustrated News, 28 January 1871, p. 52. The lighthouse, flagstaff and station buildings on the island, the bar beacon in the channel"><br>
+<sub><b>&quot;Partridge Island, Harbour of St. John, N.B.&quot; Wood engraving from a sketch by Albert J. Hill, Canadian Illustrated News, 28 January 1871, p. 52. The lighthouse, flagstaff and station buildings on the island, the bar beacon in the channel.</b> Canadian Illustrated News, vol. 3 no. 4 (public domain), scan from Canadiana (oocihm.8_06230_65); also listed by Library and Archives Canada, CIN item 4293. Full resolution available on request</sub></p>
 
 
 <table>
 <tr>
-<td align="center" valign="top" width="33%"><a href="images/p193-34.jpg"><img src="images/p193-34.jpg" width="250" alt="Partridge Island from the breakwater, about 1895-1898, with the lighthouse at the summit"></a><br><sub>Partridge Island from the breakwater, about 1895-1898, with the lighthouse at the summit<br><i>Provincial Archives of New Brunswick, P193-34</i></sub></td>
-<td align="center" valign="top" width="33%"><a href="images/p210-3147.jpg"><img src="images/p210-3147.jpg" width="250" alt="Lighthouse and station buildings on the rocks, about 1900-1915"></a><br><sub>Lighthouse and station buildings on the rocks, about 1900-1915<br><i>Provincial Archives of New Brunswick, P210-3147</i></sub></td>
-<td align="center" valign="top" width="33%"><a href="images/p116-75.jpg"><img src="images/p116-75.jpg" width="250" alt="The lighthouse on its hill, August 1937"></a><br><sub>The lighthouse on its hill, August 1937<br><i>Provincial Archives of New Brunswick, P116-75</i></sub></td>
+<td align="center" valign="top" width="33%"><img src="images/p193-34.jpg" width="250" alt="Partridge Island from the breakwater, about 1895-1898, with the lighthouse at the summit"><br><sub>Partridge Island from the breakwater, about 1895-1898, with the lighthouse at the summit<br><i>Provincial Archives of New Brunswick, P193-34</i></sub></td>
+<td align="center" valign="top" width="33%"><img src="images/p210-3147.jpg" width="250" alt="Lighthouse and station buildings on the rocks, about 1900-1915"><br><sub>Lighthouse and station buildings on the rocks, about 1900-1915<br><i>Provincial Archives of New Brunswick, P210-3147</i></sub></td>
+<td align="center" valign="top" width="33%"><img src="images/p116-75.jpg" width="250" alt="The lighthouse on its hill, August 1937"><br><sub>The lighthouse on its hill, August 1937<br><i>Provincial Archives of New Brunswick, P116-75</i></sub></td>
 </tr>
 </table>
 
 
 <table>
 <tr>
-<td align="center" valign="top" width="33%"><a href="images/p116-185.jpg"><img src="images/p116-185.jpg" width="250" alt="A lighthouse under construction on Partridge Island (date not recorded)"></a><br><sub>A lighthouse under construction on Partridge Island (date not recorded)<br><i>Provincial Archives of New Brunswick, P116-185</i></sub></td>
-<td align="center" valign="top" width="33%"><a href="images/p116-250.jpg"><img src="images/p116-250.jpg" width="250" alt="Partridge Island lighthouse, 1963 (the concrete tower lit in 1960)"></a><br><sub>Partridge Island lighthouse, 1963 (the concrete tower lit in 1960)<br><i>Provincial Archives of New Brunswick, P116-250</i></sub></td>
-<td align="center" valign="top" width="33%"><a href="images/p225-5370.jpg"><img src="images/p225-5370.jpg" width="250" alt="The lighthouse and keeper&#x27;s house, colour slide, 1985"></a><br><sub>The lighthouse and keeper&#x27;s house, colour slide, 1985<br><i>Provincial Archives of New Brunswick, P225-5370</i></sub></td>
+<td align="center" valign="top" width="33%"><img src="images/p116-185.jpg" width="250" alt="A lighthouse under construction on Partridge Island (date not recorded)"><br><sub>A lighthouse under construction on Partridge Island (date not recorded)<br><i>Provincial Archives of New Brunswick, P116-185</i></sub></td>
+<td align="center" valign="top" width="33%"><img src="images/p116-250.jpg" width="250" alt="Partridge Island lighthouse, 1963 (the concrete tower lit in 1960)"><br><sub>Partridge Island lighthouse, 1963 (the concrete tower lit in 1960)<br><i>Provincial Archives of New Brunswick, P116-250</i></sub></td>
+<td align="center" valign="top" width="33%"><img src="images/p225-5370.jpg" width="250" alt="The lighthouse and keeper&#x27;s house, colour slide, 1985"><br><sub>The lighthouse and keeper&#x27;s house, colour slide, 1985<br><i>Provincial Archives of New Brunswick, P225-5370</i></sub></td>
 </tr>
 </table>
 
@@ -70,17 +70,17 @@ The story of the steam fog alarm is more tangled than the plaque suggests.[^fog]
 
 <table>
 <tr>
-<td align="center" valign="top" width="33%"><a href="images/p116-241.jpg"><img src="images/p116-241.jpg" width="250" alt="The Partridge Island fog alarm, sketch attributed to J. C. Miles, about 1865"></a><br><sub>The Partridge Island fog alarm, sketch attributed to J. C. Miles, about 1865<br><i>Provincial Archives of New Brunswick, P116-241</i></sub></td>
-<td align="center" valign="top" width="33%"><a href="images/p4-3-48.jpg"><img src="images/p4-3-48.jpg" width="250" alt="&quot;Original fog horn, Partridge Island - St. John Harbor,&quot; 1878-1896"></a><br><sub>&quot;Original fog horn, Partridge Island - St. John Harbor,&quot; 1878-1896<br><i>Provincial Archives of New Brunswick, P4-3-48</i></sub></td>
-<td align="center" valign="top" width="33%"><a href="images/foghorn1898.jpg"><img src="images/foghorn1898.jpg" width="250" alt="&quot;Fog Horn, Partridge Island, with vessels lying outside of harbour for fair wind &amp; tide,&quot; 19 August 1898 (the photographer&#x27;s own caption)"></a><br><sub>&quot;Fog Horn, Partridge Island, with vessels lying outside of harbour for fair wind &amp; tide,&quot; 19 August 1898 (the photographer&#x27;s own caption)<br><i>Edwin Lester Brittain, Canadian Museum of History, PR2004-001.42.3-177 (CC BY-SA 4.0, via Wikimedia Commons)</i></sub></td>
+<td align="center" valign="top" width="33%"><img src="images/p116-241.jpg" width="250" alt="The Partridge Island fog alarm, sketch attributed to J. C. Miles, about 1865"><br><sub>The Partridge Island fog alarm, sketch attributed to J. C. Miles, about 1865<br><i>Provincial Archives of New Brunswick, P116-241</i></sub></td>
+<td align="center" valign="top" width="33%"><img src="images/p4-3-48.jpg" width="250" alt="&quot;Original fog horn, Partridge Island - St. John Harbor,&quot; 1878-1896"><br><sub>&quot;Original fog horn, Partridge Island - St. John Harbor,&quot; 1878-1896<br><i>Provincial Archives of New Brunswick, P4-3-48</i></sub></td>
+<td align="center" valign="top" width="33%"><img src="images/foghorn1898.jpg" width="250" alt="&quot;Fog Horn, Partridge Island, with vessels lying outside of harbour for fair wind &amp; tide,&quot; 19 August 1898 (the photographer&#x27;s own caption)"><br><sub>&quot;Fog Horn, Partridge Island, with vessels lying outside of harbour for fair wind &amp; tide,&quot; 19 August 1898 (the photographer&#x27;s own caption)<br><i>Edwin Lester Brittain, Canadian Museum of History, PR2004-001.42.3-177 (CC BY-SA 4.0, via Wikimedia Commons)</i></sub></td>
 </tr>
 </table>
 
 
 The Historic Sites and Monuments Board of Canada plaque, designated in 1925, calls the 1859 alarm "the first steam fog horn ever constructed or operated in the world."[^fog]
 
-<p align="center"><a href="images/p93-sj-190.jpg"><img src="images/p93-sj-190.jpg" width="340" alt="Historic Sites and Monuments Board of Canada plaque: &quot;First Steam Fog Horn&quot;"></a><br>
-<sub><b>Historic Sites and Monuments Board of Canada plaque: &quot;First Steam Fog Horn&quot;.</b> Provincial Archives of New Brunswick, P93-SJ-190. <a href="https://github.com/Partridge-island/partridge-island-media/blob/main/archives/panb-images/PANB_P93-SJ-190.jpg">Full resolution</a></sub></p>
+<p align="center"><img src="images/p93-sj-190.jpg" width="340" alt="Historic Sites and Monuments Board of Canada plaque: &quot;First Steam Fog Horn&quot;"><br>
+<sub><b>Historic Sites and Monuments Board of Canada plaque: &quot;First Steam Fog Horn&quot;.</b> Provincial Archives of New Brunswick, P93-SJ-190. Full resolution available on request</sub></p>
 
 
 > [!NOTE]
@@ -95,7 +95,7 @@ Her article "Our Friend, The Fog-horn" (16 June 1931) gives the fog signal's his
 - **Foulis's career.** She lists him as surgeon, chemist, portrait-painter, civil engineer, lecturer, foundryman and inventor, and gives his Mechanics' Institute work, the county surveyorship of 1822, a night school of 1838 and a gas apparatus of 1852. For the fog alarm, "for five years he urged the government to give it a trial on Partridge Island," and when it was placed there in 1859 "by another man it took five more years to persuade them to recognize his claim."
 - **The Miles painting.** "Probably the only existing picture of the original building is a painting by Miles, which hangs in the home of Walter Allison, at Rothesay."
 - **The Customs tablet.** "In recent years a tablet has been placed on the Customs building, Prince William street, honoring Robert Foulis as inventor of the fog-horn" (the tablet was unveiled 28 August 1928, according to a 1949 report).
-- **The 1931 diesels.** "This year the old boilers have been replaced by modern diesel engines, and the building remodelled, but the tone has been changed very little, and the timing not at all." This does not fit the usual date of the diesel diaphone, 1954; see the research report.
+- **The 1931 diesels.** MacCallum reported in 1931 that the old steam boilers were replaced with diesel engines and the building remodelled, while keeping the familiar tone and timing. This does not fit the usual date of the diesel diaphone, 1954; see the research report.
 - **Recognising the signal.** The master of a ship knows it is Partridge Island and not another station "by the length of the blasts, and the number of seconds between them."
 
 ## Diaphones, fire and silence
@@ -111,8 +111,8 @@ Her article "Our Friend, The Fog-horn" (16 June 1931) gives the fog signal's his
 
 The electronic horn kept sounding for about a decade after the last keepers left.[^fog]
 
-<p align="center"><a href="images/p110-834.jpg"><img src="images/p110-834.jpg" width="640" alt="Partridge Island and the fog alarm (date not recorded)"></a><br>
-<sub><b>Partridge Island and the fog alarm (date not recorded).</b> Provincial Archives of New Brunswick, P110-834. <a href="https://github.com/Partridge-island/partridge-island-media/blob/main/archives/panb-images/PANB_P110-834.jpg">Full resolution</a></sub></p>
+<p align="center"><img src="images/p110-834.jpg" width="640" alt="Partridge Island and the fog alarm (date not recorded)"><br>
+<sub><b>Partridge Island and the fog alarm (date not recorded).</b> Provincial Archives of New Brunswick, P110-834. Full resolution available on request</sub></p>
 
 
 ## The keepers
@@ -185,11 +185,5 @@ A petition to protect the tower under the Heritage Lighthouse Protection Act did
 [^records]: Canadian Coast Guard List of Lights; *Canada Gazette*, 22 Aug 2015. See [site records](../06-buildings-and-foundations/site-records-and-plans.md), Key finding 5-6.
 [^psae]: "Ralph Allen Eldridge," 2024 Public Service Award of Excellence, Government of Canada, https://www.canada.ca/en/government/publicservice/workforce/awards-recognition-special-events/public-service-award-excellence/public-service-award-excellence-2024.html. Green's Point and Machias Seal Island keeper lists: https://www.lighthousefriends.com/light.asp?ID=1024 and https://www.lighthousefriends.com/light.asp?ID=1371.
 [^cbc17]: "Get a tour of Saint John's abandoned, historic Partridge Island," CBC News, 28 July 2017, https://www.cbc.ca/news/canada/new-brunswick/get-a-tour-of-saint-john-s-abandoned-historic-partridge-island-1.4223873.
-[^fog31]: Jean A. MacCallum, "Our Friend, The Fog-horn," *Evening Times-Globe*, 16 June 1931, p. 6: <https://www.newspapers.com/image/1112205427/>. [Transcript](https://github.com/Partridge-island/partridge-island-research/blob/main/sources/newspaper-transcripts/1931/1931-06-16_timesglobe_p6.md) in the research repository; copyright unverified.
+[^fog31]: Jean A. MacCallum, "Our Friend, The Fog-horn," *Evening Times-Globe*, 16 June 1931, p. 6: <https://www.newspapers.com/image/1112205427/>. Transcript (collection archive) in the research repository; copyright unverified.
 [^foulisd]: Jean Sweet, "In My Opinion: Partridge Island's real history isn't military," *Evening Times-Globe*, 12 March 1968, p. 5: <https://www.newspapers.com/image/1113651403/>. The 1931 and 1956 articles are listed on her [biography page](../16-biographies/jean-maccallum.md#everything-she-wrote-about-the-island).
-
-
----
-
-<p align="center"><a href="../01-the-island/README.md">← 1. The Island</a> &nbsp;·&nbsp; <a href="../README.md#contents">Contents</a> &nbsp;·&nbsp; <a href="../03-quarantine-station-and-1847/README.md">3. Quarantine Station &amp; 1847 →</a></p>
-

@@ -1,7 +1,7 @@
 # 4. Cemeteries & Memorials
 
-<p align="center"><a href="images/p116-258.jpg"><img src="images/p116-258.jpg" width="420" alt="The Celtic Cross in 1927, with the inscription visible at the base"></a><br>
-<sub><b>The Celtic Cross in 1927, with the inscription visible at the base.</b> Provincial Archives of New Brunswick, P116-258. <a href="https://github.com/Partridge-island/partridge-island-media/blob/main/archives/panb-images/PANB_P116-258.jpg">Full resolution</a></sub></p>
+<p align="center"><img src="images/p116-258.jpg" width="420" alt="The Celtic Cross in 1927, with the inscription visible at the base"><br>
+<sub><b>The Celtic Cross in 1927, with the inscription visible at the base.</b> Provincial Archives of New Brunswick, P116-258. Full resolution available on request</sub></p>
 
 
 **Partridge Island holds the graves of people who died in quarantine over more than a century, most of them unmarked.** The largest number are Irish emigrants who died of typhus in 1847. A Celtic Cross raised in 1927 stands over the burial grounds, with later memorials to the Protestant, Catholic and Jewish dead.
@@ -51,8 +51,8 @@ The full comparison, with what each number may be counting, is on **[How many ar
 
 ## The 1847 O'Keleher plan
 
-<p align="center"><a href="images/p110-257.jpg"><img src="images/p110-257.jpg" width="640" alt="Thomas O&#x27;Keleher, &quot;Plan of Partridge Island and the Site of the Works Thereon,&quot; Crown Land Office, 6 October 1847. It marks the grave yard and the 1847 pits 1 and 2 at the west end"></a><br>
-<sub><b>Thomas O&#x27;Keleher, &quot;Plan of Partridge Island and the Site of the Works Thereon,&quot; Crown Land Office, 6 October 1847. It marks the grave yard and the 1847 pits 1 and 2 at the west end.</b> Original: New Brunswick Museum. Copy: Provincial Archives of New Brunswick, P110-257 (credit wording to be confirmed with the NBM). <a href="https://github.com/Partridge-island/partridge-island-media/blob/main/archives/panb-images/PANB_P110-257.jpg">Full resolution</a></sub></p>
+<p align="center"><img src="images/p110-257.jpg" width="640" alt="Thomas O&#x27;Keleher, &quot;Plan of Partridge Island and the Site of the Works Thereon,&quot; Crown Land Office, 6 October 1847. It marks the grave yard and the 1847 pits 1 and 2 at the west end"><br>
+<sub><b>Thomas O&#x27;Keleher, &quot;Plan of Partridge Island and the Site of the Works Thereon,&quot; Crown Land Office, 6 October 1847. It marks the grave yard and the 1847 pits 1 and 2 at the west end.</b> Original: New Brunswick Museum. Copy: Provincial Archives of New Brunswick, P110-257 (credit wording to be confirmed with the NBM). Full resolution available on request</sub></p>
 
 
 On **6 October 1847**, by order of the Surveyor General, Thomas Baillie, the Saint John deputy surveyor **Thomas O'Keleher** (also spelled Kelleher) drew a "Plan of Partridge Island and the Site of the Works Thereon." It shows the station buildings, survey bearings, the **"Grave yard,"** and two 1847 burial **pits, numbered 1 and 2**, at the west end of the island.[^ok]
@@ -65,9 +65,9 @@ On **6 October 1847**, by order of the Surveyor General, Thomas Baillie, the Sai
 
 <table>
 <tr>
-<td align="center" valign="top" width="33%"><a href="images/p116-260.jpg"><img src="images/p116-260.jpg" width="250" alt="Crowd at the base of the Celtic Cross at its dedication, 1927"></a><br><sub>Crowd at the base of the Celtic Cross at its dedication, 1927<br><i>Provincial Archives of New Brunswick, P116-260</i></sub></td>
-<td align="center" valign="top" width="33%"><a href="images/p110-202.jpg"><img src="images/p110-202.jpg" width="250" alt="The Celtic Cross raised on Partridge Island, 1927"></a><br><sub>The Celtic Cross raised on Partridge Island, 1927<br><i>Provincial Archives of New Brunswick, P110-202</i></sub></td>
-<td align="center" valign="top" width="33%"><a href="images/p341-157.jpg"><img src="images/p341-157.jpg" width="250" alt="The Cross commemorating Irish immigrants, about 1927"></a><br><sub>The Cross commemorating Irish immigrants, about 1927<br><i>Provincial Archives of New Brunswick, P341-157</i></sub></td>
+<td align="center" valign="top" width="33%"><img src="images/p116-260.jpg" width="250" alt="Crowd at the base of the Celtic Cross at its dedication, 1927"><br><sub>Crowd at the base of the Celtic Cross at its dedication, 1927<br><i>Provincial Archives of New Brunswick, P116-260</i></sub></td>
+<td align="center" valign="top" width="33%"><img src="images/p110-202.jpg" width="250" alt="The Celtic Cross raised on Partridge Island, 1927"><br><sub>The Celtic Cross raised on Partridge Island, 1927<br><i>Provincial Archives of New Brunswick, P110-202</i></sub></td>
+<td align="center" valign="top" width="33%"><img src="images/p341-157.jpg" width="250" alt="The Cross commemorating Irish immigrants, about 1927"><br><sub>The Cross commemorating Irish immigrants, about 1927<br><i>Provincial Archives of New Brunswick, P341-157</i></sub></td>
 </tr>
 </table>
 
@@ -81,9 +81,9 @@ Read more: **[The Celtic Cross →](celtic-cross.md)** (timeline, height, the 19
 
 <table>
 <tr>
-<td align="center" valign="top" width="33%"><a href="images/p116-73.jpg"><img src="images/p116-73.jpg" width="250" alt="A gathering at the Cross in honour of the Irish dead, September 1936"></a><br><sub>A gathering at the Cross in honour of the Irish dead, September 1936<br><i>Provincial Archives of New Brunswick, P116-73</i></sub></td>
-<td align="center" valign="top" width="33%"><a href="images/p116-245.jpg"><img src="images/p116-245.jpg" width="250" alt="Visitors at the base of the Celtic Cross, 1963"></a><br><sub>Visitors at the base of the Celtic Cross, 1963<br><i>Provincial Archives of New Brunswick, P116-245</i></sub></td>
-<td align="center" valign="top" width="33%"><a href="images/cross-modern.jpg"><img src="images/cross-modern.jpg" width="250" alt="The Celtic Cross today, on the high ground of the island"></a><br><sub>The Celtic Cross today, on the high ground of the island<br><i>Photo: Ian Mackenzie, 17 March 2006 (CC BY 2.0, via Wikimedia Commons)</i></sub></td>
+<td align="center" valign="top" width="33%"><img src="images/p116-73.jpg" width="250" alt="A gathering at the Cross in honour of the Irish dead, September 1936"><br><sub>A gathering at the Cross in honour of the Irish dead, September 1936<br><i>Provincial Archives of New Brunswick, P116-73</i></sub></td>
+<td align="center" valign="top" width="33%"><img src="images/p116-245.jpg" width="250" alt="Visitors at the base of the Celtic Cross, 1963"><br><sub>Visitors at the base of the Celtic Cross, 1963<br><i>Provincial Archives of New Brunswick, P116-245</i></sub></td>
+<td align="center" valign="top" width="33%"><img src="images/cross-modern.jpg" width="250" alt="The Celtic Cross today, on the high ground of the island"><br><sub>The Celtic Cross today, on the high ground of the island<br><i>Photo: Ian Mackenzie, 17 March 2006 (CC BY 2.0, via Wikimedia Commons)</i></sub></td>
 </tr>
 </table>
 
@@ -92,8 +92,8 @@ Read more: **[The Celtic Cross →](celtic-cross.md)** (timeline, height, the 19
 
 An earlier memorial to the Irish dead, put up in the 1890s, had decayed by the First World War.[^wiki] Memorials were placed in the 1980s and 1990s by the Saint John Jewish community (1985), the Partridge Island Research Project, Partridge Island & Harbour Heritage Inc. and the Loyal Orange Lodge (1994). PANB holds burial-site plans from 1983 and 1985.[^cat] Details: **[Graveyards and markers →](graveyards-and-markers.md)** and **[Other communities and other burials →](other-communities.md)**.
 
-<p align="center"><a href="images/p116-243.jpg"><img src="images/p116-243.jpg" width="640" alt="A group looking at a stone with a cross mounted on it, 1963"></a><br>
-<sub><b>A group looking at a stone with a cross mounted on it, 1963.</b> Provincial Archives of New Brunswick, P116-243. <a href="https://github.com/Partridge-island/partridge-island-media/blob/main/archives/panb-images/PANB_P116-243.jpg">Full resolution</a></sub></p>
+<p align="center"><img src="images/p116-243.jpg" width="640" alt="A group looking at a stone with a cross mounted on it, 1963"><br>
+<sub><b>A group looking at a stone with a cross mounted on it, 1963.</b> Provincial Archives of New Brunswick, P116-243. Full resolution available on request</sub></p>
 
 
 ## The Second World War and the graves
@@ -115,9 +115,3 @@ The full report is on its own page: **[WWII construction and the 19th-century ce
 [^wiki]: "Partridge Island (Saint John County)," Wikipedia. To be checked against primary sources.
 [^cat]: [Archives catalogue](../12-archive-and-sources/archives-catalogue.md): PANB P211\2\12519, P211\2\13531, P211\1\4612.
 [^ww2]: [WWII construction and the 19th-century cemetery](wwii-and-the-cemetery.md); LAC war diary T-16438 ([chapter 5](../05-military-defences/war-diary-1939-1941.md)); McDonald 1978, Parks Canada MRS 388 (cited only).
-
-
----
-
-<p align="center"><a href="../03-quarantine-station-and-1847/README.md">← 3. Quarantine Station &amp; 1847</a> &nbsp;·&nbsp; <a href="../README.md#contents">Contents</a> &nbsp;·&nbsp; <a href="../05-military-defences/README.md">5. Military Defences →</a></p>
-

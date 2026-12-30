@@ -1,7 +1,7 @@
 # David Laurence (Larry) MacLaren (1893 to 1960)
 
-<p align="center"><a href="images/p116-52.jpg"><img src="images/p116-52.jpg" width="760" alt="&quot;Larry MacLaren&#x27;s Dugout,&quot; 1923. The Provincial Archives title is kept here. The photograph shows a dugout-style room in the basement of David Laurence (Larry) MacLaren&#x27;s house at 101 Coburg Street, Saint John, not a structure on Partridge Island"></a><br>
-<sub><b>&quot;Larry MacLaren&#x27;s Dugout,&quot; 1923. The Provincial Archives title is kept here. The photograph shows a dugout-style room in the basement of David Laurence (Larry) MacLaren&#x27;s house at 101 Coburg Street, Saint John, not a structure on Partridge Island.</b> Provincial Archives of New Brunswick, P116-52. <a href="https://github.com/Partridge-island/partridge-island-media/blob/main/archives/panb-images/PANB_P116-52.jpg">Full resolution</a></sub></p>
+<p align="center"><img src="images/p116-52.jpg" width="760" alt="&quot;Larry MacLaren&#x27;s Dugout,&quot; 1923. The Provincial Archives title is kept here. The photograph shows a dugout-style room in the basement of David Laurence (Larry) MacLaren&#x27;s house at 101 Coburg Street, Saint John, not a structure on Partridge Island"><br>
+<sub><b>&quot;Larry MacLaren&#x27;s Dugout,&quot; 1923. The Provincial Archives title is kept here. The photograph shows a dugout-style room in the basement of David Laurence (Larry) MacLaren&#x27;s house at 101 Coburg Street, Saint John, not a structure on Partridge Island.</b> Provincial Archives of New Brunswick, P116-52. Full resolution available on request</sub></p>
 
 
 **A lieutenant of the siege battery that formed on Partridge Island in 1916, who lost a leg at Vimy Ridge, founded the Byng Boys' Club, and went on to be mayor of Saint John, a federal cabinet minister and Lieutenant-Governor of New Brunswick.**
@@ -42,8 +42,8 @@ In 1919 he founded the **Byng Boys' Club**, named after Julian Byng, who command
 
 The Provincial Archives holds a photograph titled **"Larry MacLaren's Dugout,"** dated 1923 (PANB P116-52). It shows a dugout-style room in the basement of MacLaren's house at **101 Coburg Street**. It is **not** a structure on Partridge Island.
 
-<p align="center"><a href="images/p116-52.jpg"><img src="images/p116-52.jpg" width="640" alt="&quot;Larry MacLaren&#x27;s Dugout,&quot; 1923. The Provincial Archives title is kept here. The photograph shows a dugout-style room in the basement of David Laurence (Larry) MacLaren&#x27;s house at 101 Coburg Street, Saint John, not a structure on Partridge Island"></a><br>
-<sub><b>&quot;Larry MacLaren&#x27;s Dugout,&quot; 1923. The Provincial Archives title is kept here. The photograph shows a dugout-style room in the basement of David Laurence (Larry) MacLaren&#x27;s house at 101 Coburg Street, Saint John, not a structure on Partridge Island.</b> Provincial Archives of New Brunswick, P116-52. <a href="https://github.com/Partridge-island/partridge-island-media/blob/main/archives/panb-images/PANB_P116-52.jpg">Full resolution</a></sub></p>
+<p align="center"><img src="images/p116-52.jpg" width="640" alt="&quot;Larry MacLaren&#x27;s Dugout,&quot; 1923. The Provincial Archives title is kept here. The photograph shows a dugout-style room in the basement of David Laurence (Larry) MacLaren&#x27;s house at 101 Coburg Street, Saint John, not a structure on Partridge Island"><br>
+<sub><b>&quot;Larry MacLaren&#x27;s Dugout,&quot; 1923. The Provincial Archives title is kept here. The photograph shows a dugout-style room in the basement of David Laurence (Larry) MacLaren&#x27;s house at 101 Coburg Street, Saint John, not a structure on Partridge Island.</b> Provincial Archives of New Brunswick, P116-52. Full resolution available on request</sub></p>
 
 
 In November 2026 a correspondent told the heritage group that her mother had worked as a maid for MacLaren at his Saint John residence when he held the viceregal post. By that account the "Second World War dugout" was in the basement, and he invited many of his Byng Boys' Club friends and other friends to play cards there. When the house was eventually torn down, he and K. C. (Kenneth Colin) Irving "contributed greatly" to building the current Presbyterian church. That account is an oral report from the child of a former staff member, not yet checked against a record. The Provincial Archives dates the photograph 1923, so the room more likely commemorated his First World War service than the Second; the two dates are left unresolved.[^oral][^panb]
@@ -84,9 +84,3 @@ The Heritage Resources collection includes two photographs of MacLaren in his ye
 [^oral]: Oral account from the child of a former member of MacLaren's household staff, communicated to the heritage group, November 2026. Not yet checked against a record.
 [^panb]: PANB P116-52, "Larry MacLaren's Dugout," 1923.
 [^tj1953]: "Members Of 6th Canadian Siege Battery Exchange Reminiscences At Reunion," *Telegraph-Journal*, 27 July 1953, p. 14.
-
-
----
-
-<p align="center"><a href="README.md">↑ Island Biographies</a> &nbsp;·&nbsp; <a href="../15-names/README.md">← 15. Names</a> &nbsp;·&nbsp; <a href="../README.md#contents">Contents</a></p>
-

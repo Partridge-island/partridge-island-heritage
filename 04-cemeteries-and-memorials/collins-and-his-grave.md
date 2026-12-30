@@ -1,7 +1,7 @@
 # Dr Collins and his grave
 
-<p align="center"><a href="images/p116-73.jpg"><img src="images/p116-73.jpg" width="420" alt="A gathering at the Cross in honour of the Irish dead, September 1936"></a><br>
-<sub><b>A gathering at the Cross in honour of the Irish dead, September 1936.</b> Provincial Archives of New Brunswick, P116-73. <a href="https://github.com/Partridge-island/partridge-island-media/blob/main/archives/panb-images/PANB_P116-73.jpg">Full resolution</a></sub></p>
+<p align="center"><img src="images/p116-73.jpg" width="420" alt="A gathering at the Cross in honour of the Irish dead, September 1936"><br>
+<sub><b>A gathering at the Cross in honour of the Irish dead, September 1936.</b> Provincial Archives of New Brunswick, P116-73. Full resolution available on request</sub></p>
 
 
 **Dr James Patrick Collins is named on the Celtic Cross, but he is not buried on the island.** He died of typhus in the keeper's house on 2 July 1847, aged 23, after volunteering to help the Health Officer. His body was taken to the mainland, and has been moved twice since.
@@ -33,9 +33,3 @@ At least one popular web retelling says Collins "was also buried" on the island.
 [^salt]: *Saltscapes*, 11 Mar 2021: <https://saltscapes.com/partridge-island/>.
 [^wood]: John Wood, "Partridge Island," 7 Nov 2012: <https://johnwood1946.wordpress.com/2012/11/07/partridge-island/>.
 [^tg11]: *Times-Globe*, 11 Oct 1927, p. 12: <https://www.newspapers.com/image/1111913292/>.
-
-
----
-
-<p align="center"><a href="README.md">↑ Cemeteries &amp; Memorials</a> &nbsp;·&nbsp; <a href="../03-quarantine-station-and-1847/README.md">← 3. Quarantine Station &amp; 1847</a> &nbsp;·&nbsp; <a href="../README.md#contents">Contents</a> &nbsp;·&nbsp; <a href="../05-military-defences/README.md">5. Military Defences →</a></p>
-

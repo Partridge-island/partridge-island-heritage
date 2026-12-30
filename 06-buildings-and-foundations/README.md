@@ -1,7 +1,7 @@
 # 6. Buildings & Foundations
 
-<p align="center"><a href="images/p116-248.jpg"><img src="images/p116-248.jpg" width="100%" alt="Buildings on Partridge Island, 1963"></a><br>
-<sub><b>Buildings on Partridge Island, 1963.</b> Provincial Archives of New Brunswick, P116-248. <a href="https://github.com/Partridge-island/partridge-island-media/blob/main/archives/panb-images/PANB_P116-248.jpg">Full resolution</a></sub></p>
+<p align="center"><img src="images/p116-248.jpg" width="100%" alt="Buildings on Partridge Island, 1963"><br>
+<sub><b>Buildings on Partridge Island, 1963.</b> Provincial Archives of New Brunswick, P116-248. Full resolution available on request</sub></p>
 
 
 **Over two centuries the island carried lighthouses, fog-alarm houses, hospitals, barracks, gun batteries, homes and a school.** Almost all are gone now. This chapter explains what stood where, how we know, and what still survives on the ground.
@@ -47,9 +47,9 @@ On the summit: the lighthouse, the signal staff and the 1812-era battery ring. N
 
 <table>
 <tr>
-<td align="center" valign="top" width="33%"><a href="images/p210-3147.jpg"><img src="images/p210-3147.jpg" width="250" alt="Lighthouse and station buildings on the rocks, about 1900-1915"></a><br><sub>Lighthouse and station buildings on the rocks, about 1900-1915<br><i>Provincial Archives of New Brunswick, P210-3147</i></sub></td>
-<td align="center" valign="top" width="33%"><a href="images/p116-249.jpg"><img src="images/p116-249.jpg" width="250" alt="Steps and the lighthouse, 1963"></a><br><sub>Steps and the lighthouse, 1963<br><i>Provincial Archives of New Brunswick, P116-249</i></sub></td>
-<td align="center" valign="top" width="33%"><a href="images/p110-834.jpg"><img src="images/p110-834.jpg" width="250" alt="Partridge Island and the fog alarm (date not recorded)"></a><br><sub>Partridge Island and the fog alarm (date not recorded)<br><i>Provincial Archives of New Brunswick, P110-834</i></sub></td>
+<td align="center" valign="top" width="33%"><img src="images/p210-3147.jpg" width="250" alt="Lighthouse and station buildings on the rocks, about 1900-1915"><br><sub>Lighthouse and station buildings on the rocks, about 1900-1915<br><i>Provincial Archives of New Brunswick, P210-3147</i></sub></td>
+<td align="center" valign="top" width="33%"><img src="images/p116-249.jpg" width="250" alt="Steps and the lighthouse, 1963"><br><sub>Steps and the lighthouse, 1963<br><i>Provincial Archives of New Brunswick, P116-249</i></sub></td>
+<td align="center" valign="top" width="33%"><img src="images/p110-834.jpg" width="250" alt="Partridge Island and the fog alarm (date not recorded)"><br><sub>Partridge Island and the fog alarm (date not recorded)<br><i>Provincial Archives of New Brunswick, P110-834</i></sub></td>
 </tr>
 </table>
 
@@ -60,9 +60,9 @@ Hospitals, the disinfecting plant, the first- and third-class quarantine buildin
 
 <table>
 <tr>
-<td align="center" valign="top" width="33%"><a href="images/p60-141.2.jpg"><img src="images/p60-141.2.jpg" width="250" alt="Partridge Island quarantine buildings, 1915"></a><br><sub>Partridge Island quarantine buildings, 1915<br><i>Provincial Archives of New Brunswick, P60-141.2</i></sub></td>
-<td align="center" valign="top" width="33%"><a href="images/p116-187.jpg"><img src="images/p116-187.jpg" width="250" alt="Part of the hospital buildings on Partridge Island"></a><br><sub>Part of the hospital buildings on Partridge Island<br><i>Provincial Archives of New Brunswick, P116-187</i></sub></td>
-<td align="center" valign="top" width="33%"><a href="images/p116-14.jpg"><img src="images/p116-14.jpg" width="250" alt="Partridge Island, 5 October 1928"></a><br><sub>Partridge Island, 5 October 1928<br><i>Provincial Archives of New Brunswick, P116-14</i></sub></td>
+<td align="center" valign="top" width="33%"><img src="images/p60-141.2.jpg" width="250" alt="Partridge Island quarantine buildings, 1915"><br><sub>Partridge Island quarantine buildings, 1915<br><i>Provincial Archives of New Brunswick, P60-141.2</i></sub></td>
+<td align="center" valign="top" width="33%"><img src="images/p116-187.jpg" width="250" alt="Part of the hospital buildings on Partridge Island"><br><sub>Part of the hospital buildings on Partridge Island<br><i>Provincial Archives of New Brunswick, P116-187</i></sub></td>
+<td align="center" valign="top" width="33%"><img src="images/p116-14.jpg" width="250" alt="Partridge Island, 5 October 1928"><br><sub>Partridge Island, 5 October 1928<br><i>Provincial Archives of New Brunswick, P116-14</i></sub></td>
 </tr>
 </table>
 
@@ -73,9 +73,9 @@ Forty features: the 1940 gun emplacements and magazines, the Battery Observation
 
 <table>
 <tr>
-<td align="center" valign="top" width="33%"><a href="images/p116-189.jpg"><img src="images/p116-189.jpg" width="250" alt="A large group of men in uniform, Partridge Island"></a><br><sub>A large group of men in uniform, Partridge Island<br><i>Provincial Archives of New Brunswick, P116-189</i></sub></td>
-<td align="center" valign="top" width="33%"><a href="images/p116-190.jpg"><img src="images/p116-190.jpg" width="250" alt="Men posed on and around artillery on Partridge Island"></a><br><sub>Men posed on and around artillery on Partridge Island<br><i>Provincial Archives of New Brunswick, P116-190</i></sub></td>
-<td align="center" valign="top" width="33%"><a href="images/p116-251.jpg"><img src="images/p116-251.jpg" width="250" alt="Looking across the island, 1963"></a><br><sub>Looking across the island, 1963<br><i>Provincial Archives of New Brunswick, P116-251</i></sub></td>
+<td align="center" valign="top" width="33%"><img src="images/p116-189.jpg" width="250" alt="A large group of men in uniform, Partridge Island"><br><sub>A large group of men in uniform, Partridge Island<br><i>Provincial Archives of New Brunswick, P116-189</i></sub></td>
+<td align="center" valign="top" width="33%"><img src="images/p116-190.jpg" width="250" alt="Men posed on and around artillery on Partridge Island"><br><sub>Men posed on and around artillery on Partridge Island<br><i>Provincial Archives of New Brunswick, P116-190</i></sub></td>
+<td align="center" valign="top" width="33%"><img src="images/p116-251.jpg" width="250" alt="Looking across the island, 1963"><br><sub>Looking across the island, 1963<br><i>Provincial Archives of New Brunswick, P116-251</i></sub></td>
 </tr>
 </table>
 
@@ -86,9 +86,9 @@ The quarantine wharf, the "doctor's landing" on the east cove, the breakwater, r
 
 <table>
 <tr>
-<td align="center" valign="top" width="33%"><a href="images/p116-11.jpg"><img src="images/p116-11.jpg" width="250" alt="The wharf at Partridge Island, 14 August 1930"></a><br><sub>The wharf at Partridge Island, 14 August 1930<br><i>Provincial Archives of New Brunswick, P116-11</i></sub></td>
-<td align="center" valign="top" width="33%"><a href="images/p116-3.jpg"><img src="images/p116-3.jpg" width="250" alt="Partridge Island, 14 August 1930"></a><br><sub>Partridge Island, 14 August 1930<br><i>Provincial Archives of New Brunswick, P116-3</i></sub></td>
-<td align="center" valign="top" width="33%"><a href="images/p116-253.jpg"><img src="images/p116-253.jpg" width="250" alt="The vicinity of Partridge Island, 1963"></a><br><sub>The vicinity of Partridge Island, 1963<br><i>Provincial Archives of New Brunswick, P116-253</i></sub></td>
+<td align="center" valign="top" width="33%"><img src="images/p116-11.jpg" width="250" alt="The wharf at Partridge Island, 14 August 1930"><br><sub>The wharf at Partridge Island, 14 August 1930<br><i>Provincial Archives of New Brunswick, P116-11</i></sub></td>
+<td align="center" valign="top" width="33%"><img src="images/p116-3.jpg" width="250" alt="Partridge Island, 14 August 1930"><br><sub>Partridge Island, 14 August 1930<br><i>Provincial Archives of New Brunswick, P116-3</i></sub></td>
+<td align="center" valign="top" width="33%"><img src="images/p116-253.jpg" width="250" alt="The vicinity of Partridge Island, 1963"><br><sub>The vicinity of Partridge Island, 1963<br><i>Provincial Archives of New Brunswick, P116-253</i></sub></td>
 </tr>
 </table>
 
@@ -99,9 +99,9 @@ The 2025 LiDAR shows the island's ground surface without vegetation. Of the 95 b
 
 <table>
 <tr>
-<td align="center" valign="top" width="33%"><a href="images/lidar-hillshade.jpg"><img src="images/lidar-hillshade.jpg" width="250" alt="2025 LiDAR, multidirectional hillshade: the bare ground with vegetation removed"></a><br><sub>2025 LiDAR, multidirectional hillshade: the bare ground with vegetation removed<br><i>Derived from GeoNB 2025 LiDAR (open data, attribution required)</i></sub></td>
-<td align="center" valign="top" width="33%"><a href="images/lidar-lrm.jpg"><img src="images/lidar-lrm.jpg" width="250" alt="2025 LiDAR, local relief model: small bumps and hollows (foundations, gun pits, paths) stand out"></a><br><sub>2025 LiDAR, local relief model: small bumps and hollows (foundations, gun pits, paths) stand out<br><i>Derived from GeoNB 2025 LiDAR</i></sub></td>
-<td align="center" valign="top" width="33%"><a href="images/lidar-sw.jpg"><img src="images/lidar-sw.jpg" width="250" alt="The south-west end: possible features seen in the LiDAR (not verified on the ground)"></a><br><sub>The south-west end: possible features seen in the LiDAR (not verified on the ground)<br><i>Derived from GeoNB 2025 LiDAR</i></sub></td>
+<td align="center" valign="top" width="33%"><img src="images/lidar-hillshade.jpg" width="250" alt="2025 LiDAR, multidirectional hillshade: the bare ground with vegetation removed"><br><sub>2025 LiDAR, multidirectional hillshade: the bare ground with vegetation removed<br><i>Derived from GeoNB 2025 LiDAR (open data, attribution required)</i></sub></td>
+<td align="center" valign="top" width="33%"><img src="images/lidar-lrm.jpg" width="250" alt="2025 LiDAR, local relief model: small bumps and hollows (foundations, gun pits, paths) stand out"><br><sub>2025 LiDAR, local relief model: small bumps and hollows (foundations, gun pits, paths) stand out<br><i>Derived from GeoNB 2025 LiDAR</i></sub></td>
+<td align="center" valign="top" width="33%"><img src="images/lidar-sw.jpg" width="250" alt="The south-west end: possible features seen in the LiDAR (not verified on the ground)"><br><sub>The south-west end: possible features seen in the LiDAR (not verified on the ground)<br><i>Derived from GeoNB 2025 LiDAR</i></sub></td>
 </tr>
 </table>
 
@@ -127,9 +127,3 @@ The 2025 LiDAR shows the island's ground surface without vegetation. Of the 95 b
 [^gaz]: [Gazetteer](gazetteer.md), from the WWII site plan (McDonald 1978, MRS 388 fig. 3, cited only), Heritage Resources Saint John sheets, and newspaper descriptions.
 [^plans]: [Site records, plans and contamination](site-records-and-plans.md), key findings 1–6 and section 3.3.
 [^keepers]: [Keepers of the light](../02-light-station-and-fog-alarm/keepers.md), Wilson family notes.
-
-
----
-
-<p align="center"><a href="../05-military-defences/README.md">← 5. Military Defences</a> &nbsp;·&nbsp; <a href="../README.md#contents">Contents</a> &nbsp;·&nbsp; <a href="../07-people-and-island-life/README.md">7. People &amp; Island Life →</a></p>
-

@@ -1,7 +1,7 @@
 # Gazetteer of buildings and structures
 
-<p align="center"><a href="images/p116-15.jpg"><img src="images/p116-15.jpg" width="760" alt="Partridge Island, 5 October 1928"></a><br>
-<sub><b>Partridge Island, 5 October 1928.</b> Provincial Archives of New Brunswick, P116-15. <a href="https://github.com/Partridge-island/partridge-island-media/blob/main/archives/panb-images/PANB_P116-15.jpg">Full resolution</a></sub></p>
+<p align="center"><img src="images/p116-15.jpg" width="760" alt="Partridge Island, 5 October 1928"><br>
+<sub><b>Partridge Island, 5 October 1928.</b> Provincial Archives of New Brunswick, P116-15. Full resolution available on request</sub></p>
 
 
 **This is the list of every building and structure placed on the heritage map, grouped by purpose.** Open a group to see its features. Numbers match the [heritage map](../11-maps-and-aerials/README.md). Burial grounds and memorials are listed in [chapter 4](../04-cemeteries-and-memorials/README.md#the-burial-grounds).
@@ -144,10 +144,4 @@
 </details>
 
 
-<sub>Generated from <a href="https://github.com/Partridge-island/partridge-island-data/blob/main/data/buildings/buildings_and_structures.csv">buildings_and_structures.csv</a> in the data repository, where each feature also has coordinates. To add or correct a feature, edit that file and rebuild.</sub>
-
-
----
-
-<p align="center"><a href="README.md">↑ Buildings &amp; Foundations</a> &nbsp;·&nbsp; <a href="../05-military-defences/README.md">← 5. Military Defences</a> &nbsp;·&nbsp; <a href="../README.md#contents">Contents</a> &nbsp;·&nbsp; <a href="../07-people-and-island-life/README.md">7. People &amp; Island Life →</a></p>
-
+<sub>Generated from buildings_and_structures.csv (collection archive) in the data repository, where each feature also has coordinates. To add or correct a feature, edit that file and rebuild.</sub>

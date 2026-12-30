@@ -1,13 +1,13 @@
 # A history from the newspapers
 
-<p align="center"><a href="images/view1898.jpg"><img src="images/view1898.jpg" width="100%" alt="&quot;Looking from Partridge Island towards Red Head &amp; Black Point,&quot; with a tug towing a schooner out of the harbour, 19 August 1898 (the photographer&#x27;s own caption)"></a><br>
-<sub><b>&quot;Looking from Partridge Island towards Red Head &amp; Black Point,&quot; with a tug towing a schooner out of the harbour, 19 August 1898 (the photographer&#x27;s own caption).</b> Edwin Lester Brittain, Canadian Museum of History, PR2004-001.42.4-178 (CC BY-SA 4.0, via Wikimedia Commons). <a href="https://github.com/Partridge-island/partridge-island-media/blob/main/images/historic/wikimedia_view_PR2004-001.42.4-178.jpg">Full resolution</a></sub></p>
+<p align="center"><img src="images/view1898.jpg" width="100%" alt="&quot;Looking from Partridge Island towards Red Head &amp; Black Point,&quot; with a tug towing a schooner out of the harbour, 19 August 1898 (the photographer&#x27;s own caption)"><br>
+<sub><b>&quot;Looking from Partridge Island towards Red Head &amp; Black Point,&quot; with a tug towing a schooner out of the harbour, 19 August 1898 (the photographer&#x27;s own caption).</b> Edwin Lester Brittain, Canadian Museum of History, PR2004-001.42.4-178 (CC BY-SA 4.0, via Wikimedia Commons). Full resolution available on request</sub></p>
 
 
 **This report tells the island's story through the Saint John newspapers, from 1847 to 1997:** drownings, keepers, the quarantine station and the famine, buildings and notable events. It was compiled in November 2026 from newspaper pages and transcriptions, and was first shared as a PDF.
 
 > [!NOTE]
-> Newspapers.com links open for subscribers. Material from newspapers after 1950 is summarized and cited, not reproduced. Transcripts of the pre-1951 pages are in the [working files](https://github.com/Partridge-island/partridge-island-research/tree/main/sources/newspaper-transcripts).
+> Newspapers.com links open for subscribers. Material from newspapers after 1950 is summarized and cited, not reproduced. Transcripts of the pre-1951 pages are in the working files (collection archive).
 
 ---
 
@@ -362,10 +362,3 @@ Island measurements over time: 1,800 x 1,200 ft [[Daily Telegraph (Saint John), 
 - Name the keepers between 1960 and 1989, and the last keeper of 1989.
 - Resolve the 1886 "William Wilson" and Eldridge's first name.
 - Find out whether the 1840 man taken from an upturned boat, Daniel McDougall, survived.
-
-
-
----
-
-<p align="center"><a href="README.md">↑ Archive &amp; Sources</a> &nbsp;·&nbsp; <a href="../11-maps-and-aerials/README.md">← 11. Maps &amp; Aerials</a> &nbsp;·&nbsp; <a href="../README.md#contents">Contents</a> &nbsp;·&nbsp; <a href="../13-open-questions/README.md">13. Open Questions →</a></p>
-

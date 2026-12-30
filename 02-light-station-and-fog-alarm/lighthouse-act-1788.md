@@ -1,7 +1,7 @@
 # The Lighthouse Act, 1788
 
-<p align="center"><a href="images/p210-1745.jpg"><img src="images/p210-1745.jpg" width="420" alt="The old wooden lighthouse, about 1900-1915"></a><br>
-<sub><b>The old wooden lighthouse, about 1900-1915.</b> Provincial Archives of New Brunswick, P210-1745. <a href="https://github.com/Partridge-island/partridge-island-media/blob/main/archives/panb-images/PANB_P210-1745.jpg">Full resolution</a></sub></p>
+<p align="center"><img src="images/p210-1745.jpg" width="420" alt="The old wooden lighthouse, about 1900-1915"><br>
+<sub><b>The old wooden lighthouse, about 1900-1915.</b> Provincial Archives of New Brunswick, P210-1745. Full resolution available on request</sub></p>
 
 
 **In 1788, three years after Saint John became a city, the New Brunswick legislature passed an Act to pay for a lighthouse on Partridge Island.** The light was to be paid for by a duty on the ships that used the harbour. It was lit in 1791 ([chapter 2](README.md#the-first-light-1791)).
@@ -45,10 +45,4 @@ The text below follows the transcription in the British North America Legislativ
 
 ## Sources
 
-- New Brunswick, *Acts of the General Assembly*, 1788, 28 Geo. III c. 4. Transcription: British North America Legislative Database, University of New Brunswick, https://bnald.lib.unb.ca. The Act itself is in the public domain. A PDF copy is kept with the working files (`sources/legislation/NB_1788_c4_Lighthouse_Act.pdf` in the research repository).
-
-
----
-
-<p align="center"><a href="README.md">↑ Light Station &amp; Fog Alarm</a> &nbsp;·&nbsp; <a href="../01-the-island/README.md">← 1. The Island</a> &nbsp;·&nbsp; <a href="../README.md#contents">Contents</a> &nbsp;·&nbsp; <a href="../03-quarantine-station-and-1847/README.md">3. Quarantine Station &amp; 1847 →</a></p>
-
+- New Brunswick, *Acts of the General Assembly*, 1788, 28 Geo. III c. 4. Transcription: British North America Legislative Database, University of New Brunswick, https://bnald.lib.unb.ca. The Act itself is in the public domain. A PDF copy is kept with the working files (collection research notes in the research repository).

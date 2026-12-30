@@ -1,7 +1,7 @@
 # Nellie McGowan (diary of 1902)
 
-<p align="center"><a href="images/p203-1.jpg"><img src="images/p203-1.jpg" width="100%" alt="View of Partridge Island, about 1910"></a><br>
-<sub><b>View of Partridge Island, about 1910.</b> Provincial Archives of New Brunswick, P203-1. <a href="https://github.com/Partridge-island/partridge-island-media/blob/main/archives/panb-images/PANB_P203-1.jpg">Full resolution</a></sub></p>
+<p align="center"><img src="images/p203-1.jpg" width="100%" alt="View of Partridge Island, about 1910"><br>
+<sub><b>View of Partridge Island, about 1910.</b> Provincial Archives of New Brunswick, P203-1. Full resolution available on request</sub></p>
 
 
 **A steward's daughter who kept a diary for exactly one year on Partridge Island, from New Year's Eve 1901. It is the best first-hand record of everyday life at the quarantine station, and it was written by a young woman who had no thought of history.**
@@ -68,8 +68,8 @@ Wright's own work on the diaries was reported earlier. In the *Telegraph-Journal
 |---|---|
 | **Published edition** | *The Diary of Nellie McGowan, Partridge Island Quarantine Station, 1902*, ed. Harold E. Wright (Saint John: Partridge Island Research Project, 1984). Cited in the PANB community record for Partridge Island and in UNB's New Brunswick bibliography. A physical copy is needed to read the whole text |
 | **Online** | No full text found. Long extracts and a summary: [Backyard History](https://backyardhistory.ca/articles/nellie-mcgowans-quarantine-journal/) (1 January 2025, also in the *Telegraph-Journal*); the shamrock entry at [New Ireland NB](https://newirelandnb.ca/quarantine-stations/partridge-island) |
-| **The original** | **Location unknown**: not stated in the 1984 review or any other source found. Wright, who discovered it, is the person to ask where it is held. Harold Wright has said he is contemplating a re-issue |
-| **Needs** | A visit to a library with a copy, or a request to Wright or PANB. See the [Diaries & Journals index](diaries-and-journals.md) |
+| **The original** | **Location unknown**: not stated in the 1984 review or any archival catalogue searched so far. |
+| **Needs** | A library copy of the 1984 published edition, or an archival catalogue search at PANB. See the [Diaries & Journals index](diaries-and-journals.md). |
 
 ## Questions the diary raises
 
@@ -87,9 +87,3 @@ Wright's own work on the diaries was reported earlier. In the *Telegraph-Journal
 [^t83]: Report on the Partridge Island reunion, *Evening Times-Globe*, 11 July 1983, p. 2. Headline not recorded.
 [^ni]: "Partridge Island," New Ireland NB: <https://newirelandnb.ca/quarantine-stations/partridge-island>.
 [^names]: Names as in [Keepers of the light](../02-light-station-and-fog-alarm/keepers.md); Bessie's husband Fred is probably Fred Hargrove (not confirmed).
-
-
----
-
-<p align="center"><a href="README.md">↑ Island Biographies</a> &nbsp;·&nbsp; <a href="../15-names/README.md">← 15. Names</a> &nbsp;·&nbsp; <a href="../README.md#contents">Contents</a></p>
-

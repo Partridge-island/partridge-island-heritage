@@ -2,7 +2,7 @@
 
 This index names the emigrants and other patients found in the quarantine records: everyone in the published returns of deaths in the island hospital in 1846, 1847 and 1848; all 470 people in the 1848 register of the city Emigrant Hospital; passengers who died at sea on the way; the deceased whose money and effects were held in 1847; and later smallpox and fever patients. The story is in [chapter 3](../03-quarantine-station-and-1847/README.md).
 
-**1,146 entries.** Download or search the full table as a spreadsheet: [`patients_and_immigrants.csv`](https://github.com/Partridge-island/partridge-island-data/blob/main/data/names/patients_and_immigrants.csv) in the data repository.
+**1,146 entries.** Download or search the full table as a spreadsheet: `patients_and_immigrants.csv` (collection archive) in the data repository.
 
 > [!NOTE]
 > **Sources and how reliable they are.**
@@ -1275,54 +1275,48 @@ This index names the emigrants and other patients found in the quarantine record
 
 
 [s1]: https://archives2.gnb.ca/Search/NewspaperVitalStats/Details.aspx?culture=en-CA&guid=0d6f7642-5be2-4c2b-810b-8e6ae6ddcbb8
-[s2]: https://github.com/Partridge-island/partridge-island-media/blob/main/archives/panb-irish-portal/16_Item-03-1-NB-Courier-Quarantine-Report-Deaths-1847.07.10-0671-1-8.jpg
+[s2]: (collection archive, available on request)
 [s3]: ../03-quarantine-station-and-1847/rs555-records.md#the-emigrant-hospital-register-1848
-[s4]: https://github.com/Partridge-island/partridge-island-media/blob/main/archives/panb-rs555/B1c3_Emigrants_Hospital_Patients_1847-49/RS555_F16226_0191.jpg
+[s4]: (collection archive, available on request)
 [s5]: https://archives2.gnb.ca/Search/NewspaperVitalStats/Details.aspx?culture=en-CA&guid=2f4471e7-0f74-4def-ba17-8c43bc821a23
 [s6]: https://archives2.gnb.ca/Search/NewspaperVitalStats/Details.aspx?culture=en-CA&guid=471f9a01-7fc9-4c3d-bc7f-7bcec80966db
 [s7]: https://archives2.gnb.ca/Search/NewspaperVitalStats/Details.aspx?culture=en-CA&guid=4e84585d-b71d-41fa-ab62-478440d50f2f
 [s8]: https://archives2.gnb.ca/Search/NewspaperVitalStats/Details.aspx?culture=en-CA&guid=a0a21a66-fb57-4f00-86e0-a018ec0370a2
-[s9]: https://github.com/Partridge-island/partridge-island-media/blob/main/archives/panb-rs555/B1c3_Emigrants_Hospital_Patients_1847-49/RS555_F16226_0203.jpg
+[s9]: (collection archive, available on request)
 [s10]: https://archives2.gnb.ca/Search/NewspaperVitalStats/Details.aspx?culture=en-CA&guid=806fa497-4cdb-4c33-b653-22bc5d66fd3c
 [s11]: https://archives2.gnb.ca/Search/NewspaperVitalStats/Details.aspx?culture=en-CA&guid=0727b8e2-55ee-4ebc-953d-713eaeab162c
 [s12]: https://archives2.gnb.ca/Search/NewspaperVitalStats/Details.aspx?culture=en-CA&guid=40f2aea9-6900-417b-b000-f0aa2477980e
 [s13]: https://archives2.gnb.ca/Search/NewspaperVitalStats/Details.aspx?culture=en-CA&guid=cb76d076-cab6-4a02-8e3b-1776794a3852
-[s14]: https://github.com/Partridge-island/partridge-island-media/blob/main/archives/panb-rs555/B1c3_Emigrants_Hospital_Patients_1847-49/RS555_F16226_0185.jpg
-[s15]: https://github.com/Partridge-island/partridge-island-media/blob/main/archives/panb-rs555/B1c3_Emigrants_Hospital_Patients_1847-49/RS555_F16226_0181.jpg
-[s16]: https://github.com/Partridge-island/partridge-island-media/blob/main/archives/panb-rs555/B1c3_Emigrants_Hospital_Patients_1847-49/RS555_F16226_0175.jpg
-[s17]: https://github.com/Partridge-island/partridge-island-media/blob/main/archives/panb-rs555/B1c3_Emigrants_Hospital_Patients_1847-49/RS555_F16226_0179.jpg
-[s18]: https://github.com/Partridge-island/partridge-island-media/blob/main/archives/panb-rs555/B1c3_Emigrants_Hospital_Patients_1847-49/RS555_F16226_0199.jpg
-[s19]: https://github.com/Partridge-island/partridge-island-media/blob/main/archives/panb-rs555/B1c3_Emigrants_Hospital_Patients_1847-49/RS555_F16226_0183.jpg
+[s14]: (collection archive, available on request)
+[s15]: (collection archive, available on request)
+[s16]: (collection archive, available on request)
+[s17]: (collection archive, available on request)
+[s18]: (collection archive, available on request)
+[s19]: (collection archive, available on request)
 [s20]: ../03-quarantine-station-and-1847/document-gallery-1847.md
-[s21]: https://github.com/Partridge-island/partridge-island-media/blob/main/archives/panb-irish-portal/42_Item-06-1-NB-Courier-Return-Money-Effects-text-1847.11.20.jpg
+[s21]: (collection archive, available on request)
 [s22]: https://archives2.gnb.ca/Search/NewspaperVitalStats/Details.aspx?culture=en-CA&guid=60cf7906-d23c-4d65-a697-3ace7283e1b4
-[s23]: https://github.com/Partridge-island/partridge-island-media/blob/main/archives/panb-rs555/B1c3_Emigrants_Hospital_Patients_1847-49/RS555_F16226_0201.jpg
-[s24]: https://github.com/Partridge-island/partridge-island-media/blob/main/archives/panb-rs555/B1c3_Emigrants_Hospital_Patients_1847-49/RS555_F16226_0177.jpg
-[s25]: https://github.com/Partridge-island/partridge-island-media/blob/main/archives/panb-rs555/B1c3_Emigrants_Hospital_Patients_1847-49/RS555_F16226_0195.jpg
-[s26]: https://github.com/Partridge-island/partridge-island-media/blob/main/archives/panb-rs555/B1c3_Emigrants_Hospital_Patients_1847-49/RS555_F16226_0197.jpg
+[s23]: (collection archive, available on request)
+[s24]: (collection archive, available on request)
+[s25]: (collection archive, available on request)
+[s26]: (collection archive, available on request)
 [s27]: https://archives2.gnb.ca/Search/NewspaperVitalStats/Details.aspx?culture=en-CA&guid=8216e612-4199-4d8c-9489-69f0ff68d6e2
-[s28]: https://github.com/Partridge-island/partridge-island-media/blob/main/archives/panb-rs555/B1c3_Emigrants_Hospital_Patients_1847-49/RS555_F16226_0193.jpg
+[s28]: (collection archive, available on request)
 [s29]: https://archives2.gnb.ca/Search/NewspaperVitalStats/Details.aspx?culture=en-CA&guid=253581b5-01ac-4e39-bced-2eb6701430ca
 [s30]: https://archives2.gnb.ca/Search/NewspaperVitalStats/Details.aspx?culture=en-CA&guid=dd174af3-1306-47ca-995a-8af486ee6801
-[s31]: https://github.com/Partridge-island/partridge-island-media/blob/main/archives/panb-rs555/B1c3_Emigrants_Hospital_Patients_1847-49/RS555_F16226_0205.jpg
+[s31]: (collection archive, available on request)
 [s32]: ../03-quarantine-station-and-1847/rs555-records.md#the-1846-return-of-deaths
-[s33]: https://github.com/Partridge-island/partridge-island-media/blob/main/archives/panb-rs555/B1c2c_Return_of_Deaths_PI_Hospital_1846/RS555_F16226_0170.jpg
+[s33]: (collection archive, available on request)
 [s34]: https://archives2.gnb.ca/Search/NewspaperVitalStats/Details.aspx?culture=en-CA&guid=e7c047f1-8baa-4b1e-9637-63b182aced13
 [s35]: https://archives2.gnb.ca/Search/NewspaperVitalStats/Details.aspx?culture=en-CA&guid=68efcccd-6192-441c-a41b-ea0b99129fac
 [s36]: https://archives2.gnb.ca/Search/NewspaperVitalStats/Details.aspx?culture=en-CA&guid=60e5218f-719c-481d-99b0-4f7392017727
-[s37]: https://github.com/Partridge-island/partridge-island-media/blob/main/archives/panb-rs555/B1c3_Emigrants_Hospital_Patients_1847-49/RS555_F16226_0187.jpg
+[s37]: (collection archive, available on request)
 [s38]: https://archives2.gnb.ca/Search/NewspaperVitalStats/Details.aspx?culture=en-CA&guid=c290d19b-3282-4fac-ae01-2dd4423772e3
 [s39]: https://archives2.gnb.ca/Search/NewspaperVitalStats/Details.aspx?culture=en-CA&guid=8cf69e0f-8d6f-46e2-8051-2198dced83f6
 [s40]: https://archives2.gnb.ca/Search/NewspaperVitalStats/Details.aspx?culture=en-CA&guid=8d3d0c82-3b0c-4fca-be88-62f30ae08d61
 [s41]: https://archives2.gnb.ca/Search/NewspaperVitalStats/Details.aspx?culture=en-CA&guid=a1196814-1a81-454e-b201-be6b5c0c1713
 [s42]: https://archives2.gnb.ca/Search/NewspaperVitalStats/Details.aspx?culture=en-CA&guid=05d3e003-87eb-40c8-b2b3-e2e5606eab63
-[s43]: https://github.com/Partridge-island/partridge-island-media/blob/main/archives/panb-rs555/B1c3_Emigrants_Hospital_Patients_1847-49/RS555_F16226_0189.jpg
+[s43]: (collection archive, available on request)
 [s44]: https://archives2.gnb.ca/Search/NewspaperVitalStats/Details.aspx?culture=en-CA&guid=6e97ea39-f0c5-4f34-816e-987d1afa42fd
 [s45]: https://archives2.gnb.ca/Search/NewspaperVitalStats/Details.aspx?culture=en-CA&guid=f1c1fafd-626f-4c67-8423-7bbe01b33e5c
 [s46]: https://archives2.gnb.ca/Search/NewspaperVitalStats/Details.aspx?culture=en-CA&guid=99e336da-84aa-4f68-ac07-c27f66977004
-
-
----
-
-<p align="center"><a href="README.md">↑ Names</a> &nbsp;·&nbsp; <a href="../14-researchers-and-credits/README.md">← 14. Researchers &amp; Credits</a> &nbsp;·&nbsp; <a href="../README.md#contents">Contents</a> &nbsp;·&nbsp; <a href="../16-biographies/README.md">16. Island Biographies →</a></p>
-

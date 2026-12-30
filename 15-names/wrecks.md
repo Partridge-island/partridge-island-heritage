@@ -2,7 +2,7 @@
 
 This page lists the vessels wrecked, stranded or in distress at or near the island, and then the masters, crews, passengers and rescuers named in the accounts. The story is in [Wrecks & Rescues](../09-wrecks-and-rescues/README.md).
 
-**61 entries.** Download or search the full table as a spreadsheet: [`wrecks_people.csv`](https://github.com/Partridge-island/partridge-island-data/blob/main/data/names/wrecks_people.csv) in the data repository.
+**61 entries.** Download or search the full table as a spreadsheet: `wrecks_people.csv` (collection archive) in the data repository.
 
 > [!NOTE]
 > **Sources and how reliable they are.**
@@ -41,7 +41,7 @@ This page lists the vessels wrecked, stranded or in distress at or near the isla
 | 1957-01-14 | *Saint John Pilot Boat No. 1* | cut in two by the freighter *Fort Avalon* off Mispec; 7 lost | — | Telegraph-Journal 15–18 Jan 1957 |
 | 1957-01-14/15 | *Cumella* | fisheries patrol craft nearly capsized from ice off the island; towed in by the tug *Ocean Rockswift* | — | Telegraph-Journal Jan 1957 |
 
-The vessels are also in [`wrecks_vessels.csv`](https://github.com/Partridge-island/partridge-island-data/blob/main/data/names/wrecks_vessels.csv).
+The vessels are also in `wrecks_vessels.csv` (collection archive).
 
 ## The people
 
@@ -210,9 +210,3 @@ The vessels are also in [`wrecks_vessels.csv`](https://github.com/Partridge-isla
 [s7]: https://archives2.gnb.ca/Search/NewspaperVitalStats/Details.aspx?culture=en-CA&guid=4f81a711-f146-4ccc-be76-285000b5939d
 [s8]: https://archives2.gnb.ca/Search/NewspaperVitalStats/Details.aspx?culture=en-CA&guid=c8f0ad4c-dd37-4c4d-939d-7d9f1e304b28
 [s9]: https://archives2.gnb.ca/Search/NewspaperVitalStats/Details.aspx?culture=en-CA&guid=3685b39a-2222-4f5b-ad98-c808287ec4e9
-
-
----
-
-<p align="center"><a href="README.md">↑ Names</a> &nbsp;·&nbsp; <a href="../14-researchers-and-credits/README.md">← 14. Researchers &amp; Credits</a> &nbsp;·&nbsp; <a href="../README.md#contents">Contents</a> &nbsp;·&nbsp; <a href="../16-biographies/README.md">16. Island Biographies →</a></p>
-

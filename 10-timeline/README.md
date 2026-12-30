@@ -1,7 +1,7 @@
 # 10. Timeline
 
-<p align="center"><a href="images/p46-841.jpg"><img src="images/p46-841.jpg" width="100%" alt="Partridge Island, St. John, N.B., postcard, 1909"></a><br>
-<sub><b>Partridge Island, St. John, N.B., postcard, 1909.</b> Provincial Archives of New Brunswick, P46-841. <a href="https://github.com/Partridge-island/partridge-island-media/blob/main/archives/panb-images/PANB_P46-841.jpg">Full resolution</a></sub></p>
+<p align="center"><img src="images/p46-841.jpg" width="100%" alt="Partridge Island, St. John, N.B., postcard, 1909"><br>
+<sub><b>Partridge Island, St. John, N.B., postcard, 1909.</b> Provincial Archives of New Brunswick, P46-841. Full resolution available on request</sub></p>
 
 
 **The island's history on one page.** The diagram gives the shape of the story; the table below gives every dated event with its confidence and source.
@@ -112,7 +112,7 @@ Confidence: ✅ documented in a contemporary source · 📋 from a compiled list
 | **2015-08-22** | Heritage Lighthouse Protection Act petition: tower not designated | designation | ✅ documented | <sub>Canada Gazette 2015-08-22</sub> |
 | **2016-03-21** | CBC reports 2004 contamination study | environment | ✅ documented | <sub>CBC 2016-03-21</sub> |
 
-<sub>Generated from <a href="https://github.com/Partridge-island/partridge-island-data/blob/main/data/timeline/timeline.csv">timeline.csv</a>.</sub>
+<sub>Generated from timeline.csv (collection archive).</sub>
 
 
 > [!NOTE]
@@ -120,10 +120,4 @@ Confidence: ✅ documented in a contemporary source · 📋 from a compiled list
 
 ## Adding to the timeline
 
-The table is built from `timeline.csv` in the [data repository](https://github.com/Partridge-island/partridge-island-data/blob/main/data/timeline/timeline.csv). Add a row there with its source key and rebuild, and the event appears here and in the diagram.
-
-
----
-
-<p align="center"><a href="../09-wrecks-and-rescues/README.md">← 9. Wrecks &amp; Rescues</a> &nbsp;·&nbsp; <a href="../README.md#contents">Contents</a> &nbsp;·&nbsp; <a href="../11-maps-and-aerials/README.md">11. Maps &amp; Aerials →</a></p>
-
+The table is built from `timeline.csv` in the data repository (collection archive). Add a row there with its source key and rebuild, and the event appears here and in the diagram.

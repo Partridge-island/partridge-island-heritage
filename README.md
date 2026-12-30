@@ -1,4 +1,4 @@
-<p align="center"><img src="images/banner.jpg" width="100%" alt="Partridge Island from the harbour, postcard about 1910"></p>
+<p align="center"><img src="images/banner.jpg" class="off-glb" width="100%" alt="Partridge Island from the harbour, postcard about 1910"></p>
 
 <h1 align="center">Partridge Island Heritage Collection</h1>
 <p align="center"><b>A heritage record of the island at the mouth of Saint John Harbour, New Brunswick</b><br>
@@ -12,40 +12,92 @@ In 1847, ships carrying Irish families fleeing the Great Famine brought typhus t
 
 The Partridge Island Heritage Collection gathers what is known about the island, topic by topic, with the archive photographs and documents shown right on the page. Every fact points to its source, and anything uncertain is marked as uncertain.
 
-> **Start here →** [**1. The Island**](01-the-island/README.md), then follow the links at the foot of each page.
+> **Start here →** [**1. The Island**](01-the-island/README.md), then use the menu or the links at the bottom of each page.
 
 ## Contents
 
-<table>
-<tr>
-<td align="center" valign="top" width="33%"><a href="01-the-island/README.md"><img src="images/cards/01.jpg" width="240" alt="The Island"></a><br><a href="01-the-island/README.md"><b>1. The Island</b></a><br><sub>Where it is, its names, and its long story at a glance</sub></td>
-<td align="center" valign="top" width="33%"><a href="02-light-station-and-fog-alarm/README.md"><img src="images/cards/02.jpg" width="240" alt="Light Station &amp; Fog Alarm"></a><br><a href="02-light-station-and-fog-alarm/README.md"><b>2. Light Station &amp; Fog Alarm</b></a><br><sub>The 1791 light, the keepers, and the steam fog alarm</sub></td>
-<td align="center" valign="top" width="33%"><a href="03-quarantine-station-and-1847/README.md"><img src="images/cards/03.jpg" width="240" alt="Quarantine Station &amp; 1847"></a><br><a href="03-quarantine-station-and-1847/README.md"><b>3. Quarantine Station &amp; 1847</b></a><br><sub>The quarantine station and the famine year</sub></td>
-</tr>
-<tr>
-<td align="center" valign="top" width="33%"><a href="04-cemeteries-and-memorials/README.md"><img src="images/cards/04.jpg" width="240" alt="Cemeteries &amp; Memorials"></a><br><a href="04-cemeteries-and-memorials/README.md"><b>4. Cemeteries &amp; Memorials</b></a><br><sub>The burial grounds, the Celtic Cross, the 1847 plan</sub></td>
-<td align="center" valign="top" width="33%"><a href="05-military-defences/README.md"><img src="images/cards/05.jpg" width="240" alt="Military Defences"></a><br><a href="05-military-defences/README.md"><b>5. Military Defences</b></a><br><sub>Batteries from 1800 to 1947, and Building 23</sub></td>
-<td align="center" valign="top" width="33%"><a href="06-buildings-and-foundations/README.md"><img src="images/cards/06.jpg" width="240" alt="Buildings &amp; Foundations"></a><br><a href="06-buildings-and-foundations/README.md"><b>6. Buildings &amp; Foundations</b></a><br><sub>What stood where, and what survives</sub></td>
-</tr>
-<tr>
-<td align="center" valign="top" width="33%"><a href="07-people-and-island-life/README.md"><img src="images/cards/07.jpg" width="240" alt="People &amp; Island Life"></a><br><a href="07-people-and-island-life/README.md"><b>7. People &amp; Island Life</b></a><br><sub>Doctors, keepers, soldiers, families and stories</sub></td>
-<td align="center" valign="top" width="33%"><a href="08-drownings/README.md"><img src="images/cards/08.jpg" width="240" alt="Drownings"></a><br><a href="08-drownings/README.md"><b>8. Drownings</b></a><br><sub>Lives lost in the waters at and near the island</sub></td>
-<td align="center" valign="top" width="33%"><a href="09-wrecks-and-rescues/README.md"><img src="images/cards/09.jpg" width="240" alt="Wrecks &amp; Rescues"></a><br><a href="09-wrecks-and-rescues/README.md"><b>9. Wrecks &amp; Rescues</b></a><br><sub>Shipwrecks, groundings and rescues</sub></td>
-</tr>
-<tr>
-<td align="center" valign="top" width="33%"><a href="10-timeline/README.md"><img src="images/cards/10.jpg" width="240" alt="Timeline"></a><br><a href="10-timeline/README.md"><b>10. Timeline</b></a><br><sub>The island&#x27;s history on one page</sub></td>
-<td align="center" valign="top" width="33%"><a href="11-maps-and-aerials/README.md"><img src="images/cards/11.jpg" width="240" alt="Maps &amp; Aerials"></a><br><a href="11-maps-and-aerials/README.md"><b>11. Maps &amp; Aerials</b></a><br><sub>Interactive map, historic maps, air photos, LiDAR</sub></td>
-<td align="center" valign="top" width="33%"><a href="12-archive-and-sources/README.md"><img src="images/cards/12.jpg" width="240" alt="Archive &amp; Sources"></a><br><a href="12-archive-and-sources/README.md"><b>12. Archive &amp; Sources</b></a><br><sub>Photographs, catalogues, and every source</sub></td>
-</tr>
-<tr>
-<td align="center" valign="top" width="33%"><a href="13-open-questions/README.md"><img src="images/cards/13.jpg" width="240" alt="Open Questions"></a><br><a href="13-open-questions/README.md"><b>13. Open Questions</b></a><br><sub>What we do not know yet</sub></td>
-<td align="center" valign="top" width="33%"><a href="14-researchers-and-credits/README.md"><img src="images/cards/14.jpg" width="240" alt="Researchers &amp; Credits"></a><br><a href="14-researchers-and-credits/README.md"><b>14. Researchers &amp; Credits</b></a><br><sub>Harold Wright, the Research Project, and all who helped</sub></td>
-<td align="center" valign="top" width="33%"><a href="15-names/README.md"><img src="images/cards/15.jpg" width="240" alt="Names"></a><br><a href="15-names/README.md"><b>15. Names</b></a><br><sub>Master name indexes: keepers, staff, soldiers, patients, the dead, drownings, wrecks</sub></td>
-</tr>
-<tr>
-<td align="center" valign="top" width="33%"><a href="16-biographies/README.md"><img src="images/cards/16.jpg" width="240" alt="Island Biographies"></a><br><a href="16-biographies/README.md"><b>16. Island Biographies</b></a><br><sub>People with a story of their own, and the diaries they left</sub></td>
-</tr>
-</table>
+<div class="chapter-grid">
+  <a class="chapter-card" href="01-the-island/">
+    <img src="images/cards/01.jpg" alt="1. The Island" loading="lazy" class="off-glb">
+    <span class="chapter-title">1. The Island</span>
+    <span class="chapter-desc">Where it is, its names, and its long story at a glance</span>
+  </a>
+  <a class="chapter-card" href="02-light-station-and-fog-alarm/">
+    <img src="images/cards/02.jpg" alt="2. Light Station &amp; Fog Alarm" loading="lazy" class="off-glb">
+    <span class="chapter-title">2. Light Station &amp; Fog Alarm</span>
+    <span class="chapter-desc">The 1791 light, the keepers, and the steam fog alarm</span>
+  </a>
+  <a class="chapter-card" href="03-quarantine-station-and-1847/">
+    <img src="images/cards/03.jpg" alt="3. Quarantine Station &amp; 1847" loading="lazy" class="off-glb">
+    <span class="chapter-title">3. Quarantine Station &amp; 1847</span>
+    <span class="chapter-desc">The quarantine station and the famine year</span>
+  </a>
+  <a class="chapter-card" href="04-cemeteries-and-memorials/">
+    <img src="images/cards/04.jpg" alt="4. Cemeteries &amp; Memorials" loading="lazy" class="off-glb">
+    <span class="chapter-title">4. Cemeteries &amp; Memorials</span>
+    <span class="chapter-desc">The burial grounds, the Celtic Cross, the 1847 plan</span>
+  </a>
+  <a class="chapter-card" href="05-military-defences/">
+    <img src="images/cards/05.jpg" alt="5. Military Defences" loading="lazy" class="off-glb">
+    <span class="chapter-title">5. Military Defences</span>
+    <span class="chapter-desc">Batteries from 1800 to 1947, and Building 23</span>
+  </a>
+  <a class="chapter-card" href="06-buildings-and-foundations/">
+    <img src="images/cards/06.jpg" alt="6. Buildings &amp; Foundations" loading="lazy" class="off-glb">
+    <span class="chapter-title">6. Buildings &amp; Foundations</span>
+    <span class="chapter-desc">What stood where, and what survives</span>
+  </a>
+  <a class="chapter-card" href="07-people-and-island-life/">
+    <img src="images/cards/07.jpg" alt="7. People &amp; Island Life" loading="lazy" class="off-glb">
+    <span class="chapter-title">7. People &amp; Island Life</span>
+    <span class="chapter-desc">Doctors, keepers, soldiers, families and stories</span>
+  </a>
+  <a class="chapter-card" href="08-drownings/">
+    <img src="images/cards/08.jpg" alt="8. Drownings" loading="lazy" class="off-glb">
+    <span class="chapter-title">8. Drownings</span>
+    <span class="chapter-desc">Lives lost in the waters at and near the island</span>
+  </a>
+  <a class="chapter-card" href="09-wrecks-and-rescues/">
+    <img src="images/cards/09.jpg" alt="9. Wrecks &amp; Rescues" loading="lazy" class="off-glb">
+    <span class="chapter-title">9. Wrecks &amp; Rescues</span>
+    <span class="chapter-desc">Vessels wrecked at the island and crews rescued</span>
+  </a>
+  <a class="chapter-card" href="10-timeline/">
+    <img src="images/cards/10.jpg" alt="10. Timeline" loading="lazy" class="off-glb">
+    <span class="chapter-title">10. Timeline</span>
+    <span class="chapter-desc">Every dated event from 1776 to today</span>
+  </a>
+  <a class="chapter-card" href="11-maps-and-aerials/">
+    <img src="images/cards/11.jpg" alt="11. Maps &amp; Aerials" loading="lazy" class="off-glb">
+    <span class="chapter-title">11. Maps &amp; Aerials</span>
+    <span class="chapter-desc">Interactive heritage map, historic charts and air photos</span>
+  </a>
+  <a class="chapter-card" href="12-archive-and-sources/">
+    <img src="images/cards/12.jpg" alt="12. Archive &amp; Sources" loading="lazy" class="off-glb">
+    <span class="chapter-title">12. Archive &amp; Sources</span>
+    <span class="chapter-desc">Where the records live and how they were gathered</span>
+  </a>
+  <a class="chapter-card" href="13-open-questions/">
+    <img src="images/cards/13.jpg" alt="13. Open Questions" loading="lazy" class="off-glb">
+    <span class="chapter-title">13. Open Questions</span>
+    <span class="chapter-desc">What we do not know yet</span>
+  </a>
+  <a class="chapter-card" href="14-researchers-and-credits/">
+    <img src="images/cards/14.jpg" alt="14. Researchers &amp; Credits" loading="lazy" class="off-glb">
+    <span class="chapter-title">14. Researchers &amp; Credits</span>
+    <span class="chapter-desc">Past researchers, archives and holding institutions</span>
+  </a>
+  <a class="chapter-card" href="15-names/">
+    <img src="images/cards/15.jpg" alt="15. Names" loading="lazy" class="off-glb">
+    <span class="chapter-title">15. Names</span>
+    <span class="chapter-desc">Master name indexes: keepers, staff, soldiers, patients, burials</span>
+  </a>
+  <a class="chapter-card" href="16-biographies/">
+    <img src="images/cards/16.jpg" alt="16. Island Biographies" loading="lazy" class="off-glb">
+    <span class="chapter-title">16. Island Biographies</span>
+    <span class="chapter-desc">People whose lives crossed the island</span>
+  </a>
+</div>
 
 
 ### Quick links
@@ -61,4 +113,4 @@ The Partridge Island Heritage Collection gathers what is known about the island,
 
 ---
 
-<sub>Partridge Island lies in the unceded homeland of the Wolastoqiyik (Wolastoqey Nation). The island is federal Crown land; the light is an active aid to navigation under the Canadian Coast Guard, and visits require permission. This is a <b>private working edition</b>, not yet reviewed for publication. Built on the research of Harold E. Wright and the Partridge Island Research Project: see <a href="CREDITS.md">Credits</a> and <a href="LICENSE.md">rights</a>.</sub>
+<sub>Partridge Island lies in the unceded homeland of the Wolastoqiyik (Wolastoqey Nation). The island is federal Crown land; the light is an active aid to navigation under the Canadian Coast Guard, and visits require permission. This is a <b>Partridge Island Heritage Collection.</b>, not yet reviewed for publication. Built on the research of Harold E. Wright and the Partridge Island Research Project: see <a href="CREDITS.md">Credits</a> and <a href="LICENSE.md">rights</a>.</sub>

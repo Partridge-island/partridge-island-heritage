@@ -2,7 +2,7 @@
 
 This index names the other people in the sources: island residents and their families, teachers and pupils, branch pilots of the port, tradesmen and suppliers paid from the island accounts (1846–1854), visitors and picnickers, journalists, and people named in incidents aboard ships at the island.
 
-**150 entries.** Download or search the full table as a spreadsheet: [`others.csv`](https://github.com/Partridge-island/partridge-island-data/blob/main/data/names/others.csv) in the data repository.
+**150 entries.** Download or search the full table as a spreadsheet: `others.csv` (collection archive) in the data repository.
 
 > [!NOTE]
 > **Sources and how reliable they are.**
@@ -309,9 +309,3 @@ This index names the other people in the sources: island residents and their fam
 [s34]: ../03-quarantine-station-and-1847/rs555-records.md
 [s35]: https://www.newspapers.com/image/1111432006/
 [s36]: https://www.newspapers.com/image/1111833607/
-
-
----
-
-<p align="center"><a href="README.md">↑ Names</a> &nbsp;·&nbsp; <a href="../14-researchers-and-credits/README.md">← 14. Researchers &amp; Credits</a> &nbsp;·&nbsp; <a href="../README.md#contents">Contents</a> &nbsp;·&nbsp; <a href="../16-biographies/README.md">16. Island Biographies →</a></p>
-

@@ -1012,10 +1012,3 @@ Every surname in the eight name indexes, with links to the page and letter where
 |---|---|
 | **Yealch** | [Drownings](drownings.md#y) (1) |
 | **Young** | [Soldiers](soldiers.md#y) (1) |
-
-
-
----
-
-<p align="center"><a href="README.md">↑ Names</a> &nbsp;·&nbsp; <a href="../14-researchers-and-credits/README.md">← 14. Researchers &amp; Credits</a> &nbsp;·&nbsp; <a href="../README.md#contents">Contents</a> &nbsp;·&nbsp; <a href="../16-biographies/README.md">16. Island Biographies →</a></p>
-

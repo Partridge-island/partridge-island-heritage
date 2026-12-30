@@ -1,7 +1,7 @@
 # Graveyards and markers
 
-<p align="center"><a href="images/p116-243.jpg"><img src="images/p116-243.jpg" width="760" alt="A group looking at a stone with a cross mounted on it, 1963"></a><br>
-<sub><b>A group looking at a stone with a cross mounted on it, 1963.</b> Provincial Archives of New Brunswick, P116-243. <a href="https://github.com/Partridge-island/partridge-island-media/blob/main/archives/panb-images/PANB_P116-243.jpg">Full resolution</a></sub></p>
+<p align="center"><img src="images/p116-243.jpg" width="760" alt="A group looking at a stone with a cross mounted on it, 1963"><br>
+<sub><b>A group looking at a stone with a cross mounted on it, 1963.</b> Provincial Archives of New Brunswick, P116-243. Full resolution available on request</sub></p>
 
 
 **Several burial grounds on the south shore of the island hold the quarantine dead, and almost all of the graves are unmarked.** Today three small fenced plots stand on a grassy promontory, with markers for the Catholic, Protestant and Jewish dead, and a fourth marker for the remains reburied in 1985.
@@ -25,7 +25,7 @@ The dead were buried in several places over 150 years, and the sources disagree 
 | 41 | **Unmarked Irish graves "below ... the sad little beach"; south-facing burial ground with white wild roses** | 1984; 2017 | 🟠 approximate, from text |
 
 
-<sub>Locations: 🟢 survives on the ground or in the 2025 LiDAR · 🟡 placed from Heritage Resources sheets (±30 m) · 🟠 approximate, from written descriptions · ⚪ recorded, not placed. Data: <a href="https://github.com/Partridge-island/partridge-island-data/blob/main/data/burials/burial_grounds_and_memorials.csv">burial_grounds_and_memorials.csv</a>.</sub>
+<sub>Locations: 🟢 survives on the ground or in the 2025 LiDAR · 🟡 placed from Heritage Resources sheets (±30 m) · 🟠 approximate, from written descriptions · ⚪ recorded, not placed. Data: burial_grounds_and_memorials.csv (collection archive).</sub>
 
 ## What stands there
 
@@ -66,9 +66,3 @@ In 1985, around the rededication of the Cross, the Partridge Island Research Pro
 [^cbc17]: CBC News, 28 Jul 2017: <https://www.cbc.ca/news/canada/new-brunswick/get-a-tour-of-saint-john-s-abandoned-historic-partridge-island-1.4223873>.
 [^cat]: [Archives catalogue](../12-archive-and-sources/archives-catalogue.md): PANB P366\3259, P211\1\4612, P211\2\12519, P211\2\13531.
 [^pc]: Parks Canada, "Partridge Island Quarantine Station National Historic Site of Canada": <https://www.pc.gc.ca/apps/DFHD/page_nhs_eng.aspx?id=191>.
-
-
----
-
-<p align="center"><a href="README.md">↑ Cemeteries &amp; Memorials</a> &nbsp;·&nbsp; <a href="../03-quarantine-station-and-1847/README.md">← 3. Quarantine Station &amp; 1847</a> &nbsp;·&nbsp; <a href="../README.md#contents">Contents</a> &nbsp;·&nbsp; <a href="../05-military-defences/README.md">5. Military Defences →</a></p>
-

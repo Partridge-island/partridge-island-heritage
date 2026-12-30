@@ -1,7 +1,7 @@
 # How many are buried on the island?
 
-<p align="center"><a href="images/p116-258.jpg"><img src="images/p116-258.jpg" width="420" alt="The Celtic Cross in 1927, with the inscription visible at the base"></a><br>
-<sub><b>The Celtic Cross in 1927, with the inscription visible at the base.</b> Provincial Archives of New Brunswick, P116-258. <a href="https://github.com/Partridge-island/partridge-island-media/blob/main/archives/panb-images/PANB_P116-258.jpg">Full resolution</a></sub></p>
+<p align="center"><img src="images/p116-258.jpg" width="420" alt="The Celtic Cross in 1927, with the inscription visible at the base"><br>
+<sub><b>The Celtic Cross in 1927, with the inscription visible at the base.</b> Provincial Archives of New Brunswick, P116-258. Full resolution available on request</sub></p>
 
 
 **Nobody knows, and the published figures range from about 600 to about 2,000.** No burial register for the island has been found. This page lists each figure with who gave it, and explains what the numbers may be counting.
@@ -12,7 +12,7 @@
 |---|---|---|
 | **About 600** | "of whom 600 were buried in this island": the 1847 Irish dead | Celtic Cross tablet, 1927; *Telegraph-Journal*, 1894 ("over 600") and 1924; *Times-Globe*, 1933[^tablet][^bg] |
 | **601** | "601 of them are buried in a mass grave on the island" | Parks Canada, statement of significance for the National Historic Site (from the 1974, 1983 and 1984 Board minutes and a 2001 Commemorative Integrity Statement)[^pc] |
-| **850** | "Contrary to popular belief" there are not thousands of Irish buried there, "only 850" (Harold Wright, 2014) | *Your Saint John*, 27 Feb 2014[^debunk] |
+| **850** | Estimate of Irish famine burials (Harold Wright, 2014) | *Your Saint John*, 27 Feb 2014[^debunk] |
 | **About 1,000** | Wright's estimate of those still buried (as retold in 2025) | *Telegraph-Journal*, 1 Jan 2025[^tj25] |
 | **Nearly 1,500** | "Close upon fifteen hundred" died of 3,000 landed in 1847 | *Daily Telegraph*, 3 Nov 1875[^bg] |
 | **About 2,000** | Six graveyards holding about 2,000 burials over the station's life, about half of them Irish | New Ireland NB, Irish Canadian Cultural Association[^ni] |
@@ -46,9 +46,3 @@ The [names index](../15-names/burials-and-memorials.md) holds every person the r
 [^cbc17]: CBC News, 28 Jul 2017: <https://www.cbc.ca/news/canada/new-brunswick/get-a-tour-of-saint-john-s-abandoned-historic-partridge-island-1.4223873>.
 [^whalen]: J. M. Whalen, "'Allmost as bad as Ireland': Saint John, 1847," *Archivaria* 1980 (short extracts; cited only), citing C.O. 188/101 and 188/102.
 [^legion]: Linda Hersey, "The Sad Story of Partridge Island," *Legion Magazine*, 1 Sep 2007: <https://legionmagazine.com/the-sad-story-of-partridge-island/>.
-
-
----
-
-<p align="center"><a href="README.md">↑ Cemeteries &amp; Memorials</a> &nbsp;·&nbsp; <a href="../03-quarantine-station-and-1847/README.md">← 3. Quarantine Station &amp; 1847</a> &nbsp;·&nbsp; <a href="../README.md#contents">Contents</a> &nbsp;·&nbsp; <a href="../05-military-defences/README.md">5. Military Defences →</a></p>
-

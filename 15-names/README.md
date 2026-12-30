@@ -1,7 +1,7 @@
 # 15. Names
 
-<p align="center"><a href="images/p116-186.jpg"><img src="images/p116-186.jpg" width="100%" alt="A group with tennis racquets on Partridge Island"></a><br>
-<sub><b>A group with tennis racquets on Partridge Island.</b> Provincial Archives of New Brunswick, P116-186. <a href="https://github.com/Partridge-island/partridge-island-media/blob/main/archives/panb-images/PANB_P116-186.jpg">Full resolution</a></sub></p>
+<p align="center"><img src="images/p116-186.jpg" width="100%" alt="A group with tennis racquets on Partridge Island"><br>
+<sub><b>A group with tennis racquets on Partridge Island.</b> Provincial Archives of New Brunswick, P116-186. Full resolution available on request</sub></p>
 
 
 **Every person named in the Collection's sources, in one place.** These master indexes gather the names from the quarantine records of 1846–48, the keepers' and hospital records, the 1939–41 war diary, newspaper notices from 1799 onwards, and the research behind every chapter. Each index has its own page, with a note on its sources, an A–Z table and a link from every name to the record or scan it comes from.
@@ -25,7 +25,7 @@
 - **Search the page.** Use your browser's find (Ctrl+F or ⌘F) for a surname, or start from [Every surname](every-surname.md).
 - **Try other spellings.** Clerks and printers spelled names as they heard them. *Reed* is also *Reid*; *McCarthy* is also *McCarty* and *Carty*; *Doherty* is also *Dougherty*.
 - **Follow the source.** The last column links to the newspaper notice, the scan or the Collection page. Machine-read names (the war diary) must be checked against the scan.
-- **Use the spreadsheets.** Every index is a CSV in the [data repository](https://github.com/Partridge-island/partridge-island-data/tree/main/data/names), with the same columns and full source links.
+- **Use the spreadsheets.** Every index is a CSV in the data repository (collection archive), with the same columns and full source links.
 
 ## Columns
 
@@ -49,9 +49,3 @@
 
 > [!NOTE]
 > These indexes name people as the historical records name them. They give no contact details for living people and contain no private family research.
-
-
----
-
-<p align="center"><a href="../14-researchers-and-credits/README.md">← 14. Researchers &amp; Credits</a> &nbsp;·&nbsp; <a href="../README.md#contents">Contents</a> &nbsp;·&nbsp; <a href="../16-biographies/README.md">16. Island Biographies →</a></p>
-

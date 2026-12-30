@@ -1,7 +1,7 @@
 # Diaries & Journals
 
-<p align="center"><a href="images/p203-1.jpg"><img src="images/p203-1.jpg" width="100%" alt="View of Partridge Island, about 1910"></a><br>
-<sub><b>View of Partridge Island, about 1910.</b> Provincial Archives of New Brunswick, P203-1. <a href="https://github.com/Partridge-island/partridge-island-media/blob/main/archives/panb-images/PANB_P203-1.jpg">Full resolution</a></sub></p>
+<p align="center"><img src="images/p203-1.jpg" width="100%" alt="View of Partridge Island, about 1910"><br>
+<sub><b>View of Partridge Island, about 1910.</b> Provincial Archives of New Brunswick, P203-1. Full resolution available on request</sub></p>
 
 
 **Every diary, journal and logbook found so far that was written on Partridge Island, or by someone who served or was quarantined there.** For each one: who wrote it, when, where it is held, a link, whether it can be read online, and what a reader would need to do to see it. Short quotations are cited; nothing is reproduced in full.
@@ -71,7 +71,7 @@ The 1837 passenger's account is the earliest diary found that mentions the islan
 
 ## Other diaries Harold Wright gathered
 
-Two newspaper items show that Harold Wright held more island diaries than the one he published. In 1981 a *Telegraph-Journal* profile (5 September 1981, p. 15; [page image](https://www.newspapers.com/image/1110215138/)) says he "has several diaries kept by people who lived on the island." At the July 1983 reunion of about 125 former residents (*Times-Globe*, 11 July 1983, p. 2; [page image](https://www.newspapers.com/image/1114589293/)), he "has delved into files of photographs, diaries and documents." Neither names a writer. **Which diaries these were, and where they are now, is unknown**; Wright (see [his biography](harold-e-wright.md)) is the person to ask.
+Two newspaper items show that Harold Wright held more island diaries than the one he published. In 1981 a *Telegraph-Journal* profile (5 September 1981, p. 15; [page image](https://www.newspapers.com/image/1110215138/)) says he "has several diaries kept by people who lived on the island." At the July 1983 reunion of about 125 former residents (*Times-Globe*, 11 July 1983, p. 2; [page image](https://www.newspapers.com/image/1114589293/)), he "has delved into files of photographs, diaries and documents." Neither names a writer. **Which diaries these were, and where they are now, is unknown**; Wright (see his biography) is the person to ask.
 
 ## Newspaper leads not yet opened
 
@@ -130,9 +130,3 @@ Diary-keepers with biography pages still to come:
 [^legion]: Linda Hersey, "The Sad Story Of Partridge Island," *Legion Magazine*, 1 September 2007: <https://legionmagazine.com/the-sad-story-of-partridge-island/>.
 [^borealia]: Brent Wilson, "New Brunswick's Militia and Home Defence During the Great War," *Borealia*, 4 January 2021: <https://earlycanadianhistory.ca/2021/01/04/new-brunswicks-militia-and-home-defence-during-the-great-war/>.
 [^piercy]: "Matthew Piercy and Agnes Moffit," Michael A. O'Neill's family history site: <https://www.mikeoneill.us/raseroneill/biographies/piercy-moffit/>. The diary's own dates run from 29 May; the Quarantine Island anchorage is 9 to 11 June 1837. Smithsonian: Joseph Henry's notebook is cited in [Keepers of the light](../02-light-station-and-fog-alarm/keepers.md).
-
-
----
-
-<p align="center"><a href="README.md">↑ Island Biographies</a> &nbsp;·&nbsp; <a href="../15-names/README.md">← 15. Names</a> &nbsp;·&nbsp; <a href="../README.md#contents">Contents</a></p>
-

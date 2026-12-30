@@ -1,7 +1,7 @@
 # Keepers of the light
 
-<p align="center"><a href="images/p61-413.jpg"><img src="images/p61-413.jpg" width="420" alt="Thomas McGowan of Partridge Island, assistant keeper and later quarantine steward"></a><br>
-<sub><b>Thomas McGowan of Partridge Island, assistant keeper and later quarantine steward.</b> Provincial Archives of New Brunswick, P61-413. <a href="https://github.com/Partridge-island/partridge-island-media/blob/main/archives/panb-images/PANB_P61-413.jpg">Full resolution</a></sub></p>
+<p align="center"><img src="images/p61-413.jpg" width="420" alt="Thomas McGowan of Partridge Island, assistant keeper and later quarantine steward"><br>
+<sub><b>Thomas McGowan of Partridge Island, assistant keeper and later quarantine steward.</b> Provincial Archives of New Brunswick, P61-413. Full resolution available on request</sub></p>
 
 
 **This page lists everyone known to have kept the Partridge Island light or fog alarm, from 1791 to the 1980s.** Head keepers are fairly well known; most assistants are not. Dates often conflict between sources, so each entry carries a confidence mark.
@@ -12,7 +12,7 @@
 > **Biographies:** [James Woodburn Wilson](../16-biographies/james-wilson.md), keeper 1873 to 1900. For the diaries and logbooks found for the island (and the keepers' diaries looked for and not found), see [Diaries & Journals](../16-biographies/diaries-and-journals.md).
 
 > [!NOTE]
-> Harold E. Wright counted "over two dozen light keepers and their assistants" over almost two hundred years, eight of them of Irish background. Other accounts say about three dozen. The list below has about sixteen head keepers; finding the rest is [open questions 5 and 6](../13-open-questions/README.md).
+> Published counts estimate between two dozen and three dozen light keepers and assistants over nearly two centuries (Wright; Lighthouse Friends). The list below has about sixteen head keepers; finding the rest is [open questions 5 and 6](../13-open-questions/README.md).
 
 ## The list
 
@@ -49,7 +49,7 @@
 | **Father of Edward Richard** | assistant keeper | Sept 1950 | ✅ documented | Not named |
 | **Louis Latimer** | assistant keeper | 1958 | ✅ documented | Under Thomas Furness |
 
-<sub>Generated from <a href="https://github.com/Partridge-island/partridge-island-data/blob/main/data/keepers/keepers.csv">keepers.csv</a> in the data repository. Confidence: ✅ documented in a contemporary source · 📋 compiled list (Lighthouse Friends) · ❔ provisional.</sub>
+<sub>Generated from keepers.csv (collection archive) in the data repository. Confidence: ✅ documented in a contemporary source · 📋 compiled list (Lighthouse Friends) · ❔ provisional.</sub>
 
 
 ## What the early records show
@@ -146,7 +146,7 @@ The research tables behind the list, with every source and conflict. They are wi
 
 **Charles Mitchell** is named as a Partridge Island keeper by his grandson Stephen Mitchell (CBC, 8 Aug. 2020) and in Wikipedia / John Wood’s short lists, but he is **not** on the LHF head-keeper list. The family account is that Charles kept the light on Partridge Island and then at Cape Spencer in the **1920s**. He is treated below as a probable assistant, not a proven principal.
 
-Harold E. Wright / New Ireland NB: “For almost two hundred years over two dozen light keepers and their assistants lived on the island. Eight of these keepers were of Irish extraction.” Wikipedia and MyNewBrunswick say “about three dozen” keepers and assistants. The head-keeper list above is about sixteen names; the remainder would be assistants and any principals not yet identified. Wright’s full compiled list was not found online. <https://newirelandnb.ca/quarantine-stations/partridge-island>
+Published summaries estimate more than two dozen light keepers and assistants over nearly two centuries, including several of Irish background (Wright, New Ireland NB). Wikipedia and MyNewBrunswick say “about three dozen” keepers and assistants. The head-keeper list above is about sixteen names; the remainder would be assistants and any principals not yet identified. Wright’s full compiled list was not found online. <https://newirelandnb.ca/quarantine-stations/partridge-island>
 
 </details>
 
@@ -249,9 +249,3 @@ Lighthouse Friends (Kraig Anderson), keeper list and narrative, https://www.ligh
 [^benson-obit]: "Laurence Benson Obituary," *Telegraph-Journal* / Remembering.ca, published 16 March 2021, https://telegraph-journal.remembering.ca/obituary/laurence-benson-1081807942 · Gannet Rock keeper list, Lighthouse Friends, https://www.lighthousefriends.com/light.asp?ID=1384 · "Mina Geraldine Benson," InMemoriam.ca (Ells Funeral Home), 2015, http://www.inmemoriam.ca/view-announcement-507447-mina-geraldine-benson.html.
 [^psae]: "Ralph Allen Eldridge," 2024 Public Service Award of Excellence, Government of Canada, https://www.canada.ca/en/government/publicservice/workforce/awards-recognition-special-events/public-service-award-excellence/public-service-award-excellence-2024.html · Green's Point keeper list, Lighthouse Friends, https://www.lighthousefriends.com/light.asp?ID=1024 · Machias Seal Island keeper list, Lighthouse Friends, https://www.lighthousefriends.com/light.asp?ID=1371.
 [^furness-son]: "Obituary for Thomas William Furness," Fundy Funeral Home, Saint John, 23 February 2007, https://www.fundyfuneralhome.com/obituary/Thomas-Furness. Used only for the parents' names and the fact that both were already deceased; surviving relatives are not listed here.
-
-
----
-
-<p align="center"><a href="README.md">↑ Light Station &amp; Fog Alarm</a> &nbsp;·&nbsp; <a href="../01-the-island/README.md">← 1. The Island</a> &nbsp;·&nbsp; <a href="../README.md#contents">Contents</a> &nbsp;·&nbsp; <a href="../03-quarantine-station-and-1847/README.md">3. Quarantine Station &amp; 1847 →</a></p>
-

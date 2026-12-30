@@ -2,7 +2,7 @@
 
 This index names everyone in the [Drownings](../08-drownings/README.md) chapter, plus a few deaths found while building the index, and the survivors and rescuers named in the same accounts. Each entry carries the status used in the chapter: Confirmed, Probable or Possible.
 
-**95 entries.** Download or search the full table as a spreadsheet: [`drownings.csv`](https://github.com/Partridge-island/partridge-island-data/blob/main/data/names/drownings.csv) in the data repository.
+**95 entries.** Download or search the full table as a spreadsheet: `drownings.csv` (collection archive) in the data repository.
 
 > [!NOTE]
 > **Sources and how reliable they are.**
@@ -37,7 +37,7 @@ This index names everyone in the [Drownings](../08-drownings/README.md) chapter,
 | Surname | Given names | Variants | Role / details | Date(s) | Ship | Age / origin | Source |
 |---|---|---|---|---|---|---|---|
 | **Chute** | Nelson |  | lost from the schooner *Robert* near the island; eldest son of Thomas Chute [Confirmed] | 11 Oct 1840 |  | of Clements NS | [Drownings table B12: NB Courier, 7 Nov 1840][s7] |
-| **Cline** | Richard |  | pilot aboard the *Tormentor* (survived) [General / tunnels] | A Saint John resident told r/GhostAdventures the island is "rumoured to be quite haunted," citing the famine burials, both world wars, tunnels and ruined buildings, and wishing the TV crew would be "stranded" there. No personal experience was offered. |  |  | [Drownings table B27: Rumour only. Ghost Adventures has not recorded an episode on the island][s8] |
+| **Cline** | Richard |  | pilot aboard the *Tormentor* (survived) | 7 Nov 1872 | *Tormentor* |  | [Drownings table (ch. 8)](../08-drownings/README.md) |
 | **Collins** | Edward | William (Wm) in one account | drowned with pilot Walsh [Not stated on the page (likely from the same visit as rows 21 and A1 no. 6)] | "Partridge Island clear voice." The same 2017 visit. The caption offers "a voice that is pretty hard to miss" for listeners who struggled to hear other EVPs, and addresses a viewer named Sharon. The clip itself was not transcribed; the words spoken are not quoted on the page. |  |  | [Drownings table B22: **New EVP claim**, not in Part A. Treat as the team's interpretation of a recording, not an independently reviewed trans][s5] |
 | **Corkery** | Michael | William in one account | drowned with pilot Walsh [Not stated on the page (likely from the same visit as rows 21 and A1 no. 6)] | "Partridge Island clear voice." The same 2017 visit. The caption offers "a voice that is pretty hard to miss" for listeners who struggled to hear other EVPs, and addresses a viewer named Sharon. The clip itself was not transcribed; the words spoken are not quoted on the page. |  |  | [Drownings table B22: **New EVP claim**, not in Part A. Treat as the team's interpretation of a recording, not an independently reviewed trans][s5] |
 | **Cosman** | Blanchard |  | cook, Pilot Boat No. 1 [Possible (approaches, not at PI)] | 14 Jan 1957 |  |  | [Drownings table C5: CBC, 2023][s9] |
@@ -49,12 +49,12 @@ This index names everyone in the [Drownings](../08-drownings/README.md) chapter,
 | Surname | Given names | Variants | Role / details | Date(s) | Ship | Age / origin | Source |
 |---|---|---|---|---|---|---|---|
 | **Daly** | John |  | drowned from the sloop *Ploughboy* off the island; Joseph Daly offered a reward for the body [Confirmed] | 9 Feb 1824 |  | of Saint John | [Drownings table B3: NB Courier, 28 Feb 1824][s10] |
-| **Daly** | John |  | pilot of the pilot boat *Tormentor*, lying off the island [General / tunnels] | A Saint John resident told r/GhostAdventures the island is "rumoured to be quite haunted," citing the famine burials, both world wars, tunnels and ruined buildings, and wishing the TV crew would be "stranded" there. No personal experience was offered. |  | aged 24 | [Drownings table B27: Rumour only. Ghost Adventures has not recorded an episode on the island][s8] |
+| **Daly** | John |  | pilot of the pilot boat *Tormentor*, lying off the island | 7 Nov 1872 | *Tormentor* | aged 24 | [Drownings table (ch. 8)](../08-drownings/README.md) |
 | **Daly** | John Patrick | J. P. Daley | OS, HDC 15; lost [Confirmed] | 14 Apr 1943, about 2:47 p.m. |  |  | [Drownings table C4: Times-Globe, 15 Apr 1943:  ; TJ][s11] |
-| **Daly** | Margaret |  | drowned with her sister Harriet Stanly [General] | Harold Wright wrote that the island "is alive with tales of life, death, disasters, ghosts and buried treasures," and listed "folklore-ghoststories, buried treasure" among proposed park themes. He named no apparition in this article. |  |  | [Drownings table B20: Telegraph-Journal, 2 Mar 1985, p.11, "Partridge Island Could Be As Popular As Alcatraz."   \| General colour, not a new s][s12] |
+| **Daly** | Margaret |  | drowned with her sister Harriet Stanly when a small boat to Mispec upset near the island | 13 Aug 1856 |  |  | [Drownings table (ch. 8)](../08-drownings/README.md) |
 | **Davis** | John |  | seaman; boat upset near the island going down to the brig *Hammond* [Confirmed] | 9 Jun 1847 |  |  | [Drownings table B16: NB Courier, 12 Jun 1847][s13] |
 | **Dawson** | Michael |  | typhus passenger from the *Middleton*; threw himself overboard at the quarantine anchorage [The full text, now read] | "When Ghosts Walked," by Jean A. MacCallum, Evening Times-Globe, p. 6. Now transcribed. It opens by listing pirates, Indians, Irish graves and banshees, then says "strangely enough, the Island ghosts are not Pirates, Indians, nor Irishmen." It tells the Black Dog (2c), the moaning buoy (11a), the White Lady (2d, and the Great War sentry), the hanged soldier and his hook (2), the red-coat in the raspberry lane (2e) and her own fog shadow (11b). |  | aged 28 | [Drownings table B19: Page image (subscription):  ; transcript: sources/newspaper-transcripts/1931/1931-07-21_timesglobe_p6.md ; clipping:  \|][s14] |
-| **Doherty** | John |  | missing after leaving the island by sailboat for Reed's Point [General] | A local comment on a haunted-places thread: there is "lots of abandoned stuff on partridge Island to explore," but "It's not haunted though, because ghosts aren't real." |  | of Partridge Island | [Drownings table B28: A sceptical local view, not an experience][s15] |
+| **Doherty** | John |  | missing after leaving the island by sailboat for Reed's Point | 14 Nov 1874 |  |  | [Drownings table (ch. 8)](../08-drownings/README.md) |
 | **Doherty** | Michael |  | lost with George Gibbs; body never found [Confirmed] | 18 Jan 1887 |  | about 17 | [Drownings table B35: Saint John Globe, 20 Jan 1887][s16] |
 | **Duggan** | Peter |  | pilot apprentice; knocked overboard from the pilot boat *Howard D. Troop* east of the bell buoy [A stairwell in the ruins] | A Reddit Halloween thread opener described walking "down a dimly lit stairwell in the ruins of partridge Island" and noticing that a phone camera in the dark can "see much more than the naked eye," so that the screen may show "things lurking in the dark that you cannot see." He offered no sighting, sound or named spirit. |  | aged 21 | [Drownings table B26: Part A said this thread could not be read (403). The post was recovered through a comment archive. Replies pointed peopl][s17] |
 | **Durkee** | James |  | knocked overboard by the foresail of the schooner *Ben Killam*, 10 miles off the island [Possible (offshore)] | 1 Dec 1877 |  |  | [Drownings table B30: Chignecto Post, 6 Dec 1877][s18] |
@@ -80,8 +80,8 @@ This index names everyone in the [Drownings](../08-drownings/README.md) chapter,
 | **Galbraith** | Howard |  | lost with Samuel Ferguson [Possible] | 9 Jul 1915 |  | aged 22 | [Drownings table C2: Evening Times-Globe, 3 Jul 1933, p.8][s21] |
 | **Gibbs** | George |  | left the island by boat to go shooting; boat found smashed on the south side; body never found; married, four children living on the island [Confirmed] | 18 Jan 1887 |  |  | [Drownings table B35: Saint John Globe, 20 Jan 1887][s16] |
 | **Gilbraith** | Maria |  | skiff capsized off Sand Point bar / Negro Point [Shore / island in general] | Discover Saint John "Spooky Speculations" (already A1 no. 5): guided-excursion visitors "often speak of an overwhelming sense of dread" on landing, "voices carried on the wind," and "sudden cold drafts in the dead of summer," tied to the 1847 dead. The page itself calls the ghost stories "all speculation." |  | aged 17; of Pisarinco | [Drownings table B25: Tourism writing, not a dated first-hand report. The 16 Oct 2024 date is earlier than the reprint cited in A1 no. 5][s22] |
-| **Glen** | — |  | seaman; fell overboard from the bark *Arklow* off the island [https://www.discoversaintjohn.com/spooky-speculations ; https://thebaron.ca/david-goss-and-a-haunted-saint-john-creepy-capers-and-curiosities-of-the-port-city/] | Madame / Lady La Tour wandering the waterfront or the shore at Place Fort La Tour, in a gray silk dress in the older Navy Island telling (A3 no. 13), or as sobs and a woman staring into the harbour in the 2024 tourism version. Dorothy Dearborn included a Lady La Tour tale in New Brunswick Haunted Houses, according to a UNBSJ student interview with David Goss. |  |  | [Drownings table B33: Fort La Tour / Navy Island / the harbourfront, not Partridge Island][s22] |
-| **Griffin** | John |  | clerk; a pleasure sail by four young men; boat upset near the island [Underground / tunnels, by the title] | "Partridge Island Underground Ghosts." Caption: "Part 2 of our last visit to the very isolated and haunted island" used as a quarantine site in 1847. Implies a later visit than 2017, with a Part 1 that was not found as a separate titled page. |  |  | [Drownings table B23: A second investigation, two years after A1 no. 6. The page does not quote a specific voice or sighting][s23] |
+| **Glen** | — |  | seaman; fell overboard from the bark *Arklow* off the island | 11 Aug 1881 | *Arklow* |  | [Drownings table (ch. 8)](../08-drownings/README.md) |
+| **Griffin** | John |  | clerk; pleasure sail by four young men; boat upset near the island | 21 Jul 1861 |  |  | [Drownings table (ch. 8)](../08-drownings/README.md) |
 
 ### H
 
@@ -128,8 +128,8 @@ This index names everyone in the [Drownings](../08-drownings/README.md) chapter,
 | Surname | Given names | Variants | Role / details | Date(s) | Ship | Age / origin | Source |
 |---|---|---|---|---|---|---|---|
 | **Mabee** | Abraham |  | pilot; drowned near the island going out to the brig *Mary* of Plymouth; left a wife and six children [Confirmed] | May 1828 (a Friday) |  |  | [Drownings table B7: City Gazette, 28 May 1828][s3] |
-| **Magee** | Charles |  | saved from the same boat [General] | Harold Wright wrote that the island "is alive with tales of life, death, disasters, ghosts and buried treasures," and listed "folklore-ghoststories, buried treasure" among proposed park themes. He named no apparition in this article. |  |  | [Drownings table B20: Telegraph-Journal, 2 Mar 1985, p.11, "Partridge Island Could Be As Popular As Alcatraz."   \| General colour, not a new s][s12] |
-| **Maxwell** | — |  | Carleton boy; swamped returning from rowing a soldier to the island [Radar/radio tower ("Birdhouse"); WWII tunnels; cemetery / Celtic Cross] | VIP Adventures YouTube investigation, expanded. The host and his girlfriend Shauna crossed the breakwater at low tide, visited the Coast Guard helipad and lighthouse, the radar/"Birdhouse" ruins, the Celtic Cross, and the "haunted tunnels." At the graffiti-covered radar base he said the graffiti "gave a sense of being watched." In the tunnels, with one headlamp, he asked any spirits to "make your presence known." They reported no ghosts. He remained "not really a believer," though still jumpy at odd noises in the dark. He had heard of the island from a previous show and from the Sep 2015 VICE article (A1 no. 2b). |  |  | [Drownings table B24: This is A1 no. 7 with the experience now filled in. Commenter a Reddit user [handle removed] called the spooky framing a][s33] |
+| **Magee** | Charles |  | saved from the Mispec boat upset near the island | 13 Aug 1856 |  |  | [Drownings table (ch. 8)](../08-drownings/README.md) |
+| **Maxwell** | — |  | Carleton boy; swamped returning from rowing a soldier to the island | 18 Apr 1865 |  |  | [Drownings table (ch. 8)](../08-drownings/README.md) |
 | **McDougall** | Daniel | Donald M'Dougall (almanacs) | pilot; taken off the upturned hull by keeper Alexander Reed (survived) [Possible (at the Beacon; PI keeper made the rescue)] | 3 Mar 1840 |  |  | [Drownings table B11: NB Courier, 7 Mar 1840][s31] |
 | **McGinnis** | Duncan |  | knocked overboard by a sheet near the island [Confirmed] | 28 Dec 1827 |  | native of Scotland | [Drownings table B6: NB Courier, 29 Dec 1827][s34] |
 | **Milroy** | Andrew |  | Capt.; drowned between the island and Negrotown Point [Confirmed] | Oct 1825 (a Sunday) |  | aged 20 | [Drownings table B4: NB Courier, 22 Oct 1825][s35] |
@@ -180,8 +180,8 @@ This index names everyone in the [Drownings](../08-drownings/README.md) chapter,
 | **Seeley** | William | Seely | branch pilot; fell from the island landing steps onto the rocks (not a drowning) [Not more precise than the island; a sentry implies a military post or gun position] | The lady in white carrying her head under her arm. A sentry on the island saw a woman in white with her head under her arm, fired three shots at her, then fainted. Charles Enman, writing in 1990, dates the sighting to "70 years ago," which would be about 1920. No sentry is named, and no earlier telling was found online. |  | aged 34 | [Drownings table B17: Evening Times-Globe, 10 Jul 1990, p.27, "Island evokes ghosts, memory."   \| **The most specific named apparition found i][s12] |
 | **Smith** | Robert |  | mate of the *Maid of Scotland*; lost [Confirmed] | 1 Feb 1924, about 3:30 a.m. |  |  | [Drownings table C3: Moncton Transcript, 1 Feb 1924, p.1:  ;  ; SCC docket 04958][s24] |
 | **Soley** | — |  | three Soley brothers among the six lost from the schooner *Revenge*, wrecked near Cape Mispec [Possible (it was at Mispec, but PI's light was a factor)] | Nov 1835 |  |  | [Drownings table B9: NB Courier, 28 Nov 1835][s44] |
-| **Speers** | James S. |  | pilot aboard the *Tormentor* (survived) [General / tunnels] | A Saint John resident told r/GhostAdventures the island is "rumoured to be quite haunted," citing the famine burials, both world wars, tunnels and ruined buildings, and wishing the TV crew would be "stranded" there. No personal experience was offered. |  |  | [Drownings table B27: Rumour only. Ghost Adventures has not recorded an episode on the island][s8] |
-| **Stanly** | Harriet |  | drowned with her sister when a small boat to Mispec upset near the island [General] | Harold Wright wrote that the island "is alive with tales of life, death, disasters, ghosts and buried treasures," and listed "folklore-ghoststories, buried treasure" among proposed park themes. He named no apparition in this article. |  |  | [Drownings table B20: Telegraph-Journal, 2 Mar 1985, p.11, "Partridge Island Could Be As Popular As Alcatraz."   \| General colour, not a new s][s12] |
+| **Speers** | James S. |  | pilot aboard the *Tormentor* (survived) | 7 Nov 1872 | *Tormentor* |  | [Drownings table (ch. 8)](../08-drownings/README.md) |
+| **Stanly** | Harriet |  | drowned with her sister Margaret Daly when a small boat to Mispec upset near the island | 13 Aug 1856 |  |  | [Drownings table (ch. 8)](../08-drownings/README.md) |
 | **Steel** | Thomas |  | seaman; drowned with Jacob Pendex trying to board the brig *Louisa* [Confirmed] | Dec 1827 |  |  | [Drownings table B5: City Gazette, 19 Dec 1827][s39] |
 | **Sullivan** | James |  | lost from the bowsprit of the schooner *Digby*, about 15 miles from the island [https://www.discoversaintjohn.com/spooky-speculations ; historical marker: https://www.hmdb.org/m.asp?m=145600] | The Three Sisters Lamp. Tourism copy says the harbour range lights may be named for sisters who waited with lanterns for husbands who never came home. "Some believe the sisters never gave up waiting, and their spirits continue to wander the harbourfront." The same page says "no one has ever seen the sisters themselves." |  | aged 16–17; of Freeport NS | [Drownings table B32: Harbourfront / St. Patrick Park / Prince William Street, **not the island**. Marked as legend; the marker itself treats][s22] |
 
@@ -201,9 +201,9 @@ This index names everyone in the [Drownings](../08-drownings/README.md) chapter,
 | **Walsh** | Walter | Welsh | pilot; boat upset in a gale going out to the ship *Pilgrim*, 1.5 miles outside the island [Not stated on the page (likely from the same visit as rows 21 and A1 no. 6)] | "Partridge Island clear voice." The same 2017 visit. The caption offers "a voice that is pretty hard to miss" for listeners who struggled to hear other EVPs, and addresses a viewer named Sharon. The clip itself was not transcribed; the words spoken are not quoted on the page. |  |  | [Drownings table B22: **New EVP claim**, not in Part A. Treat as the team's interpretation of a recording, not an independently reviewed trans][s5] |
 | **Wambach** | Harding R. | Wamback | Skipper of Harbour Defence Craft 15 (RCNR); capsized at the bell buoy NE of the island; body found near Little River; buried at East LaHave [Confirmed] | 14 Apr 1943, about 2:47 p.m. |  | of Lunenburg | [Drownings table C4: Times-Globe, 15 Apr 1943:  ; TJ][s11] |
 | **Warner** | Edward |  | survived the same capsize [Probable] | 7 Aug 1893 |  |  | [Drownings table B39: Daily Telegraph, 8 Aug 1893][s25] |
-| **Whelpley** | Joseph |  | saved from the same boat [General] | Harold Wright wrote that the island "is alive with tales of life, death, disasters, ghosts and buried treasures," and listed "folklore-ghoststories, buried treasure" among proposed park themes. He named no apparition in this article. |  |  | [Drownings table B20: Telegraph-Journal, 2 Mar 1985, p.11, "Partridge Island Could Be As Popular As Alcatraz."   \| General colour, not a new s][s12] |
+| **Whelpley** | Joseph |  | saved from the Mispec boat upset near the island | 13 Aug 1856 |  |  | [Drownings table (ch. 8)](../08-drownings/README.md) |
 | **Whiting** | Johnston |  | cabinet maker; drowned with F. M. Jones [Probable] | 4 Dec 1843 |  | aged 22 | [Drownings table B13: NB Courier, 9 Dec 1843][s28] |
-| **Wilson** | James, Jr. |  | keeper's son; took cramps bathing in the slip on the north side of the island [Photo of the island] | An r/creepy photo post of the island. Comments discuss the quarantine history, the breakwater, and whether visiting is allowed. None claim a haunting. One off-topic YouTube joke link is unrelated. |  | aged 17 | [Drownings table B29: Atmosphere only][s46] |
+| **Wilson** | James, Jr. |  | keeper's son; took cramps bathing in the slip on the north side of the island | 3 Jul 1876 |  | aged 17 | [Drownings table (ch. 8)](../08-drownings/README.md) |
 | **Winterbottom** | Lt. |  | Royal Artillery; disappeared from the deck of the *Sir Robert Peel* lying at the island [Probable] | 2 Jun 1846 (night) |  |  | [Drownings table B15: NB Courier, 6 Jun 1846][s47] |
 
 ### Y
@@ -228,14 +228,12 @@ This index names everyone in the [Drownings](../08-drownings/README.md) chapter,
 [s5]: https://paranormal-videos.com/partridge-island-clear-voice_d94d981fc.html
 [s6]: https://archives2.gnb.ca/Search/NewspaperVitalStats/Details.aspx?culture=en-CA&guid=1b6c668e-0471-4c40-918c-b7c7f031b708
 [s7]: https://archives2.gnb.ca/Search/NewspaperVitalStats/Details.aspx?culture=en-CA&guid=a9cf603c-1ab2-48a0-afc7-4ae8d085c85b
-[s8]: https://www.reddit.com/r/GhostAdventures/comments/724vs6/who_here_has_a_hometown_they_want_the_gac_to_visit/
 [s9]: https://www.cbc.ca/news/canada/new-brunswick/port-saint-john-harbour-pilots-1.6860770
 [s10]: https://archives2.gnb.ca/Search/NewspaperVitalStats/Details.aspx?culture=en-CA&guid=48121e00-65d2-4b88-b54c-642118d0dfe1
 [s11]: https://legionmagazine.com/the-overzealous-skipper/
 [s12]: ../08-drownings/README.md
 [s13]: https://archives2.gnb.ca/Search/NewspaperVitalStats/Details.aspx?culture=en-CA&guid=aaf805ab-3aed-4e2f-949b-1238f0658e57
 [s14]: https://www.newspapers.com/image/1111432006/
-[s15]: https://www.reddit.com/r/newbrunswickcanada/comments/1g8fshd/hauntedabandoned_places_in_saint_john_and/
 [s16]: https://archives2.gnb.ca/Search/NewspaperVitalStats/Details.aspx?culture=en-CA&guid=f9a512ed-b2d6-4a44-8b3f-081c964db6bf
 [s17]: https://www.reddit.com/r/SaintJohnNB/comments/y51r88/spooky_stories_of_saint_john/
 [s18]: https://archives2.gnb.ca/Search/NewspaperVitalStats/Details.aspx?culture=en-CA&guid=3628c4eb-c361-4347-a297-f47a62cd2b17
@@ -253,7 +251,6 @@ This index names everyone in the [Drownings](../08-drownings/README.md) chapter,
 [s30]: https://archives2.gnb.ca/Search/NewspaperVitalStats/Details.aspx?culture=en-CA&guid=98372ac4-538e-400b-b6c9-c149c8665b18
 [s31]: https://archives2.gnb.ca/Search/NewspaperVitalStats/Details.aspx?culture=en-CA&guid=4ccbc52c-ebba-4000-a282-cd99ea727612
 [s32]: https://www.newspapers.com/search/?query=Partridge%20Island&dr_year=1958-1958
-[s33]: https://www.youtube.com/watch?v=hrnrYCkv9kY
 [s34]: https://archives2.gnb.ca/Search/NewspaperVitalStats/Details.aspx?culture=en-CA&guid=2f82c391-4610-41f2-9733-f417dc0befbf
 [s35]: https://archives2.gnb.ca/Search/NewspaperVitalStats/Details.aspx?culture=en-CA&guid=83b9336e-85a9-418a-88ad-d3ca6c945c0f
 [s36]: https://archives2.gnb.ca/Search/NewspaperVitalStats/Details.aspx?culture=en-CA&guid=c8f0ad4c-dd37-4c4d-939d-7d9f1e304b28
@@ -269,9 +266,3 @@ This index names everyone in the [Drownings](../08-drownings/README.md) chapter,
 [s46]: https://www.reddit.com/r/creepy/comments/59wlj4/partridge_island_nb_canada/
 [s47]: https://archives2.gnb.ca/Search/NewspaperVitalStats/Details.aspx?culture=en-CA&guid=18bf23ea-5cdd-4534-96b5-26706bf0d791
 [s48]: https://archives2.gnb.ca/Search/NewspaperVitalStats/Details.aspx?culture=en-CA&guid=de88c407-81a6-4dee-8d8f-555fe8e9f51f
-
-
----
-
-<p align="center"><a href="README.md">↑ Names</a> &nbsp;·&nbsp; <a href="../14-researchers-and-credits/README.md">← 14. Researchers &amp; Credits</a> &nbsp;·&nbsp; <a href="../README.md#contents">Contents</a> &nbsp;·&nbsp; <a href="../16-biographies/README.md">16. Island Biographies →</a></p>
-

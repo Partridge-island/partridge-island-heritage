@@ -1,7 +1,7 @@
 # 7. People & Island Life
 
-<p align="center"><a href="images/p194-2213.jpg"><img src="images/p194-2213.jpg" width="100%" alt="Students at the Partridge Island School"></a><br>
-<sub><b>Students at the Partridge Island School.</b> Provincial Archives of New Brunswick, P194-2213. <a href="https://github.com/Partridge-island/partridge-island-media/blob/main/archives/panb-images/PANB_P194-2213.jpg">Full resolution</a></sub></p>
+<p align="center"><img src="images/p194-2213.jpg" width="100%" alt="Students at the Partridge Island School"><br>
+<sub><b>Students at the Partridge Island School.</b> Provincial Archives of New Brunswick, P194-2213. Full resolution available on request</sub></p>
 
 
 **Partridge Island was never only a station. It was a small community, with families, a school, gardens, boats and holidays.** Doctors and stewards, keepers and their children, soldiers and teachers all lived here, alongside the thousands who passed through in quarantine. This chapter is about them.
@@ -10,7 +10,7 @@
 
 ## Who lived here
 
-Harold Wright, speaking about "Living on Partridge Island," said hundreds of people lived on the island over the years, and that there were parties, dances and sports.[^wright] In 1948 there were three families on the island: the keeper Harold Lauder's, the assistant keeper Eric Hazelwood's, and the radio-beacon operator John Reid's.[^keepers]
+Over two centuries, hundreds of people lived on Partridge Island as keepers, quarantine staff, soldiers and their families, with schools, social gatherings and sports alongside the station's work.[^wright] In 1948 there were three families on the island: the keeper Harold Lauder's, the assistant keeper Eric Hazelwood's, and the radio-beacon operator John Reid's.[^keepers]
 
 > [!TIP]
 > **Looking for a particular person?** Every name in the Collection's sources is in the [master name indexes](../15-names/README.md): keepers, staff, soldiers, patients and immigrants, the dead, drownings, wrecks and residents.
@@ -40,9 +40,9 @@ Sources: PANB RS555 and Irish Portal; newspapers; PANB catalogue.[^staff]
 
 <table>
 <tr>
-<td align="center" valign="top" width="33%"><a href="images/ip-39.jpg"><img src="images/ip-39.jpg" width="250" alt="Dr James Patrick Collins (about 1824-1847), painting"></a><br><sub>Dr James Patrick Collins (about 1824-1847), painting<br><i>Provincial Archives of New Brunswick, P110-225 (Irish Portal item 39)</i></sub></td>
-<td align="center" valign="top" width="33%"><a href="images/ip-18.jpg"><img src="images/ip-18.jpg" width="250" alt="Dr William Stenning Harding, who survived typhus in 1847 and served the island for decades"></a><br><sub>Dr William Stenning Harding, who survived typhus in 1847 and served the island for decades<br><i>Provincial Archives of New Brunswick, Irish Portal, item 18 (family photographs, PANB P774)</i></sub></td>
-<td align="center" valign="top" width="33%"><a href="images/p61-413.jpg"><img src="images/p61-413.jpg" width="250" alt="Thomas McGowan of Partridge Island, assistant keeper and later quarantine steward"></a><br><sub>Thomas McGowan of Partridge Island, assistant keeper and later quarantine steward<br><i>Provincial Archives of New Brunswick, P61-413</i></sub></td>
+<td align="center" valign="top" width="33%"><img src="images/ip-39.jpg" width="250" alt="Dr James Patrick Collins (about 1824-1847), painting"><br><sub>Dr James Patrick Collins (about 1824-1847), painting<br><i>Provincial Archives of New Brunswick, P110-225 (Irish Portal item 39)</i></sub></td>
+<td align="center" valign="top" width="33%"><img src="images/ip-18.jpg" width="250" alt="Dr William Stenning Harding, who survived typhus in 1847 and served the island for decades"><br><sub>Dr William Stenning Harding, who survived typhus in 1847 and served the island for decades<br><i>Provincial Archives of New Brunswick, Irish Portal, item 18 (family photographs, PANB P774)</i></sub></td>
+<td align="center" valign="top" width="33%"><img src="images/p61-413.jpg" width="250" alt="Thomas McGowan of Partridge Island, assistant keeper and later quarantine steward"><br><sub>Thomas McGowan of Partridge Island, assistant keeper and later quarantine steward<br><i>Provincial Archives of New Brunswick, P61-413</i></sub></td>
 </tr>
 </table>
 
@@ -60,8 +60,8 @@ The light-station families are described in [Keepers of the light](../02-light-s
 
 <table>
 <tr>
-<td align="center" valign="top" width="50%"><a href="images/p116-189.jpg"><img src="images/p116-189.jpg" width="380" alt="A large group of men in uniform, Partridge Island"></a><br><sub>A large group of men in uniform, Partridge Island<br><i>Provincial Archives of New Brunswick, P116-189</i></sub></td>
-<td align="center" valign="top" width="50%"><a href="images/p116-184.jpg"><img src="images/p116-184.jpg" width="380" alt="Five signalmen at Partridge Island holding flags"></a><br><sub>Five signalmen at Partridge Island holding flags<br><i>Provincial Archives of New Brunswick, P116-184</i></sub></td>
+<td align="center" valign="top" width="50%"><img src="images/p116-189.jpg" width="380" alt="A large group of men in uniform, Partridge Island"><br><sub>A large group of men in uniform, Partridge Island<br><i>Provincial Archives of New Brunswick, P116-189</i></sub></td>
+<td align="center" valign="top" width="50%"><img src="images/p116-184.jpg" width="380" alt="Five signalmen at Partridge Island holding flags"><br><sub>Five signalmen at Partridge Island holding flags<br><i>Provincial Archives of New Brunswick, P116-184</i></sub></td>
 </tr>
 </table>
 
@@ -76,7 +76,6 @@ A few islanders have a biography page of their own. Groups stay on this page; in
 - **[James Woodburn Wilson](../16-biographies/james-wilson.md)**: 1832 to 1911; keeper of the light 1873 to 1900.
 - **[Nellie McGowan](../16-biographies/nellie-mcgowan.md)**: steward's daughter; kept a diary on the island in 1902.
 - **[David Laurence (Larry) MacLaren](../16-biographies/david-laurence-maclaren.md)**: 1893 to 1960; officer of the 6th Siege Battery, mayor, minister, Lieutenant-Governor.
-- **[Harold E. Wright](../16-biographies/harold-e-wright.md)**: historian; founder of the Partridge Island Research Project (1977).
 
 
 Also in that chapter: [Diaries & Journals](../16-biographies/diaries-and-journals.md), every diary and logbook found that was written on the island.
@@ -93,9 +92,9 @@ A 1923 photograph of the island school, shared with the UMass Boston "Mass. Memo
 
 <table>
 <tr>
-<td align="center" valign="top" width="33%"><a href="images/p116-186.jpg"><img src="images/p116-186.jpg" width="250" alt="A group with tennis racquets on Partridge Island"></a><br><sub>A group with tennis racquets on Partridge Island<br><i>Provincial Archives of New Brunswick, P116-186</i></sub></td>
-<td align="center" valign="top" width="33%"><a href="images/p116-191.jpg"><img src="images/p116-191.jpg" width="250" alt="Two women sitting on the grass, island buildings behind"></a><br><sub>Two women sitting on the grass, island buildings behind<br><i>Provincial Archives of New Brunswick, P116-191</i></sub></td>
-<td align="center" valign="top" width="33%"><a href="images/p116-192.jpg"><img src="images/p116-192.jpg" width="250" alt="A man holding the reins of a horse, Partridge Island"></a><br><sub>A man holding the reins of a horse, Partridge Island<br><i>Provincial Archives of New Brunswick, P116-192</i></sub></td>
+<td align="center" valign="top" width="33%"><img src="images/p116-186.jpg" width="250" alt="A group with tennis racquets on Partridge Island"><br><sub>A group with tennis racquets on Partridge Island<br><i>Provincial Archives of New Brunswick, P116-186</i></sub></td>
+<td align="center" valign="top" width="33%"><img src="images/p116-191.jpg" width="250" alt="Two women sitting on the grass, island buildings behind"><br><sub>Two women sitting on the grass, island buildings behind<br><i>Provincial Archives of New Brunswick, P116-191</i></sub></td>
+<td align="center" valign="top" width="33%"><img src="images/p116-192.jpg" width="250" alt="A man holding the reins of a horse, Partridge Island"><br><sub>A man holding the reins of a horse, Partridge Island<br><i>Provincial Archives of New Brunswick, P116-192</i></sub></td>
 </tr>
 </table>
 
@@ -125,9 +124,9 @@ On Friday 19 August 1898 Edwin Lester Brittain sailed out to the island and phot
 
 <table>
 <tr>
-<td align="center" valign="top" width="33%"><a href="images/brit-179.jpg"><img src="images/brit-179.jpg" width="250" alt="&quot;View from opposite side of Partridge Isld. showing the breakwater, harbor, Elevator &amp; East &amp; West sides of City,&quot; 19 August 1898 (the photographer&#x27;s own caption)"></a><br><sub>&quot;View from opposite side of Partridge Isld. showing the breakwater, harbor, Elevator &amp; East &amp; West sides of City,&quot; 19 August 1898 (the photographer&#x27;s own caption)<br><i>Edwin Lester Brittain, Canadian Museum of History, PR2004-001.42.5-179 (CC BY-SA 4.0, via Wikimedia Commons)</i></sub></td>
-<td align="center" valign="top" width="33%"><a href="images/brit-180.jpg"><img src="images/brit-180.jpg" width="250" alt="&quot;View from same side of Island, showing Harbor &amp; City with W. Taylor in foreground,&quot; 19 August 1898"></a><br><sub>&quot;View from same side of Island, showing Harbor &amp; City with W. Taylor in foreground,&quot; 19 August 1898<br><i>Edwin Lester Brittain, Canadian Museum of History, PR2004-001.43.1-180 (CC BY-SA 4.0, via Wikimedia Commons)</i></sub></td>
-<td align="center" valign="top" width="33%"><a href="images/brit-176.jpg"><img src="images/brit-176.jpg" width="250" alt="&quot;Passing fishing schooner, St. John Har.,&quot; 19 August 1898, with Fort Dufferin and the breakwater behind. The album caption ends: &quot;W. Taylor, H. A. Folkins, Miss. McIntyre Leaving + I sailed to Partdge. Isld.&quot;"></a><br><sub>&quot;Passing fishing schooner, St. John Har.,&quot; 19 August 1898, with Fort Dufferin and the breakwater behind. The album caption ends: &quot;W. Taylor, H. A. Folkins, Miss. McIntyre Leaving + I sailed to Partdge. Isld.&quot;<br><i>Edwin Lester Brittain, Canadian Museum of History, PR2004-001.42.2-176 (CC BY-SA 4.0, via Wikimedia Commons)</i></sub></td>
+<td align="center" valign="top" width="33%"><img src="images/brit-179.jpg" width="250" alt="&quot;View from opposite side of Partridge Isld. showing the breakwater, harbor, Elevator &amp; East &amp; West sides of City,&quot; 19 August 1898 (the photographer&#x27;s own caption)"><br><sub>&quot;View from opposite side of Partridge Isld. showing the breakwater, harbor, Elevator &amp; East &amp; West sides of City,&quot; 19 August 1898 (the photographer&#x27;s own caption)<br><i>Edwin Lester Brittain, Canadian Museum of History, PR2004-001.42.5-179 (CC BY-SA 4.0, via Wikimedia Commons)</i></sub></td>
+<td align="center" valign="top" width="33%"><img src="images/brit-180.jpg" width="250" alt="&quot;View from same side of Island, showing Harbor &amp; City with W. Taylor in foreground,&quot; 19 August 1898"><br><sub>&quot;View from same side of Island, showing Harbor &amp; City with W. Taylor in foreground,&quot; 19 August 1898<br><i>Edwin Lester Brittain, Canadian Museum of History, PR2004-001.43.1-180 (CC BY-SA 4.0, via Wikimedia Commons)</i></sub></td>
+<td align="center" valign="top" width="33%"><img src="images/brit-176.jpg" width="250" alt="&quot;Passing fishing schooner, St. John Har.,&quot; 19 August 1898, with Fort Dufferin and the breakwater behind. The album caption ends: &quot;W. Taylor, H. A. Folkins, Miss. McIntyre Leaving + I sailed to Partdge. Isld.&quot;"><br><sub>&quot;Passing fishing schooner, St. John Har.,&quot; 19 August 1898, with Fort Dufferin and the breakwater behind. The album caption ends: &quot;W. Taylor, H. A. Folkins, Miss. McIntyre Leaving + I sailed to Partdge. Isld.&quot;<br><i>Edwin Lester Brittain, Canadian Museum of History, PR2004-001.42.2-176 (CC BY-SA 4.0, via Wikimedia Commons)</i></sub></td>
 </tr>
 </table>
 
@@ -156,8 +155,8 @@ The full research on outings and folklore, decade by decade: **[Picnics, excursi
 ## Sources
 
 [^wright]: Harold E. Wright, quoted in "Partridge Island history not all doom and gloom," *Your Saint John*. https://yoursaintjohn.ca/partridge-island-history-not-all-doom-gloom/
-[^ghosts31]: Jean A. MacCallum, "When Ghosts Walked," *Evening Times-Globe*, 21 July 1931, p. 6: <https://www.newspapers.com/image/1111432006/>. [Transcript](https://github.com/Partridge-island/partridge-island-research/blob/main/sources/newspaper-transcripts/1931/1931-07-21_timesglobe_p6.md) in the research repository; quoted briefly (copyright unverified).
-[^treasure31]: Jean A. MacCallum, "Does Rocky Partridge Island Still Conceal Pirate Treasure?," *Evening Times-Globe*, 24 March 1931, p. 6: <https://www.newspapers.com/image/1111833607/>. [Transcript](https://github.com/Partridge-island/partridge-island-research/blob/main/sources/newspaper-transcripts/1931/1931-03-24_timesglobe_p6.md). The date "about 1880" is her "50 years, or more" before 1931.
+[^ghosts31]: Jean A. MacCallum, "When Ghosts Walked," *Evening Times-Globe*, 21 July 1931, p. 6: <https://www.newspapers.com/image/1111432006/>. Transcript (collection archive) in the research repository; quoted briefly (copyright unverified).
+[^treasure31]: Jean A. MacCallum, "Does Rocky Partridge Island Still Conceal Pirate Treasure?," *Evening Times-Globe*, 24 March 1931, p. 6: <https://www.newspapers.com/image/1111833607/>. Transcript (collection archive). The date "about 1880" is her "50 years, or more" before 1931.
 [^reid]: *Evening Times-Globe*, 11 July 1983, p. 2, report on the island reunion of about 125 former residents ([page image](https://www.newspapers.com/image/1114589293/)); *Times-Globe* and *Telegraph-Journal*, 25 August 1933 ("H. D. Reid, quarantine officer"). The two years given for his service (1928–50) are the reunion report's; no appointment record has been seen.
 [^mac1931]: Jean A. MacCallum, "Partridge Island Kiddies' School Is One-Time Fort," *Evening Times-Globe*, 25 November 1931, p. 5: <https://www.newspapers.com/image/1111473544/>. Quoted briefly; in copyright (status unverified).
 [^keepers]: [Keepers of the light](../02-light-station-and-fog-alarm/keepers.md), sections on families and other island families, citing *Telegraph-Journal* 16 Oct 1948, 13 Sep 1950; *Times-Globe* 11 Jul 1931; *Daily Telegraph* 22 Aug 1903; *St. John Standard* 13 Dec 1913; Find a Grave; Wright 1984.
@@ -169,9 +168,3 @@ The full research on outings and folklore, decade by decade: **[Picnics, excursi
 [^umass]: "Partridge Island School 1923," Margaret Kennedy Desmond photographs, Mass. Memories Road Show, UMass Boston, on Digital Commonwealth: https://www.digitalcommonwealth.org/search/commonwealth-oai:v118tw59b. Names as recorded from the online caption in November 2026; the page now sits behind a bot check, so the wording still needs re-checking in a browser.
 
 [^keymore]: *Evening Times-Globe*, "Man on the Street" column, 17 July 1975; later retellings by David Goss, Stuart Trueman, John Robert Colombo, Bill Jessome and Steve Vernon. David Goss, *Telegraph-Journal*, 26 October 2024: https://tj.news/saint-john-south/david-goss-keymore-ghost-walk-could-be-rewarding-outing. Project report "Drownings, wrecks and folklore," part A3 no. 12 (research repository, `history/drownings-wrecks-and-folklore.md`).
-
-
----
-
-<p align="center"><a href="../06-buildings-and-foundations/README.md">← 6. Buildings &amp; Foundations</a> &nbsp;·&nbsp; <a href="../README.md#contents">Contents</a> &nbsp;·&nbsp; <a href="../08-drownings/README.md">8. Drownings →</a></p>
-
