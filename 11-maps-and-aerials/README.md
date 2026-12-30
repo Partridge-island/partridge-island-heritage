@@ -1,7 +1,7 @@
 # 11. Maps & Aerials
 
 <p align="center"><img src="images/aer41n.jpg" width="100%" alt="The island from the air, 1941, looking north"><br>
-<sub><b>The island from the air, 1941, looking north.</b> Directorate of History and Heritage (DND), 112.3A4 (D2), 1941; copy as reproduced in McDonald 1978 (use to be confirmed). Full resolution available on request</sub></p>
+<sub><b>The island from the air, 1941, looking north.</b> Directorate of History and Heritage (DND), 112.3A4 (D2), 1941. Copy taken from Parks Canada's 1978 report by R. H. McDonald (MRS 388). Full resolution available on request</sub></p>
 
 
 **This chapter shows the island from above: an interactive map of everything recorded, the heritage map poster, historic maps, wartime air photographs and modern LiDAR.** Every map position carries a note on how accurately it is known.
@@ -69,8 +69,8 @@ Many more historic maps of the harbour are known, from about 1813 onward. They a
 
 <table>
 <tr>
-<td align="center" valign="top" width="50%"><img src="images/aer41s.jpg" width="380" alt="The island from the air, 1941, looking south"><br><sub>The island from the air, 1941, looking south<br><i>Directorate of History and Heritage (DND), 112.3A4 (D2), 1941; copy as reproduced in McDonald 1978 (use to be confirmed)</i></sub></td>
-<td align="center" valign="top" width="50%"><img src="images/aer43.jpg" width="380" alt="Vertical air photograph of the island, 21 May 1943"><br><sub>Vertical air photograph of the island, 21 May 1943<br><i>Library and Archives Canada, SJ1 CAC V952 (as reproduced in McDonald 1978; use to be confirmed)</i></sub></td>
+<td align="center" valign="top" width="50%"><img src="images/aer41s.jpg" width="380" alt="The island from the air, 1941, looking south"><br><sub>The island from the air, 1941, looking south<br><i>Directorate of History and Heritage (DND), 112.3A4 (D2), 1941. Copy taken from Parks Canada's 1978 report by R. H. McDonald (MRS 388)</i></sub></td>
+<td align="center" valign="top" width="50%"><img src="images/aer43.jpg" width="380" alt="Vertical air photograph of the island, 21 May 1943"><br><sub>Vertical air photograph of the island, 21 May 1943<br><i>Library and Archives Canada, SJ1 CAC V952. Copy taken from Parks Canada's 1978 report by R. H. McDonald (MRS 388)</i></sub></td>
 </tr>
 </table>
 

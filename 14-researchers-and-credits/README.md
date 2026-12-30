@@ -56,7 +56,7 @@ Provincial Archives of New Brunswick · Library and Archives Canada and Canadian
 
 ## This edition
 
-This Heritage Collection was assembled from archival records, public datasets and published historical research. Corrections and additions are welcome: Partridgeislandheritage@gmail.com.
+This Heritage Collection was assembled from archival records, public datasets and published historical research. Corrections and takedown requests are welcome through the Friends of Partridge Island group.
 
 ## Sources
 

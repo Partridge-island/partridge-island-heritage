@@ -16,4 +16,9 @@ done
 
 trap 'rm -rf "$STAGE_DIR"' EXIT
 
-NO_MKDOCS_2_WARNING=1 "$MKDOCS_BIN" build --site-dir "$OUT_DIR"
+NO_MKDOCS_2_WARNING=1 "$MKDOCS_BIN" build --strict --site-dir "$OUT_DIR"
+PYTHON_BIN=python3
+if [ "$MKDOCS_BIN" != "mkdocs" ] && [ -x "$(dirname "$MKDOCS_BIN")/python" ]; then
+  PYTHON_BIN="$(dirname "$MKDOCS_BIN")/python"
+fi
+"$PYTHON_BIN" scripts/fix-html-links.py "$OUT_DIR"

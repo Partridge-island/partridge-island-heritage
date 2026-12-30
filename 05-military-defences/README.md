@@ -49,7 +49,7 @@ Telegrams of 1914 concern the Partridge Island battery.[^dnd] The **6th Canadian
 ## The Second World War battery
 
 <p align="center"><img src="images/aer41n.jpg" width="640" alt="The island from the air, 1941, looking north"><br>
-<sub><b>The island from the air, 1941, looking north.</b> Directorate of History and Heritage (DND), 112.3A4 (D2), 1941; copy as reproduced in McDonald 1978 (use to be confirmed). Full resolution available on request</sub></p>
+<sub><b>The island from the air, 1941, looking north.</b> Directorate of History and Heritage (DND), 112.3A4 (D2), 1941. Copy taken from Parks Canada's 1978 report by R. H. McDonald (MRS 388). Full resolution available on request</sub></p>
 
 
 When war came in September 1939, the **3rd (New Brunswick) Coast Brigade, Royal Canadian Artillery** garrisoned the island. Its war diary, digitized by Library and Archives Canada, records the building of the battery almost day by day.[^dnd]
@@ -72,8 +72,8 @@ Sources: war diary, T-16438;[^dnd] McDonald 1978 (cited only);[^mrs] *Times-Glob
 
 <table>
 <tr>
-<td align="center" valign="top" width="33%"><img src="images/aer41s.jpg" width="250" alt="The island from the air, 1941, looking south"><br><sub>The island from the air, 1941, looking south<br><i>Directorate of History and Heritage (DND), 112.3A4 (D2), 1941; copy as reproduced in McDonald 1978 (use to be confirmed)</i></sub></td>
-<td align="center" valign="top" width="33%"><img src="images/aer43.jpg" width="250" alt="Vertical air photograph of the island, 21 May 1943"><br><sub>Vertical air photograph of the island, 21 May 1943<br><i>Library and Archives Canada, SJ1 CAC V952 (as reproduced in McDonald 1978; use to be confirmed)</i></sub></td>
+<td align="center" valign="top" width="33%"><img src="images/aer41s.jpg" width="250" alt="The island from the air, 1941, looking south"><br><sub>The island from the air, 1941, looking south<br><i>Directorate of History and Heritage (DND), 112.3A4 (D2), 1941. Copy taken from Parks Canada's 1978 report by R. H. McDonald (MRS 388)</i></sub></td>
+<td align="center" valign="top" width="33%"><img src="images/aer43.jpg" width="250" alt="Vertical air photograph of the island, 21 May 1943"><br><sub>Vertical air photograph of the island, 21 May 1943<br><i>Library and Archives Canada, SJ1 CAC V952. Copy taken from Parks Canada's 1978 report by R. H. McDonald (MRS 388)</i></sub></td>
 <td align="center" valign="top" width="33%"><img src="images/wd-0660.jpg" width="250" alt="War diary, September 1939: troops occupy the quarantine buildings and the 6-inch guns are mounted"><br><sub>War diary, September 1939: troops occupy the quarantine buildings and the 6-inch guns are mounted<br><i>Library and Archives Canada, RG 24 C-3, vol. 14542, reel T-16438, image 660</i></sub></td>
 </tr>
 </table>

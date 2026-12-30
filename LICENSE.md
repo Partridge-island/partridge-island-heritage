@@ -8,4 +8,4 @@
 | Post-1930 copyrighted works (post-1950 newspapers, McDonald 1978 / Parks Canada MRS 388, theses, Whalen 1980, Harold E. Wright's publications) | In copyright. Cited and linked only, not reproduced. |
 | LiDAR derivatives and base maps | GeoNB open data (attribution required); OpenStreetMap data © OpenStreetMap contributors (ODbL). |
 
-If you hold rights to any item shown here and have a concern or correction, please contact **Partridgeislandheritage@gmail.com**.
+Corrections and takedown requests are welcome through the Friends of Partridge Island group.

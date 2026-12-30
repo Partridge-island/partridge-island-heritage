@@ -23,7 +23,7 @@
 
 The only diary found that was written on the island by someone who lived there. It follows the immigrant ships, a smallpox scare, a secret courtship and the final illness of her father. Highlights, with short quotations, are on her [biography page](nellie-mcgowan.md). Example, **as quoted in *Backyard History* (2025)**: "Everyone is kept busy all the time as the clothes all have to be disinfected and the men have to bring all the provisions down, pump water, and carry coal. Father has to attend the hospital."[^bh]
 
-**Read the full diary:** *The Diary of Nellie McGowan, Partridge Island Quarantine Station, 1902*, ed. Harold E. Wright (Partridge Island Research Project, Saint John, 1984). **Needs** a library copy or a request to Harold Wright or PANB. **The original diary's location is unknown**: not stated in the 1984 *Times-Globe* review, the 2025 *Backyard History* article or anything else found. The 1984 review is on her [biography page](nellie-mcgowan.md#the-1984-book-and-its-reviews).
+**Read the full diary:** *The Diary of Nellie McGowan, Partridge Island Quarantine Station, 1902*, ed. Harold E. Wright (Partridge Island Research Project, Saint John, 1984). **Needs** A library copy or PANB. **The original diary's location is unknown**: not stated in the 1984 *Times-Globe* review, the 2025 *Backyard History* article or anything else found. The 1984 review is on her [biography page](nellie-mcgowan.md#the-1984-book-and-its-reviews).
 
 ### Thomas H. Raddall, 1919
 
@@ -71,7 +71,7 @@ The 1837 passenger's account is the earliest diary found that mentions the islan
 
 ## Other diaries Harold Wright gathered
 
-Two newspaper items show that Harold Wright held more island diaries than the one he published. In 1981 a *Telegraph-Journal* profile (5 September 1981, p. 15; [page image](https://www.newspapers.com/image/1110215138/)) says he "has several diaries kept by people who lived on the island." At the July 1983 reunion of about 125 former residents (*Times-Globe*, 11 July 1983, p. 2; [page image](https://www.newspapers.com/image/1114589293/)), he "has delved into files of photographs, diaries and documents." Neither names a writer. **Which diaries these were, and where they are now, is unknown**; Wright (see his biography) is the person to ask.
+Two newspaper items show that Harold Wright held more island diaries than the one he published. In 1981 a *Telegraph-Journal* profile (5 September 1981, p. 15; [page image](https://www.newspapers.com/image/1110215138/)) says he "has several diaries kept by people who lived on the island." At the July 1983 reunion of about 125 former residents (*Times-Globe*, 11 July 1983, p. 2; [page image](https://www.newspapers.com/image/1114589293/)), he "has delved into files of photographs, diaries and documents." Neither names a writer. **Which diaries these were, and where they are now, is unknown**;
 
 ## Newspaper leads not yet opened
 
@@ -101,9 +101,9 @@ Hits from a read-only Newspapers.com search of 28 November 2026. Each is a page 
 | What | Why | Where |
 |---|---|---|
 | Raddall's island pages | Handwriting on page images; no transcript | Dalhousie Scholaris (browser) |
-| The full text of Nellie McGowan's diary | Printed in 1984; not online | A library copy; Harold Wright; PANB |
+| The full text of Nellie McGowan's diary | Printed in 1984; not online | A library copy; PANB |
 | Kennedy's war diary | In a museum collection; no online copy | 8th Hussars Museum, Sussex NB |
-| McBride's journal | Holder unknown | Ask *Legion Magazine*; PANB; Harold Wright |
+| McBride's journal | Holder unknown | Ask *Legion Magazine*; PANB |
 | 3rd (NB) Coast Brigade diary, after October 1941 | Not yet read | Canadiana reels T-15472 and T-15473 |
 | Joseph Henry's 1866 notebook | Smithsonian archive | Smithsonian Institution Archives |
 | LAC lighthouse keepers' files (RG 12-B-15) | Possible keeper papers | LAC, in person or by order |

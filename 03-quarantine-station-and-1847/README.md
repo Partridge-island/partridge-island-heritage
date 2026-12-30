@@ -74,7 +74,7 @@ Ships began arriving from Ireland in the spring of 1847, many carrying typhus. O
 <table>
 <tr>
 <td align="center" valign="top" width="33%"><img src="images/ip-07.jpg" width="250" alt="Quarantine hospital, 1847"><br><sub>Quarantine hospital, 1847<br><i>Provincial Archives of New Brunswick, &quot;In the Wake of Dark Passage&quot; (Irish Portal), item 07</i></sub></td>
-<td align="center" valign="top" width="33%"><img src="images/p110-317.jpg" width="250" alt="The quarantine hospital, drawing (Partridge Island Research Project exhibition copy)"><br><sub>The quarantine hospital, drawing (Partridge Island Research Project exhibition copy)<br><i>Provincial Archives of New Brunswick, P110-317</i></sub></td>
+<td align="center" valign="top" width="33%"><img src="images/p110-317.jpg" width="250" alt="The quarantine hospital, postcard drawing"><br><sub>The quarantine hospital, postcard drawing<br><i>Postcard drawing held at Provincial Archives of New Brunswick (PANB), P110-317</i></sub></td>
 <td align="center" valign="top" width="33%"><img src="images/p110-462.jpg" width="250" alt="Number of patients admitted to the Emigrants&#x27; Hospital at Saint John, 1847 (RS555)"><br><sub>Number of patients admitted to the Emigrants&#x27; Hospital at Saint John, 1847 (RS555)<br><i>Provincial Archives of New Brunswick, P110-462</i></sub></td>
 </tr>
 </table>

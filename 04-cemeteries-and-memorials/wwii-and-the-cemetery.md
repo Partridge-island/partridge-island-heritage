@@ -1,7 +1,7 @@
 # WWII construction and the 19th-century cemetery
 
 <p align="center"><img src="images/aer41s.jpg" width="100%" alt="The island from the air, 1941, looking south"><br>
-<sub><b>The island from the air, 1941, looking south.</b> Directorate of History and Heritage (DND), 112.3A4 (D2), 1941; copy as reproduced in McDonald 1978 (use to be confirmed). Full resolution available on request</sub></p>
+<sub><b>The island from the air, 1941, looking south.</b> Directorate of History and Heritage (DND), 112.3A4 (D2), 1941. Copy taken from Parks Canada's 1978 report by R. H. McDonald (MRS 388). Full resolution available on request</sub></p>
 
 
 **This research report asks when the Second World War battery was built on Partridge Island, and whether anyone at the time reported graves being disturbed.** It was compiled in November 2026 from the Saint John newspapers of 1939–46, government and archival records, Hansard and published histories. It was first shared as a PDF and is given here as a web page.
@@ -207,7 +207,7 @@ Reference numbers below are copied from the catalogue pages or from the footnote
 - Harold E. Wright (ed.), *The Diary of Nellie McGowan, Partridge Island Quarantine Station 1902*. Partridge Island Research Project, 1984.
 - H. E. Wright, "Partridge Island: Re-discovering the Irish Connection," in T. P. Power (ed.), *The Irish in Atlantic Canada 1780–1900*, New Ireland Press, 1991.
 - Harold Wright and Michelle Hibler, "Canada's quarantine islands," *Canadian Heritage* 11 (Aug/Sept 1985), pp. 22–26. Esther Crandall, "The Partridge Island Story," *Atlantic Advocate* 64:8 (April 1974), pp. 48–50.
-- **Harry Bruce, "Partridge Island, New Brunswick: Isle of Dreams, Isle of Bones," *Equinox*, 1 Sept 1992** (quoted from pp. 103 and 109). As quoted in the UPEI thesis: Wright spent five years collecting human remains on the island; "By 1985, Wright had jammed dozens of human bones into a closet in his home in Saint John"; the bones came from a "forgotten cemetery at the western end of the island." The full text was not found online. Look for it in library back issues of *Equinox* (Camden East, Ont.).
+- **Harry Bruce, "Partridge Island, New Brunswick: Isle of Dreams, Isle of Bones," *Equinox*, 1 Sept 1992** (quoted from pp. 103 and 109). Cited by the UPEI thesis. The full text was not found online. Look for it in library back issues of *Equinox* (Camden East, Ont.).
 - **Lydia Glenn LeBlanc, "'Why are they Deaf to the Voice of Humanity': From Passage to Perished, Irish Immigration through Partridge Island, 1846 to 1853,"** MA thesis, University of Prince Edward Island, 2026. [IslandScholar record](https://islandscholar.ca/islandora/object/18607), [PDF](https://islandscholar.ca/sites/default/files/2026-09/glennleblanclydia_thesis_2026_redacted.pdf). Covers 1847 mass graves and erosion ("Mass graves were dug at such speed that erosion often took the graves"). *Caution:* its 1877 newspaper quotes about bones washing out after the 1869 Saxby Gale and being sold to junk dealers refer to Hospital Island near St. Andrews, not Partridge Island.
 - Linda Hersey, "The Sad Story of Partridge Island," *Legion Magazine*, 1 Sept 2007: a mass grave of 40+ bodies; "vivid green grass nourished by bones." [legionmagazine.com](https://legionmagazine.com/the-sad-story-of-partridge-island/)
 - UNB New Brunswick Military Heritage Project, "Partridge Island": WWII defences, with the military withdrawing in 1947. [unb.ca](https://www.unb.ca/nbmhp-database/st.-john-county/city-of-saint-john-points-of-interest/partridge-island.php)
@@ -289,7 +289,7 @@ Peter D. Murphy (b. 1963) is a historian and genealogist from Saint John. In 199
 7. **New Brunswick Museum Archives** (277 Douglas Ave., Saint John). Contact through [nbm-mnb.ca/contact-us](https://www.nbm-mnb.ca/en/contact-us/) to ask about Partridge Island photographs (e.g., X13631) and any Wright papers. This needs an in-person visit.
 8. **Libraries.** Borrow Wright (1995) and Wright & O'Leary (1985) through interlibrary loan via Saint John Free Public Library. Ask the library for a copy of the Bruce *Equinox* article (Sept 1992).
 9. **Needs in-person visits:** DHH reading room (Ottawa); LAC (Ottawa) for undigitized RG 24 files and plans; Parks Canada Documentation Centre (Gatineau); NBM Archives (Saint John); PANB (Fredericton) for anything not digitized.
-10. **Peter D. Murphy material.** Download his 1997 thesis free from [SMU](https://library2.smu.ca/handle/01/22486). Ask PANB (archivesnb@gnb.ca) for the description and finding aid of the "Peter Murphy collection" P408. Borrow *Poor Ignorant Children* on Internet Archive or through interlibrary loan. Email Murphy (address given in his thesis; kept in the private working notes) to ask whether his books or notes cover the cemeteries or the WWII works.
+10. **Peter D. Murphy material.** Download his 1997 thesis free from [SMU](https://library2.smu.ca/handle/01/22486). Ask PANB (archivesnb@gnb.ca) for the description and finding aid of the "Peter Murphy collection" P408. Borrow *Poor Ignorant Children* on Internet Archive or through interlibrary loan. Check whether his books cover the cemeteries or the WWII works.
 
 ## Leads Still to Check
 

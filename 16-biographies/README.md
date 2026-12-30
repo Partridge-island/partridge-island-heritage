@@ -11,7 +11,7 @@
 ## The biographies
 
 <div class="bio-grid">
-  <a class="bio-card" href="jean-maccallum/">
+  <a class="bio-card" href="jean-maccallum.md">
     <img src="images/p194-2213-thumb.jpg" alt="Jean A. MacCallum" class="off-glb">
     <div>
       <strong>Jean A. MacCallum (Jean Sweet)</strong><br>
@@ -19,7 +19,7 @@
       <span class="bio-desc">Taught in the old battery schoolhouse and wrote a ten-article newspaper series on the island in 1931.</span>
     </div>
   </a>
-  <a class="bio-card" href="james-wilson/">
+  <a class="bio-card" href="james-wilson.md">
     <img src="images/p225-5370-thumb.jpg" alt="James Woodburn Wilson" class="off-glb">
     <div>
       <strong>James Woodburn Wilson</strong><br>
@@ -27,7 +27,7 @@
       <span class="bio-desc">Engineer of the 1860 steam fog alarm and lightkeeper for twenty-seven years, raising his family on the island.</span>
     </div>
   </a>
-  <a class="bio-card" href="nellie-mcgowan/">
+  <a class="bio-card" href="nellie-mcgowan.md">
     <img src="images/p203-1-thumb.jpg" alt="Nellie McGowan" class="off-glb">
     <div>
       <strong>Nellie McGowan</strong><br>
@@ -35,7 +35,7 @@
       <span class="bio-desc">Recorded immigrant ships, quarantine work, weather and family life at the station in 1902.</span>
     </div>
   </a>
-  <a class="bio-card" href="david-laurence-maclaren/">
+  <a class="bio-card" href="david-laurence-maclaren.md">
     <img src="images/p116-52-thumb.jpg" alt="David Laurence MacLaren" class="off-glb">
     <div>
       <strong>David Laurence (Larry) MacLaren</strong><br>

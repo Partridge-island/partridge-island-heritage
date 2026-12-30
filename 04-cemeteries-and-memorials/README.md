@@ -15,7 +15,7 @@
 > - **No disturbance.** Never dig, probe or metal-detect. The island is federal property and a National Historic Site.
 > - **Locations.** Burial areas are shown only as approximately as the heritage map's search radius allows.
 > - **Consultation.** Before anything about human remains is published, the Irish-Canadian community, the Wolastoqey Nation and New Brunswick's Archaeology and Heritage Branch should be consulted.
-> - **Concerns or takedown requests:** Partridgeislandheritage@gmail.com.
+> - Corrections and takedown requests are welcome through the Friends of Partridge Island group.
 
 > [!TIP]
 > **Looking for a person?** Everyone known to have died or been buried on the island: [Names index](../15-names/burials-and-memorials.md) · [every surname](../15-names/every-surname.md).

@@ -66,7 +66,7 @@ Pictures of the famine year itself are few. These are the hospital, the ships, t
 <table>
 <tr>
 <td align="center" valign="top" width="33%"><img src="images/ip-07.jpg" width="250" alt="Quarantine hospital, 1847"><br><sub>Quarantine hospital, 1847<br><i>Provincial Archives of New Brunswick, &quot;In the Wake of Dark Passage&quot; (Irish Portal), item 07</i></sub></td>
-<td align="center" valign="top" width="33%"><img src="images/p110-317.jpg" width="250" alt="The quarantine hospital, drawing (Partridge Island Research Project exhibition copy)"><br><sub>The quarantine hospital, drawing (Partridge Island Research Project exhibition copy)<br><i>Provincial Archives of New Brunswick, P110-317</i></sub></td>
+<td align="center" valign="top" width="33%"><img src="images/p110-317.jpg" width="250" alt="The quarantine hospital, postcard drawing"><br><sub>The quarantine hospital, postcard drawing<br><i>Postcard drawing held at Provincial Archives of New Brunswick (PANB), P110-317</i></sub></td>
 <td align="center" valign="top" width="33%"><img src="images/p110-315.jpg" width="250" alt="Vessels at Partridge Island, engraving"><br><sub>Vessels at Partridge Island, engraving<br><i>Provincial Archives of New Brunswick, P110-315</i></sub></td>
 </tr>
 </table>
